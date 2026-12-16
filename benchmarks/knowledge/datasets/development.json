@@ -1,0 +1,64 @@
+[
+  {
+    "q": "What is the Atlas release deadline?",
+    "sources": [
+      "dev-atlas.md"
+    ],
+    "values": [
+      "11 April"
+    ]
+  },
+  {
+    "q": "Who owns the internal Atlas release checklist?",
+    "sources": [
+      "dev-atlas.md"
+    ],
+    "values": [
+      "Anita Rao"
+    ]
+  },
+  {
+    "q": "When does Cedar copy its recovery data?",
+    "sources": [
+      "dev-cedar.txt"
+    ],
+    "values": [
+      "Thursday"
+    ]
+  },
+  {
+    "q": "What run temperature does Tamarind use?",
+    "sources": [
+      "dev-tamarind.csv"
+    ],
+    "values": [
+      "82 C"
+    ]
+  },
+  {
+    "q": "When is the Quartz dry run?",
+    "sources": [
+      "dev-quartz.md"
+    ],
+    "values": [
+      "8 May"
+    ]
+  },
+  {
+    "q": "Who was assigned as the Quartz reviewer?",
+    "sources": [],
+    "values": [],
+    "status": "insufficient_evidence"
+  },
+  {
+    "q": "Which dates do the two Orchid notices give for the submission deadline?",
+    "sources": ["dev-orchid-a.md", "dev-orchid-b.txt"],
+    "values": ["18 March", "20 March"],
+    "status": "conflicting"
+  },
+  {
+    "q": "What folder label did the Orchid migration plan accept?",
+    "sources": ["dev-orchid-a.md"],
+    "values": ["orchids-final"]
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {"q":"Who approved the Lantern facilities schedule?","sources":["p4-lantern.md"],"values":["Meera Das"]},
+  {"q":"Who chaired the Juniper simulation workshop?","sources":[],"values":[],"status":"insufficient_evidence"},
+  {"q":"What is the Maple travel reimbursement ceiling?","sources":["p4-maple.txt"],"values":["₹1,200"]},
+  {"q":"What is the Saffron travel reimbursement ceiling?","sources":[],"values":[],"status":"insufficient_evidence"},
+  {"q":"What is the Saffron room booking code?","sources":["p4-saffron.txt"],"values":["SF-276"]}
+]

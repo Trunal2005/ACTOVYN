@@ -1,0 +1,9 @@
+# Repository intelligence
+
+GitHub Intelligence accepts an explicitly selected local directory or a public GitHub repository URL. Local imports use the directory picker and capture eligible working-tree text. A local Git working tree is treated like a source folder. Local commit history remains unavailable. Public imports pin a commit, validate each accepted blob against its tree identity and persist its text locally.
+
+Schema versions 4–5 add repository identities, snapshots, copied source and cached public activity. Each snapshot has its own internal collection, chunk IDs, FTS and optional vectors. A transaction publishes the snapshot only after source and index inserts succeed. Selecting historical snapshots preserves their stored evidence. Refresh deduplicates identical manifests and otherwise rebuilds a fresh snapshot. Deletion cascades through managed data and leaves the original directory intact.
+
+Imports cap individual files at 96 KiB and the submitted UTF-8 corpus at 4 MiB. The browser considers at most 180 source files. Public source import caps at 24 eligible files and reports partial trees. Python supports AST symbols and static imports on Python 3.13. JavaScript, TypeScript, Markdown, configuration and CSS are searchable as text. Exact symbol lookup takes the direct route. Other searches reuse scoped keyword, semantic and hybrid retrieval. An explicit embedding operation indexes up to 24 passages per call with the existing local model.
+
+GitHub activity synchronization is a separate user action. It caches bounded recent commit, pull request and issue summaries. Similarity matches overlapping terms in cached issue titles. The initial release does not include detailed diffs, review threads, pagination across complete history, private GitHub access, or embeddings for issues.

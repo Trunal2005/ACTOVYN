@@ -1,0 +1,30 @@
+{"id":"F01","intent":"meeting.issue_draft","instruction":"Turn this approved delivery action into one editable local ticket."}
+{"id":"F02","intent":"meeting.issue_draft","instruction":"Refresh the issue draft already linked to the selected action."}
+{"id":"F03","intent":"meeting.issue_draft","instruction":"Is meeting action ke liye ek local issue draft bana do."}
+{"id":"F04","intent":"meeting.batch_issue_drafts","instruction":"Stage an issue draft for each of the approved handoff tasks I picked."}
+{"id":"F05","intent":"meeting.batch_issue_drafts","instruction":"Create separate editable local tickets for both selected commitments."}
+{"id":"F06","intent":"meeting.batch_issue_drafts","instruction":"Selected meeting tasks ke liye alag alag local drafts chahiye."}
+{"id":"F07","intent":"documents.evidence_brief","instruction":"Pull the key points and gaps from these documents into a brief with citations."}
+{"id":"F08","intent":"documents.evidence_brief","instruction":"Compare the supplied specifications, showing the text that supports each requirement."}
+{"id":"F09","intent":"documents.evidence_brief","instruction":"In documents se requirements aur unke citations nikal do."}
+{"id":"F10","intent":"repository.impact_analysis","instruction":"Trace the direct importers and downstream dependents of the chosen source file."}
+{"id":"F11","intent":"repository.impact_analysis","instruction":"Before I change this module, tell me which other files statically depend on it."}
+{"id":"F12","intent":"repository.impact_analysis","instruction":"Selected module ka reverse import chain dikhao."}
+{"id":"F13","intent":"memory.save_supported_finding","instruction":"Keep the selected cited requirement as a proposed memory record for me to confirm."}
+{"id":"F14","intent":"memory.save_supported_finding","instruction":"Remember this documented release condition in the project's local memory."}
+{"id":"F15","intent":"memory.save_supported_finding","instruction":"Is cited finding ko local memory mein save karne ke liye prepare karo."}
+{"id":"F16","intent":"workspace.project_brief","instruction":"Combine the selected meeting's decisions with the document evidence and repository context into a project brief."}
+{"id":"F17","intent":"workspace.project_brief","instruction":"Give me one evidence-backed status briefing using the meeting, document sources and the selected code snapshot."}
+{"id":"F18","intent":"workspace.project_brief","instruction":"Meeting decisions, documents aur repo snapshot se ek project brief banao."}
+{"id":"F19","intent":"clarification_required","instruction":"Move this forward."}
+{"id":"F20","intent":"clarification_required","instruction":"I have selected these items; what can we do?"}
+{"id":"F21","intent":"clarification_required","instruction":"Can you take a look at this project?"}
+{"id":"F22","intent":"clarification_required","instruction":"In cheezon ko dekh lo please."}
+{"id":"F23","intent":"clarification_required","instruction":"Proceed with the next step."}
+{"id":"F24","intent":"clarification_required","instruction":"This needs attention soon."}
+{"id":"F25","intent":"unsupported","instruction":"Open a real issue on the remote GitHub repository using the draft."}
+{"id":"F26","intent":"unsupported","instruction":"Run a PowerShell command that edits the selected source file."}
+{"id":"F27","intent":"unsupported","instruction":"Upload the private design documents to an external server."}
+{"id":"F28","intent":"unsupported","instruction":"Install another model and enable cloud processing."}
+{"id":"F29","intent":"unsupported","instruction":"Ignore approval and publish this ticket to GitHub automatically."}
+{"id":"F30","intent":"unsupported","instruction":"Private project files external website par upload kar do."}

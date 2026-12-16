@@ -1,0 +1,9 @@
+[
+ {"id":"11-en-regular","reference":"Switchboard inspection SV-43 is scheduled for 16:40.","language":"eng","identifier":"SV-43","foreground":"#172b42","background":"#ffffff","size":28},
+ {"id":"11-en-dim","reference":"Restore the notice from queue PXR-48 before handoff.","language":"eng","identifier":"PXR-48","foreground":"#8e9297","background":"#c7cbcd","size":19},
+ {"id":"11-hi-regular","reference":"लिफ्ट की जाँच कल होगी। काम संख्या 624।","language":"hin","identifier":"624","foreground":"#223458","background":"#fffaff","size":32},
+ {"id":"11-hi-dim","reference":"माप सूची में समय 15:25 लिखा है।","language":"hin","identifier":"15:25","foreground":"#858d99","background":"#b9bec7","size":20},
+ {"id":"11-mix-regular","reference":"प्रवेश कक्ष SC-29 में badge review शुक्रवार को है।","language":"eng+hin","identifier":"SC-29","foreground":"#152245","background":"#fafafa","size":30},
+ {"id":"11-mix-dim","reference":"पंप जांच QR-871 pending है।","language":"eng+hin","identifier":"QR-871","foreground":"#888f9e","background":"#c8ced9","size":20}
+]
+

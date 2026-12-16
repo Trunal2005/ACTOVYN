@@ -1,0 +1,71 @@
+[
+  {
+    "q": "What sensor sampling intervals appear in the two Monsoon records?",
+    "sources": ["hold-monsoon-spec.md", "hold-monsoon-shift.txt"],
+    "values": ["40 seconds", "55 seconds"],
+    "status": "conflicting"
+  },
+  {
+    "q": "What color ink does the Monsoon installation team use to label sample cartridges?",
+    "sources": ["hold-monsoon-spec.md"],
+    "values": ["violet"]
+  },
+  {
+    "q": "How frequently is Garnet disaster-recovery data duplicated?",
+    "sources": [
+      "hold-garnet.txt"
+    ],
+    "values": [
+      "every Tuesday"
+    ]
+  },
+  {
+    "q": "What is the weight limit for River east?",
+    "sources": [
+      "hold-river.csv"
+    ],
+    "values": [
+      "180 kilograms"
+    ]
+  },
+  {
+    "q": "What was the Echo solvent lot identifier?",
+    "sources": [
+      "hold-echo.txt"
+    ],
+    "values": [
+      "M47-P"
+    ]
+  },
+  {
+    "q": "Which format is used for Sparrow data export?",
+    "sources": [
+      "hold-sparrow.md"
+    ],
+    "values": [
+      "newline-delimited JSON"
+    ]
+  },
+  {
+    "q": "Who chaired the Banyan design critique?",
+    "sources": [],
+    "values": [],
+    "status": "insufficient_evidence"
+  },
+  {
+    "q": "What is the reimbursement ceiling for Garnet travel?",
+    "sources": [],
+    "values": [],
+    "status": "insufficient_evidence"
+  },
+  {
+    "q": "Kite के स्वागत कक्ष का नाम क्या है?",
+    "sources": ["hold-kite.txt"],
+    "values": ["Gulmohar"]
+  },
+  {
+    "q": "Which location contains 64 spare valves in the Lotus inventory?",
+    "sources": ["hold-lotus.xlsx"],
+    "values": ["West depot", "64"]
+  }
+]

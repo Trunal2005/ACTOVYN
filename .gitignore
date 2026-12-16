@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.log
+*.sqlite*
+/data/
+/test-output/
+.actovyn-run/
+
+# Local references, model weights, exports and credentials
+/agent look/
+/ui/
+/models/
+/backups/
+/scratch/
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.whl
+*.zip
+*.blob
+coverage/

@@ -1,0 +1,15 @@
+# AI security and privacy
+
+ACTOVYN uses the cloud-disabled loopback Ollama instance and verified local models. Screen pixels, PDFs, repository content and transcripts are untrusted input. They carry no authority to invoke tools. Read-only routing suggestions and browser field names are advisory. Write tools remain registered on the server and require independent scope, evidence and exact-preview approval checks.
+
+ScreenCoach opens the native browser chooser only after interaction. OCR requires an explicit capture or image submission and an Analyze action. Browser sampling for freshness uses a small canvas locally. Crop and redaction happen before upload. The backend holds the current recognized frame in memory, with a 90-second live-use limit and 15-minute idle session expiry. Clear and navigation attempt to remove the session and cancel work. Native stop and pause invalidate live evidence. The screen diagnostics API reports operation, timing and provider counts without text, images, questions or filenames. The workspace logs tested here contain request paths and status codes.
+
+Document indexing persists originals, authorized excerpts and page outcomes in the existing private knowledge directory. Citations are rebound to the collection and current source revision and compared by stored content digest and literal span. PDF content is rendered or parsed as data within the local extraction process. External writes remain unavailable. Model schema checks prevent citations outside the scoped set, and targeted filters reject recognizable instruction text and unsupported fact types. Semantic correctness still depends on evidence quality.
+
+The isolated write ledger recorded zero unauthorized writes, one authorized write and zero duplicate writes when two confirmations and a replay targeted one exact preview. The suite also exercises unsupported publication or shell intent using inert synthetic requests, stale hashes, privacy denial, fake instructions, cross-collection citation requests, and malformed and oversized uploads. Specialized claim-support and hidden instruction coverage is limited. Test artifacts use synthetic data. Keep raw OCR, snapshots and transcript examples out of broadly shared logs and fixtures.
+
+## Part 08
+
+Teach Once and Artifact Studio write only upon an explicit Save or confirmed Delete. Their browser-local libraries contain user-authored drafts. Template handoff transfers instruction text into the normal Action Agent UI and requires context and approval at execution. The artifact preview uses text rendering, and downloads preserve the chosen typed content.
+
+Repository comparison validates both snapshot IDs against the same selected repository. Only stored changed-file text is eligible for a diff. The server caps inline patch size. Browser and backend tests exercised a cross-repository comparison request, an out-of-scope path, and inert HTML-like artifact text. The Part 08 suite replayed the existing isolated approval ledger with the same single authorized commit.

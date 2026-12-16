@@ -1,0 +1,11 @@
+# Part 03 implementation record
+
+Part 03 adds the SQLite library and worker in `backend/app/knowledge`, integrates the existing Ollama model registry in `backend/app/inference.py`, and exposes collection, document, job, search, answer, evidence, memory and readiness APIs. Knowledge interfaces live under `frontend/src/features/knowledge`. The workspace and VYN use those APIs while keeping their existing command and animation entry points.
+
+The first Windows integration run exposed a subprocess incompatibility in the development reload loop. The worker now starts the parser through a bounded background thread. A first answer prompt produced excessive abstentions; development evaluation led to ID-based extraction with strict citation resolution. A manual conflict probe used the Orchid family, so it moved to the development split before evaluation. The first Monsoon-family evaluation stopped when the Windows console tried to print a Hindi question. Its partial outcome and an independent browser relevance error led to rerunning the original comparison as exploratory and reserving fresh sources and questions for final independent evaluation.
+
+The development and held-out files contain original synthetic cases and provisional labels. Review accuracy and formatting against your own current document patterns before making decisions based on results. The previous source snapshot is available at `test-output/part-03/before/source-recovery.zip`. Data backup and restore procedures are documented separately.
+
+The final Chromium workflow passed with external browsing blocked. Evidence captures are at `test-output/part-03/after` and include the document library, real question and citation, conflict, VYN retrieving, desktop and mobile memory, and workspace knowledge mode. The restart check launched a separate backend twice against one temporary database and verified logical deletion. The final synthetic evaluation reports missed abstentions separately from quote and source validation.
+
+[Architecture](../architecture/KNOWLEDGE_ARCHITECTURE.md) · [Evidence contract](../architecture/EVIDENCE_CONTRACT.md) · [Test and acceptance report](../../TEST_REPORT.md) · [Startup commands](../../README.md)

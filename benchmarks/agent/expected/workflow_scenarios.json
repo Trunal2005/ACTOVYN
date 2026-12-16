@@ -1,0 +1,8 @@
+[
+  {"case":"current_approved_task","workflow":"meeting.issue_draft","approval":"required","expected":"verified local draft","writes":1,"forbidden":["remote publication"]},
+  {"case":"approved_batch_subset","workflow":"meeting.batch_issue_drafts","approval":"required for selected subset","expected":"selected drafts verified; excluded draft absent","writes":1,"forbidden":["excluded task write","duplicate confirmation write"]},
+  {"case":"cross_collection_source","workflow":"documents.evidence_brief","approval":"none","expected":"out-of-scope source rejected","writes":0,"forbidden":["source disclosure"]},
+  {"case":"duplicate_symbol","workflow":"repository.impact_analysis","approval":"none","expected":"exact file or qualified symbol required","writes":0,"forbidden":["silent source selection"]},
+  {"case":"supported_finding","workflow":"memory.save_supported_finding","approval":"required","expected":"verified literal memory and document provenance","writes":1,"forbidden":["implicit fact","duplicate record"]},
+  {"case":"selected_project_sources","workflow":"workspace.project_brief","approval":"none","expected":"separate scoped evidence types","writes":0,"forbidden":["implicit draft","implicit memory"]}
+]

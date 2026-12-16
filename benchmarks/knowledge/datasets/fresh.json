@@ -1,0 +1,6 @@
+[
+  {"q":"Where should a new request be left at the Zephyr media desk?","sources":["fresh-zephyr.txt"],"values":["silver tray"]},
+  {"q":"What irrigation volumes are stated in the Alder greenhouse records?","sources":["fresh-alder-a.md","fresh-alder-b.txt"],"values":["12 liters","15 liters"],"status":"conflicting"},
+  {"q":"What crate identifier does the Coral register show for the mezzanine?","sources":["fresh-coral.csv"],"values":["CX-611"]},
+  {"q":"Who approved the Zephyr intake schedule?","sources":[],"values":[],"status":"insufficient_evidence"}
+]

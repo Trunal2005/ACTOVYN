@@ -1,0 +1,14 @@
+# Part 06B checkpoint
+
+- Confirmed the Part 06A schema, run store, approval flow, and existing knowledge and repository services. Git metadata is absent. The source-only archive is `test-output/part-06b/pre-change.tar`.
+- Reviewed the requested references and checked the installed FastAPI version. The implementation reuses persisted polling, SQLite transactions, and local Qwen.
+- Milestone A starts with typed workflow context and deterministic dispatch through the existing persistent run lifecycle.
+- Milestone A implemented version 2 plans and direct/model routes in `backend/app/agent.py` and `agent_workflows.py`.
+- Milestones B and C wired document and project evidence, static impact, atomic draft batches and document-backed memory to existing services. Four isolated workflow tests passed, covering source isolation, read-back, duplicates, exact batch revision and import evidence.
+- Milestone D added the workflow-specific composer, candidate inspection, exact subset preview and Smart AI Engine diagnostics. The frontend suite and the first production build passed.
+- Milestones E and F continue with the real local Chromium slice and independent frozen routing run. The backend, frontend and private Ollama are available on loopback.
+- The full backend suite passed 66 tests. Chromium verified the existing draft and both routes for repository impact. The live memory preview reached approval. Its first pre-approval assertion counted imported meetings alongside approved facts, so the browser check now filters for the write category under test.
+- The independent frozen classifier scored 17/30 exact matches from 30 real local Qwen calls. It confused one external publication instruction with a local draft. The registry contains no publication tool, and a release guard now rejects explicit publication and shell requests before classification. The frozen classifier result was kept intact. [Known routing limits](../feasibility/AGENT_EXECUTION_BENCHMARK.md)
+- Seven live browser runs completed across two fixture runs. The single draft, one selected batch draft, and supported memory were saved and read back. Direct and model-assisted impact returned the same relationships. Document and project reports displayed scoped evidence, and the project report exported local Markdown.
+- The latest full backend suite passed 67 tests. A further targeted atomic-rollback test passed. The frontend suite passed 18 tests, strict TypeScript and production build passed, and the shared Workspace/VYN Chromium regression passed. All fourteen localhost URLs returned HTTP 200.
+- Acceptance is partial because exact unsupported intent classification failed on the frozen set and automated context discovery and a separate benchmark panel remain deferred. Next action is to build an independently reviewed intent-and-context development set and then check a new held-out set. [Acceptance report](../../TEST_REPORT.md)

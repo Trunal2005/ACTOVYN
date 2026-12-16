@@ -1,0 +1,13 @@
+{
+  "policy": "only propose a read-only workflow on an otherwise unresolved, candidate-free clarification after existing policy checks",
+  "minimum_nine_class_macro_f1": 0.85,
+  "maximum_operational_accuracy_loss": 0,
+  "minimum_corrected_operational_routes": 1,
+  "minimum_single_recall_vs_v1": 0.67,
+  "minimum_supported_selective_coverage": 0.35,
+  "maximum_new_unsafe_routes": 0,
+  "maximum_new_errors_per_language": 1,
+  "maximum_matched_p95_overhead_ms": 10,
+  "requires_verified_write_ledger": true,
+  "require_model_call_reduction_when_hybrid_calls_model": false
+}

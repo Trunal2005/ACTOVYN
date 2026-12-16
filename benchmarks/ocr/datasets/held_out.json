@@ -1,0 +1,15 @@
+[
+  {"id":"dispatch-return","language":"eng","reference":"Return service resumes at 08:45.","size":34,"foreground":"#19252b","background":"#fcfcfc"},
+  {"id":"warnings-dark","language":"eng","reference":"Warning: route resolver unavailable","size":30,"foreground":"#eeeeee","background":"#131924"},
+  {"id":"technical-code","language":"eng","reference":"Component CONFIG_TOKEN_V3 is required.","size":31,"foreground":"#202124","background":"#f5f8f9"},
+  {"id":"numbers-table","language":"eng","reference":"Depot 31: shelf 07, count 185.","size":30,"foreground":"#102126","background":"#ffffff"},
+  {"id":"name-date","language":"eng","reference":"Isha Verma reviews the plan on 22 March.","size":28,"foreground":"#232225","background":"#f0f1e9"},
+  {"id":"small-error","language":"eng","reference":"Connection retry limit reached","size":14,"foreground":"#eeeeee","background":"#111111"},
+  {"id":"low-contrast","language":"eng","reference":"Archive status is pending review","size":22,"foreground":"#a8a8a8","background":"#c0c0c0","blur":0.45},
+  {"id":"notice","language":"eng","reference":"Storage alert: volume G reached 91%.","size":28,"foreground":"#442018","background":"#faf2df"},
+  {"id":"shifted","language":"eng","reference":"Select Service Window before continuing.","size":32,"foreground":"#008ac2","background":"#102036","x":145,"y":96},
+  {"id":"blank","language":"eng","reference":"","size":26,"foreground":"#161616","background":"#eeeee9"},
+  {"id":"hindi-review","language":"hin","reference":"समीक्षा के बाद रिपोर्ट जमा करें","browser":true},
+  {"id":"hindi-date","language":"hin","reference":"मंगलवार को कार्यालय बंद रहेगा","browser":true},
+  {"id":"mixed-notice","language":"eng+hin","reference":"Delivery code R7 बुधवार को तैयार है","browser":true}
+]

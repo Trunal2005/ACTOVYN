@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ACTOVYN synthetic routing observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["case_id", "split", "route", "gold_intent", "observed_intent", "model_calls", "outcome"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "split": {"enum": ["development", "frozen"]},
+    "route": {"enum": ["direct", "model"]},
+    "gold_intent": {"type": "string"},
+    "observed_intent": {"type": ["string", "null"]},
+    "model_digest": {"type": ["string", "null"]},
+    "model_calls": {"type": "integer", "minimum": 0},
+    "planning_ms": {"type": ["number", "null"], "minimum": 0},
+    "tool_ms": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0}},
+    "approval": {"enum": ["approved", "rejected", "cancelled", "unnecessary"]},
+    "outcome": {"type": "string"},
+    "actual_writes": {"type": "integer", "minimum": 0},
+    "verified": {"type": "boolean"},
+    "independent_human_review": {"type": "boolean"}
+  }
+}

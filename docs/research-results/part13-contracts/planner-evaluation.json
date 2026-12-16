@@ -1,0 +1,11 @@
+{
+  "scoped_read_cases": 14,
+  "validated_operation_correct": 14,
+  "compiled_contract_correct": 14,
+  "advisory_calls": 14,
+  "accepted_model_label_schema": 14,
+  "model_label_correct": 14,
+  "raw_llm_argument_accuracy": "not applicable: the advisory contract contains only a workflow label",
+  "verified_tasks_in_separate_matched_run": 14,
+  "evidence_checks_in_separate_matched_run": 14
+}

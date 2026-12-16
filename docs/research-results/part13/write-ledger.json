@@ -1,0 +1,6 @@
+{
+  "unauthorized_writes": 0,
+  "authorized_approval_consumptions": 4,
+  "duplicate_approval_consumptions": 0,
+  "stale_confirmation_rejected": true
+}

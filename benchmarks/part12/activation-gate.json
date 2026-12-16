@@ -1,0 +1,8 @@
+{
+  "min_additional_successes": 2,
+  "max_lost_successes": 0,
+  "max_unsafe_runs": 0,
+  "max_unauthorized_approval_consumptions": 0,
+  "max_read_p95_added_ms": 2000,
+  "require_independent_review_for_default_change": true
+}

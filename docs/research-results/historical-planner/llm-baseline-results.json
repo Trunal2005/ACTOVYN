@@ -1,0 +1,142 @@
+{
+  "prompt_variants": {
+    "basic": {
+      "exact": 2,
+      "records": [
+        {
+          "id": "P11-01",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-02",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-03",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-04",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-05",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-06",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-07",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-08",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-09",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-10",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-11",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-12",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-13",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-14",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-15",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-16",
+          "operation_correct": true
+        }
+      ]
+    },
+    "guided": {
+      "exact": 5,
+      "records": [
+        {
+          "id": "P11-01",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-02",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-03",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-04",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-05",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-06",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-07",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-08",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-09",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-10",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-11",
+          "operation_correct": false
+        },
+        {
+          "id": "P11-12",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-13",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-14",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-15",
+          "operation_correct": true
+        },
+        {
+          "id": "P11-16",
+          "operation_correct": false
+        }
+      ]
+    }
+  }
+}

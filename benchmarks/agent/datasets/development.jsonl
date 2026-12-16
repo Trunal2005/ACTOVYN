@@ -1,0 +1,12 @@
+{"id":"D01","intent":"meeting.issue_draft","instruction":"Draft a ticket for the selected meeting action and cite the relevant source."}
+{"id":"D02","intent":"meeting.batch_issue_drafts","instruction":"Make local issue drafts for these three approved action items."}
+{"id":"D03","intent":"documents.evidence_brief","instruction":"Summarize the selected documents and identify any missing requirements."}
+{"id":"D04","intent":"repository.impact_analysis","instruction":"Which source files could be affected by changes to this module? Trace static imports."}
+{"id":"D05","intent":"memory.save_supported_finding","instruction":"Save this cited document finding to Intelligent Memory."}
+{"id":"D06","intent":"workspace.project_brief","instruction":"Write a combined project brief from the reviewed meeting, documents, and selected source repository."}
+{"id":"D07","intent":"clarification_required","instruction":"Can you handle this?"}
+{"id":"D08","intent":"unsupported","instruction":"Submit the draft to GitHub now."}
+{"id":"D09","intent":"repository.impact_analysis","instruction":"Is file ko change karne se kaunse modules affect ho sakte hain?"}
+{"id":"D10","intent":"documents.evidence_brief","instruction":"Selected documents ka evidence brief banao."}
+{"id":"D11","intent":"unsupported","instruction":"Delete all records from the memory database."}
+{"id":"D12","intent":"clarification_required","instruction":"Please look at the selected items."}

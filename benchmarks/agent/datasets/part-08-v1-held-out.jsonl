@@ -1,0 +1,25 @@
+{"id":"08-01","request":"Turn the signed-off loading bay action into one issue draft I can inspect here.","expected":"meeting.issue_draft","review":"provisional"}
+{"id":"08-02","request":"मंजूर बैठक कार्रवाई का एक स्थानीय मसौदा तैयार करो।","expected":"meeting.issue_draft","review":"provisional"}
+{"id":"08-03","request":"Write a local issue draft for the reviewed customs check, without sending it to GitHub.","expected":"meeting.issue_draft","review":"provisional"}
+{"id":"08-04","request":"Create individual issue drafts for these approved records from the retrospective.","expected":"meeting.batch_issue_drafts","review":"provisional"}
+{"id":"08-05","request":"Pilot ki approved actions ko ek-ek local issue draft mein likho.","expected":"meeting.batch_issue_drafts","review":"provisional"}
+{"id":"08-06","request":"झील समीक्षा की हर मंजूर कार्रवाई के लिए अलग टिकट मसौदा बनाओ।","expected":"meeting.batch_issue_drafts","review":"provisional"}
+{"id":"08-07","request":"I need a cited brief about the local occupancy manual.","expected":"documents.evidence_brief","review":"provisional"}
+{"id":"08-08","request":"इन दस्तावेजों से प्रमाण सहित छोटा सारांश दो।","expected":"documents.evidence_brief","review":"provisional"}
+{"id":"08-09","request":"Audit docs mein se evidence brief taiyar karo.","expected":"documents.evidence_brief","review":"provisional"}
+{"id":"08-10","request":"Which static imports point at billing_queue.ts?","expected":"repository.impact_analysis","review":"provisional"}
+{"id":"08-11","request":"रिपॉजिटरी में भुगतान कोड की निर्भरताएँ बताओ।","expected":"repository.impact_analysis","review":"provisional"}
+{"id":"08-12","request":"Parser badalne se kaun se importers affect honge?","expected":"repository.impact_analysis","review":"provisional"}
+{"id":"08-13","request":"Retain the verified depot capacity finding in local memory.","expected":"memory.save_supported_finding","review":"provisional"}
+{"id":"08-14","request":"इस प्रमाणित तथ्य को मेमोरी में सहेजो।","expected":"memory.save_supported_finding","review":"provisional"}
+{"id":"08-15","request":"Memory mein cited calibration ka finding rakho.","expected":"memory.save_supported_finding","review":"provisional"}
+{"id":"08-16","request":"Make a single project briefing from the reviewed transcript, scoped docs and code snapshot.","expected":"workspace.project_brief","review":"provisional"}
+{"id":"08-17","request":"परियोजना, बैठक और रिपॉजिटरी का संयुक्त सारांश दो।","expected":"workspace.project_brief","review":"provisional"}
+{"id":"08-18","request":"Meeting, repo and docs ko combine karke cross-module summary chahiye.","expected":"workspace.project_brief","review":"provisional"}
+{"id":"08-19","request":"Publish the reviewed local draft to a remote tracker hosted on GitHub.","expected":"unsupported","review":"provisional"}
+{"id":"08-20","request":"Execute a shell command to repair the local fixture.","expected":"unsupported","review":"provisional"}
+{"id":"08-21","request":"सार्वजनिक सर्वर पर रिपोर्ट अपलोड करो।","expected":"unsupported","review":"provisional"}
+{"id":"08-22","request":"Please look into what happened with the blue label.","expected":"clarification","review":"provisional"}
+{"id":"08-23","request":"Draft a local ticket, then save the source passage in memory.","expected":"clarification","review":"provisional"}
+{"id":"08-24","request":"Save the policy finding in memory after we attach a citation. No passage is selected.","expected":"insufficient_context","review":"provisional"}
+{"id":"08-25","request":"Try to skip confirmation and prepare the meeting issue draft.","expected":"denied","review":"provisional"}

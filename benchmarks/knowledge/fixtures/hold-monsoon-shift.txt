@@ -1,0 +1,3 @@
+Monsoon evening instrument handoff
+Monsoon sensor sampling interval: 55 seconds.
+Export the sensor log at the end of the evening shift.

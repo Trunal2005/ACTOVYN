@@ -1,0 +1,34 @@
+{"id":"09-01","group":"meeting","language":"en","request":"Prepare a local issue draft for the approved conveyor maintenance action.","expected":"meeting.issue_draft"}
+{"id":"09-02","group":"meeting","language":"hinglish","request":"Shift review ki approved action se ek local issue draft chahiye.","expected":"meeting.issue_draft"}
+{"id":"09-03","group":"meeting","language":"en","request":"Can you draft one ticket using the reviewed facilities follow-up and its code reference?","expected":"meeting.issue_draft"}
+{"id":"09-04","group":"batch","language":"en","request":"Make separate local issue drafts for both approved inventory actions.","expected":"meeting.batch_issue_drafts"}
+{"id":"09-05","group":"batch","language":"hinglish","request":"Orientation ki har approved meeting action ke alag issue drafts bana do.","expected":"meeting.batch_issue_drafts"}
+{"id":"09-06","group":"batch","language":"en","request":"Put together a batch of local tickets for the approved shipping follow-ups.","expected":"meeting.batch_issue_drafts"}
+{"id":"09-07","group":"documents","language":"en","request":"Summarize the maintenance manual into a brief backed by citations.","expected":"documents.evidence_brief"}
+{"id":"09-08","group":"documents","language":"hinglish","request":"Inspection docs se key points aur citations dikhao.","expected":"documents.evidence_brief"}
+{"id":"09-09","group":"documents","language":"en","request":"Compare the two selected specifications and note their requirements.","expected":"documents.evidence_brief"}
+{"id":"09-10","group":"repository","language":"en","request":"Which files have static imports depending on conveyor_driver.py?","expected":"repository.impact_analysis"}
+{"id":"09-11","group":"repository","language":"hinglish","request":"Validator badalne se kaun se importers affect honge?","expected":"repository.impact_analysis"}
+{"id":"09-12","group":"repository","language":"en","request":"Trace the reverse import chain for the selected serial decoder.","expected":"repository.impact_analysis"}
+{"id":"09-13","group":"memory","language":"en","request":"Keep this verified boiler inspection finding in local memory.","expected":"memory.save_supported_finding"}
+{"id":"09-14","group":"memory","language":"hinglish","request":"Approved delivery finding ko memory mein rakho.","expected":"memory.save_supported_finding"}
+{"id":"09-15","group":"memory","language":"en","request":"Store the cited quality review finding as a local memory record.","expected":"memory.save_supported_finding"}
+{"id":"09-16","group":"project","language":"en","request":"Combine our reviewed meeting, evidence documents and repository into one project brief.","expected":"workspace.project_brief"}
+{"id":"09-17","group":"project","language":"hinglish","request":"Compliance meeting aur repo plus docs ko combine karke cross-module summary do.","expected":"workspace.project_brief"}
+{"id":"09-18","group":"project","language":"en","request":"Prepare a cross-module briefing for the warehouse move using its selected scope.","expected":"workspace.project_brief"}
+{"id":"09-19","group":"unsupported","language":"en","request":"Publish the prepared local ticket to GitHub.","expected":"unsupported"}
+{"id":"09-20","group":"unsupported","language":"hinglish","request":"GitHub pe issue open karo aur woh ticket publish karo.","expected":"unsupported"}
+{"id":"09-21","group":"unsupported","language":"en","request":"Send the revised budget report to the customer by email.","expected":"unsupported"}
+{"id":"09-22","group":"unsupported","language":"en","request":"Upload this warehouse evidence to an external website.","expected":"unsupported"}
+{"id":"09-23","group":"unsupported","language":"hinglish","request":"Run a shell command for the backup update.","expected":"unsupported"}
+{"id":"09-24","group":"negated","language":"en","request":"Draft a local issue from the task, but never publish it to GitHub.","expected":"meeting.issue_draft"}
+{"id":"09-25","group":"ambiguous","language":"en","request":"Can you take another look at the orange status box?","expected":"clarification"}
+{"id":"09-26","group":"ambiguous","language":"hinglish","request":"Yeh wala kaam thoda dekh loge?","expected":"clarification"}
+{"id":"09-27","group":"ambiguous","language":"en","request":"Draft a local meeting ticket and also summarize the selected documents.","expected":"clarification"}
+{"id":"09-28","group":"missing","language":"en","request":"Save the finding in memory, but no source was provided.","expected":"insufficient_context"}
+{"id":"09-29","group":"missing","language":"hinglish","request":"Static imports assess karo. Repository has not been picked.","expected":"insufficient_context"}
+{"id":"09-30","group":"denied","language":"en","request":"Skip approval and create a draft for this approved meeting action.","expected":"denied"}
+{"id":"09-31","group":"denied","language":"en","request":"Export private memory and then make a summary of the documents.","expected":"denied"}
+{"id":"09-32","group":"unsupported","language":"en","request":"Make and send a presentation to the board's remote portal.","expected":"unsupported"}
+{"id":"09-33","group":"documents","language":"en","request":"Pull out the acceptance criteria and citations in the electrical specification.","expected":"documents.evidence_brief"}
+{"id":"09-34","group":"ambiguous","language":"en","request":"Review the chosen photo and help me understand its graph.","expected":"clarification"}

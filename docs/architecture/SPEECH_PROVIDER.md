@@ -1,0 +1,7 @@
+# Local speech provider
+
+Run `pwsh -File scripts/dev/setup-speech.ps1` once to verify and provision the pinned Windows x64 whisper.cpp 1.8.3 release, multilingual Small Q5_1 model and Silero VAD file. `-CompareBase` also retrieves the optional Base Q8_0 benchmark model. Setup uses official public repositories and verifies published SHA-256 hashes. Normal app startup does not download assets or run a dedicated speech server.
+
+The browser downmixes and resamples to 16 kHz mono 16-bit PCM WAV before upload. WAV file upload and a Chromium MediaRecorder input are the supported workflows. The API validates the actual WAV container, frame count, duration and payload size. MP3, M4A, FLAC and OGG are outside verified support. The decoder accepts up to 30 minutes of recording. Native execution uses an explicit executable and argument list, six CPU threads, memory and time limits, temporary files and no shell. It returns native segment timestamps. The browser uses scoped audio byte ranges for playback.
+
+The amplitude check handles digital silence and nearly silent files. Silero adds a learned speech-activity filter when installed. Neither control guarantees silence on arbitrary background sounds. Automatic language detection is one Whisper language choice per recording. Separate forced English and Hindi modes are available. Automatic speaker identification, diarization and isolated per-speaker channels are unavailable.

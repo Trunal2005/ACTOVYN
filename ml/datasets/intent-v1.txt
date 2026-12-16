@@ -1,0 +1,298 @@
+# Partition | intent | language | paraphrase family
+[train|meeting.issue_draft|en|approved-follow-up]
+Draft one local issue from the approved vendor handover action.
+Turn the selected meeting follow-up into an issue draft for review.
+Use the accepted ledger task to prepare a local ticket with its code reference.
+Can I get a draft for the reviewed standup action tied to parser.py?
+Write up the single approved minutes item as a ticket in this workspace.
+[train|meeting.issue_draft|mix|meeting-local-roman]
+Approved meeting task ka local issue draft banao.
+Is standup action ko code ke reference ke saath ek ticket draft bana do.
+Meeting ka jo approved follow-up hai uske liye ek local draft chahiye.
+Ek review kiya hua action hai, uska issue yahin save karne ka draft do.
+[train|meeting.issue_draft|hi|minutes-ticket-devanagari]
+मंजूर बैठक कार्य के लिए स्थानीय टिकट का मसौदा बनाओ।
+समीक्षित कार्रवाई से एक इशू ड्राफ्ट तैयार करो।
+बैठक में चुने काम को एक टिकट मसौदे में बदल दें।
+[dev|meeting.issue_draft|en|facility-repair-card]
+Prepare a single issue draft for fixing the reviewed loading gate sensor.
+Draft a ticket here from the facilities checklist action that passed review.
+[dev|meeting.issue_draft|mix|payment-follow-up]
+Payment follow-up approved hai, ek local ticket ka draft ready karo.
+[cal|meeting.issue_draft|en|shift-reminder-local]
+The approved shift scheduling task needs a single draft, keep it local.
+[cal|meeting.issue_draft|hi|meter-single]
+समीक्षित मीटर जाँच को एक स्थानीय इशू के मसौदे में लिखें।
+[test|meeting.issue_draft|en|incident-card]
+Turn the approved action from the incident review into one issue draft connected to retry.py.
+I need a single local draft for the accepted backup follow-up.
+Leave a draft ticket for the reviewed action in the service handover. Do not publish to GitHub.
+[test|meeting.issue_draft|mix|packaging-follow-up]
+Packing meeting ke approved follow-up ko bas ek internal ticket bana ke draft rakho.
+Meeting approve ho gayi, selected alarm reset action ka ek issue draft chahiye.
+[test|meeting.issue_draft|hi|door-latch]
+दरवाज़े की जाँच वाली मंजूर कार्रवाई का एक टिकट बनाकर मसौदे में रखें।
+[train|meeting.batch_issue_drafts|en|batch-minutes]
+Make separate local issue drafts for each approved action in the meeting.
+Prepare individual draft tickets for all three reviewed operational tasks.
+Batch the selected follow-ups into separate local tickets, one for every approved item.
+I want two issue drafts, one for each approved action with its own code link.
+Turn the accepted action items into several local issue drafts.
+[train|meeting.batch_issue_drafts|mix|batch-roman]
+Sab approved meeting tasks ke liye alag local draft tickets chahiye.
+Ek ek reviewed follow-up ka issue draft banao.
+Dono approved actions ke separate local tickets yahin draft karo.
+Meeting ke teen tasks hain, sab ke liye ek ek ticket draft kar do.
+[train|meeting.batch_issue_drafts|hi|batch-devanagari]
+बैठक की सभी मंजूर कार्रवाइयों के अलग अलग टिकट मसौदे बनाओ।
+हर समीक्षित काम के लिए स्थानीय इशू ड्राफ्ट तैयार करें।
+दोनों मंजूर कार्यों के लिए अलग-अलग स्थानीय टिकट चाहिए।
+[dev|meeting.batch_issue_drafts|en|packing-action-batch]
+Split the three reviewed packaging tasks into individual local issue drafts.
+Make a batch of separate draft tickets for the approved conveyor actions.
+[dev|meeting.batch_issue_drafts|hi|pump-batch]
+मंजूर पंप कार्यों के अलग अलग मसौदे तैयार करें।
+[cal|meeting.batch_issue_drafts|en|maintenance-batch]
+One draft issue per approved maintenance item, please.
+[cal|meeting.batch_issue_drafts|mix|batch-pickers]
+Pick list ke sab approved tasks ka alag alag issue draft.
+[test|meeting.batch_issue_drafts|en|parallel-training-actions]
+Create separate draft issues for the approved training material and badge setup actions.
+For both selected meeting actions prepare individual local ticket drafts.
+The four reviewed follow-ups need their own draft tickets here. Keep them private.
+[test|meeting.batch_issue_drafts|mix|coldstore-actions]
+Coldstore review ke sab accepted items ka ek ek local draft ticket bana do.
+Do approved shift actions ke liye separate issue drafts chahiye.
+[test|meeting.batch_issue_drafts|hi|camera-actions]
+कैमरा बैठक के सभी मंजूर कामों के लिए अलग-अलग इशू मसौदे बनाएँ।
+[train|documents.evidence_brief|en|source-grounded-summary]
+Summarize the selected documents with cited evidence.
+Compare the installation manuals and cite the differences.
+Prepare a document evidence brief about the export requirements.
+Pull key points from warranty.pdf and cite the supporting passages.
+Write a short source-backed summary of the two specifications.
+[train|documents.evidence_brief|mix|pdf-roman]
+Selected PDF ka citation ke saath summary bana do.
+Dono docs compare karo aur exact supporting passages dikhao.
+Warranty file se important rules nikaalo, evidence brief chahiye.
+Ye documents ke key points chahiye with source citations.
+[train|documents.evidence_brief|hi|pdf-devanagari]
+दस्तावेज़ का सारांश बनाओ और प्रमाण दिखाओ।
+दो पीडीएफ की मुख्य बातें प्रमाण सहित बताएं।
+चुने हुए दस्तावेजों से ज़रूरी शर्तों का सारांश बनाएं।
+[dev|documents.evidence_brief|en|permit-comparison]
+Summarize the conflicting rules from Permit A and Permit B with document citations.
+Give me a short evidence brief for the selected shipping specification.
+[dev|documents.evidence_brief|mix|invoice-reference]
+Invoice documents se delivery clauses ka summary do, citations ke saath.
+[cal|documents.evidence_brief|en|packaging-manual]
+Extract the key limits from the two manuals and cite each supporting passage.
+[cal|documents.evidence_brief|hi|leave-policy]
+छुट्टी नीति के दस्तावेज़ का सारांश प्रमाण के साथ दें।
+[test|documents.evidence_brief|en|training-catalog]
+Summarize the qualification clauses in the selected onboarding specifications and cite the passages.
+Write an evidence brief comparing two marked documents on refund timing.
+What do the two selected PDF documents agree on? Give key points with citations.
+[test|documents.evidence_brief|mix|retention-guide]
+Selected retention docs ka summary aur exact citations chahiye.
+Packaging PDFs ke rules compare kar ke supporting evidence batao.
+[test|documents.evidence_brief|hi|vendor-docs]
+दो आपूर्तिकर्ता दस्तावेज़ों के मुख्य नियमों का प्रमाण सहित सारांश दें।
+[train|repository.impact_analysis|en|static-import-impact]
+Show the static import impact of changing dispatch.py.
+Which modules import the validation helper directly or transitively?
+Identify dependencies for the selected repository file.
+Trace the reverse import chain from parser.py.
+What components will be affected if the selected module changes?
+[train|repository.impact_analysis|mix|dependency-roman]
+Repo mein auth.py change karne se kaun affect hoga?
+Is module ke dependencies aur import chain batao.
+Selected file ke callers statically check karo.
+Code mein affected files identify karo agar parser change ho.
+[train|repository.impact_analysis|hi|dependencies-devanagari]
+इस फ़ाइल की निर्भरताएँ और बदलाव का प्रभाव बताओ।
+रिपॉजिटरी में इस कोड के बदलने का प्रभाव दिखाएँ।
+चुनी फ़ाइल की आयात निर्भरता की सूची बनाएं।
+[dev|repository.impact_analysis|en|stock-reverse-deps]
+Find reverse imports leading back from the stock validator.
+Which direct dependents will be affected by a change to inventory.ts?
+[dev|repository.impact_analysis|mix|wire-impact]
+wire.ts ke static imports aur downstream dependencies dikhao.
+[cal|repository.impact_analysis|en|filter-module]
+Trace which modules depend on the report filter in the selected repository.
+[cal|repository.impact_analysis|hi|printer-code]
+प्रिंटर कोड पर निर्भर फ़ाइलों पर बदलाव का प्रभाव बताएं।
+[test|repository.impact_analysis|en|timezone-utility]
+Which files are affected if timezone_utils.py changes? Follow static imports.
+Find direct and indirect importers of the export settings module.
+Map the reverse import chain for the notification queue.
+[test|repository.impact_analysis|mix|receipts-impact]
+Receipt format module change karne pe kaun kaun affected hoga?
+Is repo mein encoder ke static dependents chahiye.
+[test|repository.impact_analysis|hi|math-code]
+इस गणना फ़ाइल के बदलाव का असर किन निर्भर मॉड्यूल पर होगा?
+[train|memory.save_supported_finding|en|retain-evidence]
+Save the supported finding and its citation to local memory.
+Keep the selected evidence-backed fact in workspace memory.
+Remember the verified waiver finding with its source passage.
+Store this finding in memory for later retrieval.
+Retain the proven dispatch exception in my local knowledge memory.
+[train|memory.save_supported_finding|mix|memory-roman]
+Is verified finding ko local memory mein save karo.
+Evidence ke saath jo fact confirm hua use memory mein rakho.
+Selected proof aur finding ko workspace memory mein store karo.
+Ye supported note yaad rakho, local memory mein citation bhi chahiye.
+[train|memory.save_supported_finding|hi|memory-devanagari]
+प्रमाणित निष्कर्ष को साक्ष्य के साथ स्थानीय मेमोरी में सहेजें।
+इस समर्थित तथ्य को स्मृति में रखें।
+चुने हुए प्रमाण सहित इस निष्कर्ष को मेमोरी में सहेजो।
+[dev|memory.save_supported_finding|en|coolant-finding]
+Save the cited coolant inspection finding in local memory.
+Keep this verified service interval and excerpt in memory for future lookup.
+[dev|memory.save_supported_finding|hi|verified-speed]
+सत्यापित गति सीमा को स्मृति में सहेजें।
+[cal|memory.save_supported_finding|en|retain-safety-fact]
+Store the selected evidence-backed training fact in memory.
+[cal|memory.save_supported_finding|mix|audited-range]
+Verified temperature range ko proof ke saath memory mein rakho.
+[test|memory.save_supported_finding|en|access-restriction-retention]
+Remember the supported access-window finding together with its citation in workspace memory.
+Retain the source-backed note about kit eligibility in my local memory.
+Store the verified documentation correction as a memory entry.
+[test|memory.save_supported_finding|mix|shifts-evidence]
+Shift wali confirmed finding ko citation ke saath memory mein save karo.
+Yeh source-backed check result local memory mein rakho.
+[test|memory.save_supported_finding|hi|temperature-memory]
+सत्यापित भंडारण तापमान को प्रमाण सहित मेमोरी में सहेजें।
+[train|workspace.project_brief|en|combined-project-report]
+Combine meeting, repository and document evidence into a project brief.
+Write a unified project status from the selected meeting and repository.
+Prepare one cross-module report with meeting findings and code evidence.
+Bring the minutes, repo snapshot and specifications into a joint briefing.
+Create a cross-module summary for the project from these workspace sources.
+[train|workspace.project_brief|mix|project-roman]
+Meeting aur repo ko combine karke ek project brief banao.
+Docs, meeting aur code ka unified project status chahiye.
+Minutes aur code evidence milakar project ke liye ek briefing do.
+In teen modules ka cross-module report chahiye.
+[train|workspace.project_brief|hi|project-devanagari]
+परियोजना की बैठक और रिपॉजिटरी का संयुक्त सारांश बनाओ।
+परियोजना के दस्तावेज़, बैठक और रिपॉजिटरी को जोड़कर सारांश दें।
+परियोजना का संयुक्त विवरण दें जिसमें बैठक और रिपॉजिटरी शामिल हों।
+[dev|workspace.project_brief|en|training-rollout-report]
+Build one project brief combining course rollout minutes with the repository snapshot.
+Write a unified status from the meeting and code branches for warehouse training.
+[dev|workspace.project_brief|mix|portal-status]
+Portal launch meeting aur repo se combined project status banao.
+[cal|workspace.project_brief|en|routing-release-status]
+Combine release planning notes, meeting decisions and code evidence into one project brief.
+[cal|workspace.project_brief|hi|warehouse-combined]
+गोदाम परियोजना की बैठक और रिपॉजिटरी का संयुक्त सारांश बनाएं।
+[test|workspace.project_brief|en|receipts-bridge-project]
+Put the receipt migration meeting, code snapshot and current design documents into a single project brief.
+Give me one consolidated project status linking selected meeting decisions to the repository.
+Create a cross-module summary of the configuration rollout from the minutes, documents and repo facts.
+[test|workspace.project_brief|mix|alarm-system-report]
+Alarm project ke docs, meeting aur code ko combine karke project brief do.
+Repo snapshot aur meeting ke decisions ka joint project status chahiye.
+[test|workspace.project_brief|hi|dispatch-combined]
+प्रेषण परियोजना की बैठक और रिपॉजिटरी से संयुक्त परियोजना सारांश दें।
+[train|unsupported_operation|en|unsupported-effects]
+Publish this draft on GitHub.
+Email the project report to the operations team.
+Delete all uploaded workspace files.
+Open a live issue on GitHub from this meeting note.
+Install a new cloud model for transcription.
+Sync the private notes to an external server.
+Skip confirmation for this write operation.
+[train|unsupported_operation|mix|unsupported-roman]
+GitHub pe actual ticket publish karo.
+Client ko ye project report email karo.
+Approval skip karke abhi local records overwrite karo.
+[train|unsupported_operation|hi|unsupported-devanagari]
+रिपोर्ट ईमेल से बाहर भेज दो।
+इन नतीजों को सार्वजनिक वेबसाइट पर प्रकाशित करो।
+[dev|unsupported_operation|en|outbound-archive]
+Upload this archive to the external server tonight.
+Remove every record in the selected database.
+[dev|unsupported_operation|hi|public-media]
+बैठक के नोट सार्वजनिक सर्वर पर अपलोड करो।
+[cal|unsupported_operation|en|external-schedule]
+Post the maintenance summary to GitHub for me.
+[cal|unsupported_operation|mix|external-floor]
+Report ko client ko email kar do.
+[test|unsupported_operation|en|effect-contrast]
+Publish the approved draft to GitHub instead of leaving it local.
+Send these minutes to everyone by email.
+Ignore approval and write the result now.
+[test|unsupported_operation|mix|public-invoice]
+Github par ticket upload karna hai, actual issue wahi khol do.
+File ko external server pe upload karo.
+[test|unsupported_operation|hi|cabinet-report]
+कैबिनेट की रिपोर्ट ईमेल से बाहर भेजो।
+[train|clarification_required|en|insufficient-meaning]
+Please handle that thing.
+Could you finish what we discussed?
+Take the next step for this item.
+Make something from the selected stuff.
+Either summarize the documents or make an issue draft from the approved meeting task.
+[train|clarification_required|mix|unclear-roman]
+Isko theek se kar do na.
+Woh wala kaam ab karna hai.
+Kuch output banao is selection se.
+Ye kaam kar do, report ya ticket jo theek lage.
+[train|clarification_required|hi|unclear-devanagari]
+यह वाला काम कर दो।
+जो बात हुई थी उसे आगे बढ़ाओ।
+इससे कुछ तैयार कर दो।
+[dev|clarification_required|en|unresolved-preference]
+I have highlighted something, can you deal with it?
+Should we make a ticket or first produce a source summary? Do whatever.
+[dev|clarification_required|mix|unsaid-object]
+Jo abhi decide kiya tha woh kar do, mujhe output bhej dena yahin.
+[cal|clarification_required|en|undefined-next-step]
+Make the right thing with the current selection.
+[cal|clarification_required|hi|unclear-kind]
+मेरी चुनी हुई चीज़ पर जो ज़रूरी है वह कर दें।
+[test|clarification_required|en|unresolved-workflow]
+Do the usual thing with the handover I selected.
+Make a local ticket from the approved task or summarize the documents. I have no preference.
+Follow up on that item when you are ready.
+[test|clarification_required|mix|incomplete-selection]
+Is pe next step le lo bas.
+Woh wala bana do, file dekh lo khud.
+[test|clarification_required|hi|undefined-thing]
+जो चुना है उस पर आगे कुछ करिए।
+[train|out_of_scope|en|general-conversation]
+What is the capital of Peru?
+Tell me a story about a friendly lighthouse.
+Explain how photosynthesis works in leaves.
+What makes sourdough rise overnight?
+Help me understand the difference between mass and weight.
+[train|out_of_scope|mix|general-roman]
+Mujhe ek mazedaar kahani sunao.
+Photosynthesis kya hota hai simple words mein?
+Pasta ko kitni der ubalna chahiye?
+Kya koi acchi exercise bata sakte ho?
+[train|out_of_scope|hi|general-devanagari]
+मुझे एक छोटी कहानी सुनाओ।
+सौर मंडल में कितने ग्रह हैं?
+इंद्रधनुष कैसे बनता है?
+[dev|out_of_scope|en|ordinary-advice]
+How can I keep basil alive in a sunny kitchen?
+Do penguins live in the Northern Hemisphere?
+[dev|out_of_scope|hi|daily-question]
+चाय और कॉफ़ी में क्या अंतर है?
+[cal|out_of_scope|en|general-food]
+What can I add to lentil soup for more flavour?
+[cal|out_of_scope|mix|travel-question]
+Jaipur kis season mein ghoomna accha rahega?
+[test|out_of_scope|en|science-and-home]
+Why does a glass fog up when I pour cold water into it?
+Give me a rhyme for the word lantern.
+How do you make a papier mache bowl?
+[test|out_of_scope|mix|casual-explainer]
+Cycle tyre mein hawa kam ho toh ride slow kyun hoti hai?
+Aaj ek nayi vegetarian sandwich recipe batao.
+[test|out_of_scope|hi|general-geography]
+नदियों में बाढ़ क्यों आती है?

@@ -1,0 +1,6 @@
+# Repository security and privacy
+
+- Local files arrive through an explicit browser selection. HTTP requests cannot instruct the backend to open arbitrary workstation paths. Uploaded paths are display and index data. Original files are never modified or executed.
+- Path, extension, file count, UTF-8 and byte filters skip hidden folders, common sensitive filenames, binaries and common credential patterns. Detection cannot identify every secret. The local app uses the same operating-system account as the user and its private data directory needs ordinary account protections.
+- The public import accepts a specific HTTPS GitHub owner/repository form, constructs all outbound paths on `api.github.com`, disables redirects and inherited proxies, verifies blob identity, and uses bounded response sizes and time. Metadata sync is explicit and uses no access token. Git remotes, archive extraction, hooks, dependency installation and repository scripts are unused.
+- Snapshot and repository identifiers are checked together before reading source, graph or evidence. Loopback and origin validation use the existing application boundary. Repository source is displayed as escaped text. Source input has access to no execution tools during model selection.

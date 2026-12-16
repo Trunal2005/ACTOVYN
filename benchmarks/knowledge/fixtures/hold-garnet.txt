@@ -1,0 +1,2 @@
+Garnet operating guide.
+All archival snapshots are copied every Tuesday morning. A restore drill is performed at the end of each quarter.

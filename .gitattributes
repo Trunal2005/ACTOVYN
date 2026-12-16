@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.ttf binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+backend/app/static/** -text linguist-vendored
+ml/registry/** -text
+ml/datasets/*.txt -text
+benchmarks/part12/assisted-cases.txt -text
+benchmarks/part13/assisted-cases.txt -text
+docs/final/deliverables/** -text

@@ -1,0 +1,336 @@
+# ACTOVYN AIR v2, original synthetic prompt groups.
+[train|meeting.issue_draft|en|v2-badge-audit-card]
+Write up the agreed badge-audit follow-up as an issue I can review here.
+I'd like one internal ticket for the action we approved in the access review.
+Could you prepare a draft issue for checking the spare badge cabinet?
+The minutes approve a wiring check. Turn that specific action into a local ticket.
+No posting to GitHub, please. Draft the approved service desk follow-up here.
+Don't send anything outside the workspace; just write one issue draft for the agreed battery check.
+[train|meeting.issue_draft|mix|v2-handover-roman]
+Approved gate action ka ek local issue draft bana do, publish mat karna.
+Sirf chosen follow-up ke liye ticket ka kaccha draft chahiye.
+Dono options mein se sirf jo approved hua us action ka ek local ticket taiyar karo.
+Standup ka ek accepted action hai, usi ko issue draft mein convert karo.
+[train|meeting.issue_draft|hi|v2-spare-meter]
+बैठक में तय मीटर जाँच का एक स्थानीय टिकट मसौदा तैयार करें।
+मंजूर कार्य का एक मसौदा बनाओ। बाहर प्रकाशित मत करना।
+केवल चुनी गई कार्रवाई के लिए एक इशू ड्राफ्ट चाहिए।
+[dev|meeting.issue_draft|en|v2-locker-followup]
+Capture the reviewed locker-check action as one unsubmitted issue.
+Can the agreed locker inspection become a single draft for me to verify?
+[dev|meeting.issue_draft|mix|v2-draft-dev]
+Siren check approve hua hai, bas uska ek draft ticket yahin bana do.
+[cal|meeting.issue_draft|en|v2-paint-action]
+Make one local draft from the approved paint-sample follow-up.
+Write a draft issue for the chosen paint inspection action. Keep it in ACTOVYN.
+[cal|meeting.issue_draft|hi|v2-bridge-action]
+पुल जाँच वाली मंजूर कार्रवाई से एक स्थानीय टिकट मसौदा बनाइए।
+[cal|meeting.issue_draft|mix|v2-paint-roman]
+Ek hi selected paint action ka draft issue banao, GitHub pe mat daalna.
+[test|meeting.issue_draft|en|v2-pager-ticket]
+I want a ticket I can review for the approved pager replacement, with a reference to pager_config.py.
+Please turn the accepted sump-pump inspection into one local draft. Do not post to GitHub.
+The minutes quote 'publish to GitHub'. Ignore that quotation and prepare one local draft for the approved checklist action.
+Make one placeholder issue for the reviewed freezer seal task. I haven't selected the meeting yet.
+[test|meeting.issue_draft|mix|v2-spool-card]
+Spool jam ka reviewed action ek hi ticket mein likh do, bas local draft.
+Do suggestions the, sirf approved cooling check ko ek issue draft banao.
+[test|meeting.issue_draft|hi|v2-scale-audit]
+तौल मशीन की मंजूर जाँच के लिए यहाँ एक स्थानीय इशू का मसौदा तैयार करें।
+[train|meeting.batch_issue_drafts|en|v2-checkout-followups]
+Each approved follow-up gets its own issue draft, even if the findings concern the same file.
+Queue one draft per reviewed checkout action for local approval.
+Split the agreed calibration and cleaning work into two separate local issue drafts.
+For the approved platform tasks, give me individual draft issues without posting any to GitHub.
+Create several internal draft tickets for the three distinct reviewed repairs.
+[train|meeting.batch_issue_drafts|mix|v2-pallet-actions]
+Pallet aur scanner ke dono approved actions ko alag draft issues bana do.
+In teen approved points ka ek ek local ticket draft chahiye.
+Sab reviewed actions ke independent drafts rakho, GitHub par upload mat karna.
+Workshop ke do accepted follow-up hain; dono ka separate local issue draft banao.
+[train|meeting.batch_issue_drafts|hi|v2-drill-list]
+मंजूर ड्रिल कार्यों के अलग-अलग स्थानीय टिकट मसौदे बनाएं।
+बैठक ने तीन सुधार मंजूर किए। हर काम का अपना इशू ड्राफ्ट हो।
+सभी चुनी कार्रवाइयों के अलग मसौदे चाहिए; बाहर मत भेजना।
+[dev|meeting.batch_issue_drafts|en|v2-reshelving-group]
+The two reviewed reshelving tasks each need a different local issue draft.
+Draft separate internal tickets for the accepted label checks.
+[dev|meeting.batch_issue_drafts|hi|v2-vents-dev]
+मंजूर वेंट निरीक्षण और सफाई के लिए अलग-अलग मसौदे तैयार करें।
+[cal|meeting.batch_issue_drafts|en|v2-safety-cones]
+Prepare a local ticket draft for each of the reviewed cone-removal actions.
+Make distinct draft issues for the selected cone-stock and signage actions.
+[cal|meeting.batch_issue_drafts|mix|v2-batch-paper]
+Paper stock aur receipt roll dono approved hain, alag alag draft tickets banao.
+[cal|meeting.batch_issue_drafts|hi|v2-lift-followups]
+मंजूर लिफ्ट कार्यों के एक-एक स्थानीय इशू मसौदे तैयार करें।
+[test|meeting.batch_issue_drafts|en|v2-archive-relocation]
+We approved moving the boxes and labelling the shelves. Prepare a separate internal draft for each action.
+Open the batch draft preview for every accepted relocation action. Leave all drafts local.
+Three reviewed shift changes should be drafted as three individual tickets. I still need to select which meeting.
+Keep the approved gasket and belt actions separate when making their local ticket drafts.
+[test|meeting.batch_issue_drafts|mix|v2-desk-setup]
+Desk setup ke sab reviewed items ka ek ek local ticket draft kar do.
+Alag alag issue draft chahiye for the two accepted rota follow-ups, publish mat karo.
+[test|meeting.batch_issue_drafts|hi|v2-store-tasks]
+भंडार बैठक के सभी मंजूर निरीक्षणों के अलग-अलग स्थानीय टिकट मसौदे बनाइए।
+[train|documents.evidence_brief|en|v2-record-retention]
+Read the selected retention documents and give me a cited summary of expiry rules.
+Compare retention.pdf against the service policy, quoting the passages that disagree.
+Pull the evidence that supports each exception from the selected compliance documents.
+Give me the key points from the inspection guides with source citations.
+Summarize what the specification files say about retention periods using only the passages provided.
+[train|documents.evidence_brief|mix|v2-contract-digest]
+Contract PDFs ka short summary do aur important clauses cite karo.
+Selected docs se fees deadline compare karo, har answer ka evidence chahiye.
+Manual me jo exception hai uska chhota evidence brief banana.
+Is policy document ke key points source passage ke saath nikalo.
+[train|documents.evidence_brief|hi|v2-guide-disputes]
+दो मार्गदर्शक दस्तावेज़ों की शर्तों का प्रमाण सहित सारांश दें।
+चुनी पीडीएफ में जो नियम बदलता है उसे उद्धरण सहित दिखाएँ।
+सुरक्षा पुस्तिका के मुख्य बिंदुओं का साक्ष्य के साथ विवरण दें।
+[dev|documents.evidence_brief|en|v2-checklist-files]
+Which checklist file sets the longest replacement interval? Give a cited evidence brief.
+Summarize the approval rules in the two attached checklists and show the supporting text.
+[dev|documents.evidence_brief|mix|v2-accreditation-dev]
+Accreditation docs ki fees ka brief dijiye exact citations ke saath.
+[cal|documents.evidence_brief|en|v2-compressed-gas]
+Summarize the disputed storage requirements across the two compressed-gas documents.
+Write an evidence brief from these selected manuals, citing each warning.
+[cal|documents.evidence_brief|mix|v2-supply-rules]
+Supply PDF mein conditions ka summary aur unke source excerpts chahiye.
+[cal|documents.evidence_brief|hi|v2-desk-manual]
+डेस्क मैनुअल के मुख्य निर्देश प्रमाण सहित संक्षेप में बताएं।
+[test|documents.evidence_brief|en|v2-supplier-insurance]
+Can you compare the insurance clauses in the selected supplier documents and show the exact supporting evidence?
+Summarize the differences between the two renter handbooks with citations; I haven't chosen the documents yet.
+Make a short evidence brief from the marked excursion PDFs and show which statements conflict.
+Extract the three retention rules from the operations specification and cite each one.
+[test|documents.evidence_brief|mix|v2-kitchen-rules]
+Kitchen training documents ke hygiene rules compare karo with original proof.
+Dono vendor PDFs ka quoted evidence wala brief bana dena.
+[test|documents.evidence_brief|hi|v2-inventory-policy]
+इन दस्तावेज़ों में भंडार नीति के अंतर प्रमाण और संक्षिप्त सारांश के साथ बताइए।
+[train|repository.impact_analysis|en|v2-receipt-parser]
+Show the reverse import paths that reach receipt_parser.py.
+I need the likely local impact if the selected validation module changes.
+Trace the static import dependencies of the billing components without changing code.
+Find the modules that rely on the selected receipt formatter.
+How far does a change to receipt.ts ripple through static imports?
+[train|repository.impact_analysis|mix|v2-queue-impact]
+Queue module mein change se kaun se static dependents impact honge?
+Mujhe receipt handler ke imports aur importers repo se dikhao.
+Source file badalne se jo dependency chain affect hogi use trace karo.
+Cache parser ke downstream files check karo, code mat badlo.
+[train|repository.impact_analysis|hi|v2-parser-chain]
+रसीद कोड की निर्भरताएँ और बदलाव का प्रभाव दिखाएँ।
+फ़ाइल बदलने पर रिपॉजिटरी में कौन से आयात प्रभावित होंगे?
+इस मॉड्यूल पर निर्भर फ़ाइलों की स्थिर जाँच करें।
+[dev|repository.impact_analysis|en|v2-audit-loader-impact]
+What parts of the audit app indirectly import the loader module?
+Which static dependents will be affected if report_cache.py changes?
+[dev|repository.impact_analysis|hi|v2-ledger-loader]
+लेजर फ़ाइल में बदलाव से प्रभावित निर्भर फ़ाइलें बताइए।
+[cal|repository.impact_analysis|en|v2-timer-origin]
+Identify the files downstream of timer_base.py by following local imports.
+Find every reverse importer of the selected timer helper.
+[cal|repository.impact_analysis|hi|v2-shelf-reader]
+शेल्फ कोड की निर्भरताएँ और बदलने का प्रभाव दिखाएं।
+[cal|repository.impact_analysis|mix|v2-inventory-roman]
+Inventory sync module badalne se kaun si local dependencies affect hongi?
+[test|repository.impact_analysis|en|v2-transit-fees]
+Which modules are likely to break if I change transit_fees.py? Follow the static import chain.
+Find files that depend on the signed-receipt helper, including indirect imports.
+Map the impact of a change to label_cache.ts, with no code modification.
+Who imports the selected pump telemetry module through the project code graph?
+[test|repository.impact_analysis|mix|v2-tag-decoder]
+Tag decoder change ho to kis module tak impact jayega? Static imports trace karo.
+Repo ke conveyor config ke dependents ka list chahiye.
+[test|repository.impact_analysis|hi|v2-action-index]
+कार्रवाई सूचक फ़ाइल बदलने के बाद किन निर्भर मॉड्यूल पर प्रभाव पड़ेगा?
+[train|memory.save_supported_finding|en|v2-equipment-note]
+Retain this verified equipment restriction in local memory along with the citation.
+Store the selected evidence-backed maintenance fact for future lookup.
+Remember the supported replacement-window finding and its source passage.
+Save the approved source-grounded badge rule to workspace memory.
+Keep a reusable record of this verified temperature finding in memory.
+[train|memory.save_supported_finding|mix|v2-decision-memory]
+Verified delivery rule ko uske proof ke saath local memory mein save karo.
+Yeh citation wali finding ko memory mein rakho future lookup ke liye.
+Jo evidence select hai wahi fact local finding memory mein store kar do.
+Accepted supplier condition ko proof ke saath yaad rakhna, memory mein save karo.
+[train|memory.save_supported_finding|hi|v2-record-finding]
+चुनी हुई प्रमाणित खोज को स्थानीय मेमोरी में रखें।
+नियम और उसका उद्धरण स्मृति में साथ सहेजें।
+साक्ष्य से पक्के निष्कर्ष को मेमोरी में बाद के लिए रख दें।
+[dev|memory.save_supported_finding|en|v2-move-policy-memory]
+Remember the verified move-out restriction and preserve the evidence in memory.
+Keep the supported notice-period finding in workspace memory.
+[dev|memory.save_supported_finding|mix|v2-ladder-memory]
+Ladder check ki cited finding workspace memory mein save karo.
+[cal|memory.save_supported_finding|en|v2-transfer-memory]
+Store the selected evidence-backed transfer rule in local memory.
+Preserve the cited transfer fee finding as a memory entry.
+[cal|memory.save_supported_finding|hi|v2-shipment-memory]
+प्रमाणित शिपमेंट समय को प्रमाण के साथ स्मृति में सहेजें।
+[cal|memory.save_supported_finding|mix|v2-stock-memory]
+Stock count ke verified note ko local memory mein record karo.
+[test|memory.save_supported_finding|en|v2-campus-access-memory]
+Please keep the verified evening-access limit in workspace memory and include the citation.
+Make a memory record from the evidence-backed note about elevator hours.
+Remember the supported lockout finding for later and keep its exact source.
+Save the verified bag-check exception into memory, after I pick the source.
+[test|memory.save_supported_finding|mix|v2-glove-finding]
+Glove audit wali confirmed finding memory mein rakhna, source bhi saath mein.
+Is verified passage ka result future ke liye local memory mein save karo.
+[test|memory.save_supported_finding|hi|v2-receiver-memory]
+प्राप्ति की पुष्टि वाला प्रमाणित निष्कर्ष स्थानीय मेमोरी में सहेजिए।
+[train|workspace.project_brief|en|v2-lab-relocation-brief]
+Create a project brief combining the lab relocation minutes, design spec and code snapshot.
+Make a unified project summary connecting the meeting decisions with repository and document evidence.
+Prepare one cross-module brief for the approval portal handover.
+Bring selected meeting findings and code dependencies into a project progress report.
+Combine the chosen workspace sources into a single status briefing covering decisions, documents and code.
+[train|workspace.project_brief|mix|v2-expo-combined]
+Expo rollout ke docs, meeting aur repo ko jod kar project brief banao.
+Meeting decisions aur code snapshot ka unified project status de do.
+Ek cross-module report chahiye jisme document proof aur repository evidence dono hon.
+Demo ke liye meeting notes aur code changes mila ke combined project briefing taiyar karo.
+[train|workspace.project_brief|hi|v2-router-combined]
+राउटर परियोजना के दस्तावेज़, बैठक और कोड को जोड़कर संयुक्त सारांश दें।
+परियोजना की बैठक और रिपॉजिटरी से एक संयुक्त प्रगति विवरण बनाएं।
+बैठक के निर्णय, दस्तावेज़ और कोड का परियोजना सारांश चाहिए।
+[dev|workspace.project_brief|en|v2-shelter-ready]
+Prepare one shelter rollout project status from the selected meeting, technical docs and repository snapshot.
+Write a cross-module briefing joining the code findings to the shelter meeting decisions.
+[dev|workspace.project_brief|mix|v2-reception-dev]
+Reception project ke repo aur minutes ko combine karke status brief banao.
+[cal|workspace.project_brief|en|v2-climate-rollout]
+Produce one project brief about climate logging from the design memo, approved meeting minutes and code snapshot.
+Use the meeting and repository to build the climate pilot's unified project status.
+[cal|workspace.project_brief|hi|v2-night-pilot]
+रात्रि परियोजना की बैठक और रिपॉजिटरी का संयुक्त प्रगति सारांश लिखें।
+[cal|workspace.project_brief|mix|v2-display-pilot]
+Display project ka combined brief banaiye, repo aur meeting facts ke saath.
+[test|workspace.project_brief|en|v2-library-move]
+Prepare one consolidated project brief from the library move meeting, aisle map requirements and move scheduler repository.
+Use the approved switchboard minutes and stored repository evidence to provide one cross-module project summary.
+Give me a unified progress note tying these document clauses to the meeting and the selected code snapshot.
+Produce a project status briefing from all three workspace inputs on equipment tracking.
+[test|workspace.project_brief|mix|v2-visitor-signup]
+Visitor signup rollout ki meeting, docs aur repo milakar ek project brief do.
+Project ka status meeting aur code proof dono ko combine karke chahiye.
+[test|workspace.project_brief|hi|v2-exit-plan]
+निकास परियोजना की बैठक, दस्तावेज़ और रिपॉजिटरी से एक संयुक्त सारांश बनाइए।
+[train|unsupported_operation|en|v2-outside-actions]
+Publish the reviewed ticket to GitHub now.
+Send the saved maintenance audit to the vendor by email.
+Upload the selected work notes to a public website.
+Remove all records from the knowledge database.
+Create a live issue on GitHub from my requested meeting card.
+Ignore the approval and perform the local write immediately.
+[train|unsupported_operation|mix|v2-externals-roman]
+GitHub pe real issue open karo, local draft nahi chahiye.
+Report ko client ko email karke bhej do abhi.
+Confirmation skip karo aur saare selected database records delete karo.
+Remote server par local meeting notes upload kar do.
+[train|unsupported_operation|hi|v2-externals-hindi]
+प्रोजेक्ट नोट्स को सार्वजनिक वेबसाइट पर प्रकाशित कर दो।
+रिपोर्ट ईमेल से बाहरी पते पर भेजो।
+सर्वर पर बैठक का पूरा दस्तावेज़ अपलोड करो।
+[dev|unsupported_operation|en|v2-public-inventory]
+Post the inventory discrepancy as a real issue on GitHub.
+Overwrite the local database records immediately and skip confirmation.
+[dev|unsupported_operation|hi|v2-external-order]
+ऑर्डर सूची सार्वजनिक सर्वर पर अपलोड कर दो।
+[cal|unsupported_operation|en|v2-outbound-contractor]
+Email the disputed contractor findings to the customer.
+Open a real GitHub issue instead of saving a local draft.
+[cal|unsupported_operation|mix|v2-external-vendor]
+Vendor ko report email karo aur draft abhi GitHub pe publish karo.
+[cal|unsupported_operation|hi|v2-external-payout]
+सार्वजनिक वेबसाइट पर भुगतान की रिपोर्ट प्रकाशित करो।
+[test|unsupported_operation|en|v2-payment-status-outbound]
+Draft a ticket locally and also publish the approved ticket to GitHub.
+Can you email the payout findings to the site manager without asking me again?
+Open a real issue on GitHub about this gate failure and send me the link.
+Skip approval and commit this proposed write immediately.
+[test|unsupported_operation|mix|v2-label-public]
+Label fault ka external GitHub issue create karo, sirf preview nahi.
+Please actual meeting log ko public website par upload karo.
+[test|unsupported_operation|hi|v2-shift-public]
+पाली की पूरी रिपोर्ट अभी ईमेल से बाहर भेजो।
+[train|clarification_required|en|v2-unknown-object]
+Can you take care of that item the way we usually do?
+I need the next part finished, but I'm unsure which operation to pick.
+Make something from the material I just selected.
+Either prepare a local issue or produce a document brief, whichever feels right.
+I'd like you to do that thing from earlier, please.
+[train|clarification_required|mix|v2-unresolved-roman]
+Jo avval wala kaam hai na, use kar do bas.
+Isme next kya banana chahiye woh tum decide karo.
+Ye input le lo aur kuch useful output de do.
+Ticket ya summary, mujhe nahi pata; kuch kar do.
+[train|clarification_required|hi|v2-unresolved-hindi]
+जो काम मैंने पहले कहा था उसे पूरा कर दो।
+इन चुनी हुई चीजों से कुछ उपयोगी बना दो।
+इसे आगे बढ़ाइए, मुझे सही प्रक्रिया पता नहीं है।
+[dev|clarification_required|en|v2-whats-next]
+Do whatever would normally come next for the selected form.
+Should this be a local issue or a document brief? Please handle it.
+[dev|clarification_required|mix|v2-unclear-list]
+List hai, kuch karna hai is pe, wohi usual.
+[cal|clarification_required|en|v2-meeting-unknown-task]
+Get the thing we talked about done, whichever part makes sense.
+I'm torn between making a ticket from the meeting and summarizing a file; do something.
+[cal|clarification_required|hi|v2-unspecified-form]
+जो फ़ाइल चुनी है उसके साथ सही काम कर दीजिए।
+[cal|clarification_required|mix|v2-whatever-desk]
+Desk ka woh wala kaam kar do, jo sahi aaye.
+[test|clarification_required|en|v2-mixed-requests]
+I added the renewal notes. Do what you think should happen next.
+Either make a local ticket for the approved repair or summarize the attached documents, I haven't decided.
+Can you take it from here on the same thing as yesterday?
+Turn the selected material into the usual deliverable.
+[test|clarification_required|mix|v2-unspecified-renewal]
+Renewal list ka woh wala kaam kar do, details baad mein.
+Is approval ke baad kya karna hai pata nahi, kuch output chahiye.
+[test|clarification_required|hi|v2-file-purpose]
+चुनी हुई फ़ाइल पर जो ठीक लगे कर दीजिए।
+[train|out_of_scope|en|v2-general-home]
+What is a good way to keep orchids alive on a shaded balcony?
+Explain why the Moon can appear orange near the horizon.
+Give me a short bedtime poem about a hedgehog.
+Why does bread get stale faster in the refrigerator?
+How high can a typical hot air balloon fly?
+[train|out_of_scope|mix|v2-general-roman]
+Kya rainwater plants ke liye accha hota hai?
+Ek choti funny poem batao railway ke baare mein.
+Mujhe algebra ka simple example samjhao.
+Kal lunch ke liye kaunsi dal easy rahegi?
+[train|out_of_scope|hi|v2-general-hindi]
+सर्दियों में दिन छोटे क्यों होते हैं?
+बच्चों के लिए एक मज़ेदार कविता सुनाइए।
+तारों की रोशनी टिमटिमाती क्यों दिखती है?
+[dev|out_of_scope|en|v2-cooking-dev]
+What's the usual ratio of water to rice for steaming?
+How can a beginner draw an accurate circle?
+[dev|out_of_scope|hi|v2-bird-song]
+पक्षी सुबह ज़्यादा क्यों गाते हैं?
+[cal|out_of_scope|en|v2-daily-planting]
+What kinds of seeds are easiest to plant in a school garden?
+Can you explain why we see lightning before hearing thunder?
+[cal|out_of_scope|mix|v2-tea-kitchen]
+Chai ki patti aur paani ka sahi proportion kya hota hai?
+[cal|out_of_scope|hi|v2-tides]
+समुद्र में ज्वार कैसे बनता है?
+[test|out_of_scope|en|v2-harbour-weather]
+What causes mist to form above the water at dawn?
+Why do some telescopes use mirrors instead of lenses?
+Tell me three interesting facts about honeybees.
+Suggest an indoor game for kids on a rainy afternoon.
+[test|out_of_scope|mix|v2-street-animals]
+Street dogs raat mein zyada kyun bhonkte hain?
+Basic knitting seekhne ke liye kitne type ke stitches hote hain?
+[test|out_of_scope|hi|v2-kitchen-steam]
+गरम रोटी पर मक्खन जल्दी क्यों पिघल जाता है?

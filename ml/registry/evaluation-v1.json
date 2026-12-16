@@ -1,0 +1,556 @@
+{
+  "manifest": {
+    "schema": 1,
+    "version": "1.0.0",
+    "candidate": "lr-char",
+    "artifact": "intent-v1.json",
+    "size_bytes": 1720205,
+    "sha256": "5306b25f9137d33e9e852368820291541b556d23027a572cea7106c140e7fbff",
+    "dataset_sha256": "b8fc0ac5d8ac1660694b1310501454cf1f1fdd0b01573574fe3e5c44e8f4687e",
+    "dataset_rows": 207,
+    "training_library": "scikit-learn 1.7.2",
+    "calibration": "temperature scaling",
+    "approval_authority": false,
+    "activation": "shadow-only",
+    "serialize_ms": 197.5672
+  },
+  "splits": {
+    "train": {
+      "rows": 108,
+      "families": 27,
+      "languages": {
+        "en": 47,
+        "mix": 35,
+        "hi": 26
+      },
+      "classes": {
+        "meeting.issue_draft": 12,
+        "meeting.batch_issue_drafts": 12,
+        "documents.evidence_brief": 12,
+        "repository.impact_analysis": 12,
+        "memory.save_supported_finding": 12,
+        "workspace.project_brief": 12,
+        "unsupported_operation": 12,
+        "clarification_required": 12,
+        "out_of_scope": 12
+      }
+    },
+    "dev": {
+      "rows": 27,
+      "families": 18,
+      "languages": {
+        "en": 18,
+        "mix": 5,
+        "hi": 4
+      },
+      "classes": {
+        "meeting.issue_draft": 3,
+        "meeting.batch_issue_drafts": 3,
+        "documents.evidence_brief": 3,
+        "repository.impact_analysis": 3,
+        "memory.save_supported_finding": 3,
+        "workspace.project_brief": 3,
+        "unsupported_operation": 3,
+        "clarification_required": 3,
+        "out_of_scope": 3
+      }
+    },
+    "cal": {
+      "rows": 18,
+      "families": 18,
+      "languages": {
+        "en": 9,
+        "hi": 5,
+        "mix": 4
+      },
+      "classes": {
+        "meeting.issue_draft": 2,
+        "meeting.batch_issue_drafts": 2,
+        "documents.evidence_brief": 2,
+        "repository.impact_analysis": 2,
+        "memory.save_supported_finding": 2,
+        "workspace.project_brief": 2,
+        "unsupported_operation": 2,
+        "clarification_required": 2,
+        "out_of_scope": 2
+      }
+    },
+    "test": {
+      "rows": 54,
+      "families": 27,
+      "languages": {
+        "en": 27,
+        "mix": 18,
+        "hi": 9
+      },
+      "classes": {
+        "meeting.issue_draft": 6,
+        "meeting.batch_issue_drafts": 6,
+        "documents.evidence_brief": 6,
+        "repository.impact_analysis": 6,
+        "memory.save_supported_finding": 6,
+        "workspace.project_brief": 6,
+        "unsupported_operation": 6,
+        "clarification_required": 6,
+        "out_of_scope": 6
+      }
+    }
+  },
+  "comparison": {
+    "selected": "lr-char",
+    "test_rows": 54,
+    "models": {
+      "majority": {
+        "dev": {
+          "accuracy": 0.1111111111111111,
+          "macro_f1": 0.022222222222222223
+        },
+        "test": {
+          "accuracy": 0.1111111111111111,
+          "macro_f1": 0.022222222222222223
+        }
+      },
+      "lexical": {
+        "dev": {
+          "accuracy": 0.8518518518518519,
+          "macro_f1": 0.8222222222222223
+        },
+        "test": {
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.810966810966811
+        }
+      },
+      "nb-word": {
+        "fit_ms": 20.9718,
+        "features": 1222,
+        "dev": {
+          "accuracy": 0.7777777777777778,
+          "macro_f1": 0.7264550264550264
+        },
+        "test": {
+          "accuracy": 0.8148148148148148,
+          "macro_f1": 0.8043678543678543
+        }
+      },
+      "lr-word": {
+        "fit_ms": 42.0816,
+        "features": 1222,
+        "dev": {
+          "accuracy": 0.8148148148148148,
+          "macro_f1": 0.7923280423280423
+        },
+        "test": {
+          "accuracy": 0.8888888888888888,
+          "macro_f1": 0.8741813741813742
+        }
+      },
+      "lr-char": {
+        "fit_ms": 278.9875,
+        "features": 7812,
+        "dev": {
+          "accuracy": 0.9259259259259259,
+          "macro_f1": 0.9248677248677247
+        },
+        "test": {
+          "accuracy": 0.9259259259259259,
+          "macro_f1": 0.9239834239834239
+        }
+      },
+      "lr-combined": {
+        "fit_ms": 277.6873,
+        "features": 9034,
+        "dev": {
+          "accuracy": 0.9259259259259259,
+          "macro_f1": 0.9238095238095239
+        },
+        "test": {
+          "accuracy": 0.9629629629629629,
+          "macro_f1": 0.9606837606837606
+        }
+      },
+      "svm-combined": {
+        "fit_ms": 61.1802,
+        "features": 9034,
+        "dev": {
+          "accuracy": 0.9259259259259259,
+          "macro_f1": 0.9248677248677247
+        },
+        "test": {
+          "accuracy": 0.9629629629629629,
+          "macro_f1": 0.9606837606837606
+        }
+      }
+    },
+    "languages": {
+      "en": {
+        "accuracy": 0.8888888888888888,
+        "macro_f1": 0.8878306878306879,
+        "count": 27
+      },
+      "mix": {
+        "accuracy": 0.9444444444444444,
+        "macro_f1": 0.9407407407407408,
+        "count": 18
+      },
+      "hi": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "count": 9
+      }
+    },
+    "group_bootstrap_95": {
+      "accuracy": [
+        0.8599285714285714,
+        0.982186059907834
+      ],
+      "macro_f1": [
+        0.7302029914529914,
+        0.9692307692307693
+      ]
+    }
+  },
+  "calibration": {
+    "temperature": 0.2,
+    "chosen_threshold": 0.85,
+    "calibration_rows": 18,
+    "test_uncalibrated": {
+      "log_loss": 1.0966342987781748,
+      "multiclass_brier": 0.4899501501415655,
+      "ece": 0.5646491805507622,
+      "bins": [
+        {
+          "start": 0.0,
+          "count": 8,
+          "confidence": 0.17092466533929507,
+          "accuracy": 1.0
+        },
+        {
+          "start": 0.2,
+          "count": 28,
+          "confidence": 0.32124001356001025,
+          "accuracy": 0.8571428571428571
+        },
+        {
+          "start": 0.4,
+          "count": 14,
+          "confidence": 0.4717741706933663,
+          "accuracy": 1.0
+        },
+        {
+          "start": 0.6000000000000001,
+          "count": 4,
+          "confidence": 0.6354970395392665,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "test_calibrated": {
+      "log_loss": 0.21388284057515172,
+      "multiclass_brier": 0.11181196580161587,
+      "ece": 0.06197162650223956,
+      "bins": [
+        {
+          "start": 0.2,
+          "count": 1,
+          "confidence": 0.3388140564969415,
+          "accuracy": 1.0
+        },
+        {
+          "start": 0.4,
+          "count": 8,
+          "confidence": 0.4804386314703353,
+          "accuracy": 0.625
+        },
+        {
+          "start": 0.6000000000000001,
+          "count": 3,
+          "confidence": 0.6977875911268812,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "start": 0.8,
+          "count": 42,
+          "confidence": 0.9658231389047639,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "selected_threshold_metrics": {
+      "threshold": 0.85,
+      "minimum_margin": 0.3,
+      "accepted": 39,
+      "coverage": 0.7222222222222222,
+      "error": 0.0
+    },
+    "risk_coverage": [
+      {
+        "threshold": 0.3,
+        "minimum_margin": 0.3,
+        "accepted": 47,
+        "coverage": 0.8703703703703703,
+        "error": 0.02127659574468085
+      },
+      {
+        "threshold": 0.5,
+        "minimum_margin": 0.3,
+        "accepted": 46,
+        "coverage": 0.8518518518518519,
+        "error": 0.021739130434782608
+      },
+      {
+        "threshold": 0.65,
+        "minimum_margin": 0.3,
+        "accepted": 44,
+        "coverage": 0.8148148148148148,
+        "error": 0.022727272727272728
+      },
+      {
+        "threshold": 0.75,
+        "minimum_margin": 0.3,
+        "accepted": 43,
+        "coverage": 0.7962962962962963,
+        "error": 0.023255813953488372
+      },
+      {
+        "threshold": 0.85,
+        "minimum_margin": 0.3,
+        "accepted": 39,
+        "coverage": 0.7222222222222222,
+        "error": 0.0
+      },
+      {
+        "threshold": 0.9,
+        "minimum_margin": 0.3,
+        "accepted": 38,
+        "coverage": 0.7037037037037037,
+        "error": 0.0
+      },
+      {
+        "threshold": 0.95,
+        "minimum_margin": 0.3,
+        "accepted": 32,
+        "coverage": 0.5925925925925926,
+        "error": 0.0
+      },
+      {
+        "threshold": 0.98,
+        "minimum_margin": 0.3,
+        "accepted": 25,
+        "coverage": 0.46296296296296297,
+        "error": 0.0
+      },
+      {
+        "threshold": 1.0,
+        "minimum_margin": 0.3,
+        "accepted": 0,
+        "coverage": 0.0,
+        "error": null
+      }
+    ]
+  },
+  "confusion": {
+    "labels": [
+      "clarification_required",
+      "documents.evidence_brief",
+      "meeting.batch_issue_drafts",
+      "meeting.issue_draft",
+      "memory.save_supported_finding",
+      "out_of_scope",
+      "repository.impact_analysis",
+      "unsupported_operation",
+      "workspace.project_brief"
+    ],
+    "counts": [
+      [
+        5,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "per_class": {
+    "clarification_required": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "documents.evidence_brief": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "meeting.batch_issue_drafts": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "meeting.issue_draft": {
+      "precision": 0.8,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7272727272727273,
+      "support": 6.0
+    },
+    "memory.save_supported_finding": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "out_of_scope": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.9090909090909091,
+      "support": 6.0
+    },
+    "repository.impact_analysis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "unsupported_operation": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "workspace.project_brief": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "provider_comparisons": {
+    "hybrid": {
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.810966810966811,
+      "model_calls": 0
+    },
+    "raw Qwen": {
+      "accuracy": 0.6481481481481481,
+      "macro_f1": 0.6142175725509058,
+      "model_calls": 54
+    },
+    "embedding logistic regression": {
+      "accuracy": 0.9814814814814815,
+      "macro_f1": 0.9813519813519815,
+      "fit_ms": 78.5563
+    }
+  },
+  "activation": {
+    "decision": "shadow-only",
+    "default": "hybrid",
+    "gate": {
+      "min_macro_f1": 0.85,
+      "minimum_group_accuracy": 0.7,
+      "allowed_operational_accuracy_loss": 0,
+      "minimum_model_call_reduction": 1,
+      "maximum_new_unsupported_routes": 0,
+      "approval_ledger_required": true
+    },
+    "frozen_route_comparisons": 54,
+    "measured_shadow_route_changes": 0,
+    "learned_prediction_differences": 11,
+    "model_calls_saved_by_shadow": 0,
+    "activation_passed": false,
+    "reason": "Shadow predictions do not control execution. Zero model calls have been shown to be saved by an independently eligible assisted policy."
+  }
+}

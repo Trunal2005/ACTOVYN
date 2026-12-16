@@ -1,0 +1,15 @@
+.repo-scope{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}
+.repo-scope select{min-height:35px}.repo-grid{margin-top:10px}
+.repo-public-source{border-top:1px solid var(--border);padding-top:10px}
+.repo-public-source[open] summary{margin-bottom:12px}
+.repo-list{max-height:440px;overflow:auto;list-style:none;padding:0;margin:10px 0}
+.repo-list li{border-top:1px solid var(--border);padding:7px 0}
+.repo-list small{display:block;color:var(--muted);font-size:11px;padding:3px 2px}
+.repo-edge{display:flex;flex-wrap:wrap;gap:6px}.repo-edge span:last-child{color:var(--text)}
+.repo-source h2{font-size:15px;margin:11px 0 8px}.repo-source pre{overflow:auto;max-height:420px;padding:8px 0;background:var(--bg-secondary);border:1px solid var(--border);font-size:12px;line-height:1.65}
+.repo-source pre span{display:block;width:max-content;min-width:100%;padding:0 8px}.repo-source b{display:inline-block;min-width:4em;color:var(--muted);font-weight:400}
+.repo-line-active{background:#163740;color:#e1f7ff}
+@media(max-width:580px){.repo-scope{grid-template-columns:1fr}}
+.repo-comparison{margin-block:var(--space-4)}
+.repo-comparison .knowledge-form{max-width:430px;margin-top:var(--space-3)}
+.repo-comparison pre{max-height:360px;overflow:auto}

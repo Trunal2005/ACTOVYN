@@ -1,0 +1,12 @@
+[
+  {"id":"workshop-banner","language":"eng","foreground":"#152832","background":"#f6f3ed","size":37,"reference":"Workshop opens at 07:45 on Friday.","identifier":"07:45"},
+  {"id":"dark-terminal","language":"eng","foreground":"#c6f2e8","background":"#151d26","size":27,"reference":"MODULE_CHECK: invoice_queue_v4.py","identifier":"invoice_queue_v4.py"},
+  {"id":"small-label","language":"eng","foreground":"#1b1b1b","background":"#f4f4f4","size":12,"reference":"Review item ID AXT-4391 before filing.","identifier":"AXT-4391"},
+  {"id":"serial-alert","language":"eng","foreground":"#2b251b","background":"#e8dfd0","size":25,"reference":"Serial SN-7824 has no battery reading.","identifier":"SN-7824"},
+  {"id":"pale-receipt","language":"eng","foreground":"#82817d","background":"#adaca7","size":24,"reference":"Receipt 48251: received three cartons.","identifier":"48251"},
+  {"id":"hindi-light","language":"hin","foreground":"#121717","background":"#f8f7f2","size":36,"reference":"अगली बैठक मंगलवार को सुबह होगी।","identifier":"मंगलवार"},
+  {"id":"hindi-dark","language":"hin","foreground":"#e7e8f1","background":"#141927","size":31,"reference":"नई रसीद की जाँच करें।","identifier":"रसीद"},
+  {"id":"mixed-delivery","language":"eng+hin","foreground":"#152832","background":"#dbe9ed","size":32,"reference":"Dispatch संख्या K2 मंगलवार को तैयार है।","identifier":"K2"},
+  {"id":"mixed-small","language":"eng+hin","foreground":"#c9ccd8","background":"#222337","size":15,"reference":"Report ID TX-609 अभी जाँच में है।","identifier":"TX-609"},
+  {"id":"pale-hindi","language":"hin","foreground":"#6f706e","background":"#a9aba7","size":28,"reference":"अंतिम प्रतिलिपि तैयार है।","identifier":"प्रतिलिपि"}
+]

@@ -1,0 +1,2 @@
+Cedar hardware acceptance notes.
+Backup cadence: every Thursday at 18:00. The local recovery media goes in cabinet C7.

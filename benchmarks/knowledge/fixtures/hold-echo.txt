@@ -1,0 +1,2 @@
+Echo lab experiment records.
+The solvent lot identifier is M47-P. The second trial used the green control tape.

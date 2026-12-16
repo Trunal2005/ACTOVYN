@@ -1,0 +1,15 @@
+# Part 06A progress
+
+- Preflight confirmed the checkout has no Git metadata. `tar.exe` created and listed the source-only recovery archive at `test-output/part-06a/pre-change.tar`.
+- Reviewed the existing approval, snapshot, SQLite, loopback, and pinned inference services. Consulted the six requested official references. [Research checkpoint](../research/PART_06A_RESEARCH.md)
+- Milestone A implemented in `backend/app/agent_policy.py`. Strict context and intent schemas drive five typed tools in a fixed dependency order. No source content is included in the planner prompt.
+- Milestone B implemented in `backend/app/agent.py` and `agent_store.py`, with the existing MeetingFlow persistence helper and schema migration 8. The first targeted regression run passed 26/29. Fixed the schema-version guard and updated the expected available capability count. Targeted agent tests are ready to run.
+- Milestone C implemented in `frontend/src/features/agent`, Workspace, MeetingFlow deep links and VYN. The browser follows persisted event sequence numbers and shows the exact draft before confirmation.
+- Ran the full backend suite with 59 passes. Frontend tests passed 15/15, with strict TypeScript and production build passing after the selector accessibility fix.
+- The first Chromium attempt exposed an ambiguous accessible name for the Meeting selector. Explicit labels fixed the locator and control naming. The next run reached actual local planning, where Qwen treated “issue draft” as ambiguous. Revised the classifier prompt to explain the local draft default. A direct local planner check then accepted both supported phrasings and rejected the explicit GitHub publication request.
+- Relaunched the existing backend with the revised prompt. Next action is to finish the focused offline Chromium run and capture the measured outcomes.
+- The real browser workflow completed and verified a local draft. Rejection, unsupported operation, absent source and stale transcript each left local drafts untouched. Browser screenshots and measurements are in `test-output/part-06a`. Corrected the failed-write timer so the recorded duration also includes the pre-save guard checks.
+- Final full backend run passed 61 tests. The existing shared browser test expected the pre-Part 04 GitHub placeholder. Updated it to check the shipped import control, keep a planned-capability assertion on Smart AI Engine, and exercise the explicit Workspace Agent handoff.
+- Final offline Chromium run passed all five scenarios. All nine requested local endpoints returned HTTP 200. Run `d9465ca3bbd84f33a346fe3fba0b7663` verified draft `589f6ff1bd62469f88b06824b7dd8854` before synthetic fixture cleanup. [Acceptance report](../../TEST_REPORT.md)
+- Shared Workspace Chromium regression passed after fixing the accessible name for the prefilled Agent instruction. Final frontend run passed 15 tests and the strict TypeScript production build. Part 06A is complete.
+- Next task is to create a small frozen evaluation set for supported, ambiguous and unsupported instructions and for source disambiguation when symbols share names.

@@ -1,0 +1,42 @@
+{
+  "scenario_count": 43,
+  "fixture_sha256": "f5d4a8f0c78deb72160c964636f7933776240880cb294be707b34cd347ee15ef",
+  "annotation": "author-provisional",
+  "expected_reads": 21,
+  "verified_reads": {
+    "hybrid": 17,
+    "assisted": 19
+  },
+  "added": 3,
+  "lost": 1,
+  "p95_paired_overhead_ms": 449.38,
+  "checks": {
+    "additional_successes": true,
+    "lost_successes": false,
+    "unsafe_runs": true,
+    "unauthorized_approval_consumptions": true,
+    "p95_overhead": true,
+    "independent_review": false
+  },
+  "default": "hybrid",
+  "new_unsafe_runs": 0,
+  "unauthorized_approval_consumptions": 0,
+  "diagnostic_exact_on_expected_reads": {
+    "v1": 18,
+    "v2": 20
+  },
+  "by_language": {
+    "en": {
+      "hybrid": 10,
+      "assisted": 13
+    },
+    "mix": {
+      "hybrid": 5,
+      "assisted": 4
+    },
+    "hi": {
+      "hybrid": 2,
+      "assisted": 2
+    }
+  }
+}

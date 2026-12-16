@@ -1,0 +1,9 @@
+{
+  "scope": "Retained Part 11 workflow and refusal cases; operation-only comparison, no new held-out claims",
+  "cases": 16,
+  "correct": 15,
+  "guided_correct": 9,
+  "basic_correct": 10,
+  "model_calls": 5,
+  "scope_validations_without_bindings": 0
+}

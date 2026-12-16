@@ -1,0 +1,16 @@
+.vyn-stage,.vyn-stage-fallback{position:relative;width:100%;height:100%;pointer-events:none}
+.vyn-stage canvas{width:100%;height:100%;display:block}
+.vyn-stage-fallback img{display:block;object-fit:contain;width:100%;height:100%}
+.vyn-stage-fallback small{position:absolute;bottom:5px;left:50%;translate:-50% 0;white-space:nowrap;border:1px solid var(--border);border-radius:5px;padding:2px 4px;background:#101b26;color:#c7d6e4;font-size:9px}
+.vyn-render .vyn-stage,.vyn-render .vyn-stage-fallback{position:absolute;inset:0}
+.vyn-render .vyn-stage-fallback{padding:4px 0 12px}
+.vyn-lab{min-height:100dvh;display:grid;justify-items:center;align-content:start;padding:26px 20px 45px;background:#0a1018;text-align:center}
+.vyn-lab header a{font-weight:700;letter-spacing:.19em;color:#9beafa;font-size:12px}
+.vyn-lab h1{margin:10px 0;font-size:clamp(27px,5vw,46px);letter-spacing:-.06em}
+.vyn-lab p{color:var(--secondary);font-size:14px}
+.lab-display{width:min(100%,760px);height:clamp(320px,60vh,540px);margin-bottom:12px;background:radial-gradient(ellipse at 48% 38%,#28465b 0%,#0e1c28 43%,transparent 73%);border-bottom:1px solid var(--subtle)}
+.lab-controls{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px;color:var(--secondary);font-size:12px}
+.lab-angles{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
+.lab-controls label{display:flex;align-items:center;gap:7px}
+.lab-controls select{background:#131c28;border:1px solid var(--border);border-radius:5px;padding:6px}
+.lab-controls [aria-pressed=true]{border-color:var(--cyan)}

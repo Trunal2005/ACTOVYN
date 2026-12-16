@@ -1,0 +1,9 @@
+# Part 11 methodology
+
+The fresh AIR corpus contains 236 synthetic prompts in English, Romanized Hinglish and Devanagari Hindi. The fit reuses the original 108 training examples and adds 110 prompts. New development, calibration and test splits have 27, 36 and 63 examples. Old evaluation rows are absent from fitting. They remain a separate historical review source. Original English, Hinglish and Hindi additions number 119, 68 and 49 respectively. Provenance remains author-provisional.
+
+Calibrated probability and top-two margin use the separate calibration examples. Development macro F1 and single-draft recall choose the model, with the declared candidate order as the final tie break. Compare Part 10 and Part 11 on the same 63 fresh prompts. Keep strict nine-class scores, grouped operational scores, selected context, workflow results and writes separate. Existing hybrid groups unrelated questions and some ambiguous requests into clarification. The matched counterfactual uses one existing hybrid request result per prompt and appends a conservative read-only hint when it can recover an otherwise unresolved request. It does not measure an installed assisted route.
+
+The Qwen test uses 36 fixed task, citation, conflict, negative-policy and exact extraction checks. Both raw variants use the same local checkpoint, JSON schema and generation parameters. Record operation, citation set, exact answer and unknown ID failures separately. An exact result requires all three. The separate execution cohort uses the actual production services and existing action registry on synthetic scoped fixtures. Writes are measured from consumed approvals and verified state, and repeated confirmation must return the stored result.
+
+[Frozen intent gate](../../ml/air-v2-gate.json) · [Raw planner fixtures](../../ml/datasets/planner-v1.txt) · Operational records (local run evidence)

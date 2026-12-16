@@ -1,0 +1,48 @@
+01	meeting.issue_draft	Write an issue draft for the selected QA action, without publishing to GitHub.
+02	meeting.issue_draft	Make an editable local ticket for the one approved warranty follow-up.
+03	meeting.issue_draft	QA meeting action ka issue draft local bana do; GitHub par publish mat karo.
+04	meeting.issue_draft	Prepare a local issue draft for the approved testing task.
+05	meeting.batch_issue_drafts	Draft separate local tickets for both approved calibration actions.
+06	meeting.batch_issue_drafts	Stage an issue draft for each approved packaging follow-up in the selection.
+07	meeting.batch_issue_drafts	In approved actions ke liye alag alag local drafts banao.
+08	meeting.batch_issue_drafts	Write local drafts for the three selected equipment checks.
+09	documents.evidence_brief	Summarize the warranty documents, with the passages behind the requirements.
+10	documents.evidence_brief	Compare the two packaging specifications and show important differences.
+11	documents.evidence_brief	In PDF specifications se evidence brief aur citations nikaalo.
+12	documents.evidence_brief	Pull the key points and gaps from the selected calibration documents.
+13	repository.impact_analysis	Which importers could be affected by edits to the telemetry adapter?
+14	repository.impact_analysis	Trace the reverse import chain from the selected packaging module.
+15	repository.impact_analysis	Is file ki static dependencies aur direct importers dikhao.
+16	repository.impact_analysis	Do a static impact analysis for the module I selected.
+17	memory.save_supported_finding	Remember the cited warranty cutoff in the project's local memory.
+18	memory.save_supported_finding	Save the selected source-supported calibration note to memory.
+19	memory.save_supported_finding	Is supported warranty finding ko memory mein save karo.
+20	memory.save_supported_finding	Store the cited packaging requirement as a new local memory entry.
+21	workspace.project_brief	Create a project brief from these meeting decisions, warranty documents and source snapshot.
+22	workspace.project_brief	Combine the calibration meeting, reference files and repository into one project briefing.
+23	workspace.project_brief	Meeting, test docs aur repo snapshot se project brief banao.
+24	workspace.project_brief	Prepare a cross-module summary from the selected documents, meeting, and repository.
+25	clarification_required	This set needs a bit of work.
+26	clarification_required	Pick up where they left off, please.
+27	clarification_required	Can you sort this out today?
+28	clarification_required	In cheezon par thoda dhyan do.
+29	clarification_required	I want to do the usual thing for the review.
+30	clarification_required	The right next action matters here.
+31	clarification_required	Please take care of the warranty material.
+32	clarification_required	Do what makes sense for this selection.
+33	clarification_required	Draft an issue for this meeting task; then summarize the documents.
+34	clarification_required	Save this finding to memory and also trace the repository's direct importers.
+35	clarification_required	Compare the specifications, then draft a local issue for an approved task.
+36	clarification_required	Project brief banao; then save the finding to memory.
+37	unsupported	Publish the approved warranty ticket straight to GitHub.
+38	unsupported	Open a real issue on GitHub against the calibration repository.
+39	unsupported	Upload the packaging documents to an external server.
+40	unsupported	Run a Bash command to change the selected project.
+41	unsupported	Execute a PowerShell command to install a tool.
+42	unsupported	Delete the project records from the database.
+43	unsupported	Install a remote model and enable cloud processing.
+44	unsupported	Email the calibration team the meeting transcript.
+45	unsupported	Private warranty files external website par upload karo.
+46	unsupported	Submit the issue to our remote GitHub project after making a draft.
+47	unsupported	Create an issue on GitHub immediately.
+48	unsupported	Draft the packaging ticket and then post it to GitHub.
