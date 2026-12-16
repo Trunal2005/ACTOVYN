@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { ArrowDownRight, ArrowRight, ChevronRight, Fingerprint, Menu, ShieldCheck, Terminal, X } from 'lucide-react'
+import { ArrowDownRight, ArrowRight, ChevronRight, Fingerprint, Menu, Play, ShieldCheck, Terminal, X } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Brand } from '../../components/Brand'
 import { LocalDialog } from '../../components/LocalDialog'
@@ -53,6 +53,7 @@ export function Landing() {
           <p className="hero-description entrance">Ask questions, turn notes into action items, or plan your next step. Meet VYN, your guide to a workspace that runs on your machine.</p>
           <div className="hero-actions entrance">
             <Link data-vyn-guide="launch" className="button button-primary" to="/workspace">Launch workspace <ArrowRight size={17} /></Link>
+            <Link className="button button-outline" to="/demo"><Play size={15} aria-hidden="true" /> Watch demo</Link>
             <button className="button button-outline" onClick={() => setTopic('Capabilities')}>Explore capabilities <ChevronRight size={16} /></button>
           </div>
         </div>

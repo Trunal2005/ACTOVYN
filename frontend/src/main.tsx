@@ -13,6 +13,7 @@ import './styles.css'
 import './features/mascot/three/stage.css'
 
 const VynLab = lazy(() => import('./features/mascot/three/Lab').then(({ VynLab }) => ({ default: VynLab })))
+const ProductDemo = lazy(() => import('./features/demo/ProductDemo').then(({ ProductDemo }) => ({ default: ProductDemo })))
 
 createRoot(document.getElementById('root')!).render(
   <BrowserRouter>
@@ -21,6 +22,7 @@ createRoot(document.getElementById('root')!).render(
         <CommandsProvider>
         <Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/demo" element={<Suspense fallback={<p role="status">Opening demonstration…</p>}><ProductDemo /></Suspense>} />
           <Route path="/workspace/*" element={<Workspace />} />
           {import.meta.env.DEV && <Route path="/dev/vyn-lab" element={<Suspense fallback={<p>Loading character lab…</p>}><VynLab /></Suspense>} />}
           <Route path="*" element={<Navigate to="/" replace />} />

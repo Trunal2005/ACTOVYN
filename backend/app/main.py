@@ -11,6 +11,7 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from .agent import router as agent_router
 from .assisted import input_problem
+from .demo_media import router as demo_media_router
 from .artifacts import router as artifact_router
 from .inference import router as inference_router
 from .intent_model import router as intent_model_router
@@ -27,6 +28,7 @@ settings = Settings()
 app = FastAPI(title=settings.name, version=settings.version, docs_url=None, redoc_url=None, lifespan=lifespan)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1"])
 app.include_router(inference_router)
+app.include_router(demo_media_router)
 app.include_router(intent_model_router)
 app.include_router(knowledge_router)
 app.include_router(repository_router)

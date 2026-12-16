@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:07,110
+Meet ACTOVYN. A Windows workspace for turning local evidence into reviewed actions.
+
+2
+00:00:10,000 --> 00:00:16,825
+Run a local Qwen request in the workspace. VYN responds to real activity.
+
+3
+00:00:22,000 --> 00:00:28,730
+Upload a document, ask about the cutoff, and open the cited passage yourself.
+
+4
+00:00:34,000 --> 00:00:41,285
+Bind the meeting task and source file. The local draft waits for exact human confirmation.
+
+5
+00:00:48,000 --> 00:00:54,975
+Tesseract reads the selected frame. Guidance cites what the screenshot actually shows.
+
+6
+00:01:00,000 --> 00:01:06,025
+Save an evidence-linked artifact and download the verified PDF from the local app.
+
+7
+00:01:10,000 --> 00:01:15,575
+Explore the complete walkthrough to see the rest of the dispatch workflow in action.

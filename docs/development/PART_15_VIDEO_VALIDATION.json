@@ -1,0 +1,152 @@
+{
+  "full": {
+    "file": "ACTOVYN-full-walkthrough.mp4",
+    "bytes": 16556809,
+    "sha256": "204d0944d899760360a5618f917e51442e9dadd255ae1f797db41498e2c7bc99",
+    "seconds": 351.39,
+    "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1440x810 [SAR 1:1 DAR 16:9], 282 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 85 kb/s (default)",
+    "chapters": [
+      {
+        "title": "A local workspace",
+        "start": 0,
+        "end": 29.833,
+        "recordedSeconds": 22.68
+      },
+      {
+        "title": "Workspace and local AI",
+        "start": 29.833,
+        "end": 58.833,
+        "recordedSeconds": 28.52
+      },
+      {
+        "title": "Documents and citations",
+        "start": 58.833,
+        "end": 91.833,
+        "recordedSeconds": 32.08
+      },
+      {
+        "title": "MeetingFlow and review",
+        "start": 91.833,
+        "end": 131.233,
+        "recordedSeconds": 36.84
+      },
+      {
+        "title": "Repository and architecture",
+        "start": 131.233,
+        "end": 160.367,
+        "recordedSeconds": 20.8
+      },
+      {
+        "title": "Action Agent and exact approval",
+        "start": 160.367,
+        "end": 197.4,
+        "recordedSeconds": 33.76
+      },
+      {
+        "title": "Teach Once and memory",
+        "start": 197.4,
+        "end": 228.2,
+        "recordedSeconds": 28.76
+      },
+      {
+        "title": "ScreenCoach and OCR",
+        "start": 228.2,
+        "end": 257.2,
+        "recordedSeconds": 27.12
+      },
+      {
+        "title": "Artifact Studio and export",
+        "start": 257.2,
+        "end": 287.967,
+        "recordedSeconds": 21.76
+      },
+      {
+        "title": "Smart AI Engine and AIR",
+        "start": 287.967,
+        "end": 321.433,
+        "recordedSeconds": 29.04
+      },
+      {
+        "title": "VYN and next steps",
+        "start": 321.433,
+        "end": 351.367,
+        "recordedSeconds": 21.52
+      }
+    ],
+    "captionCues": 35,
+    "captionEnd": 350.523,
+    "decodeVerified": true,
+    "blackIntervalsAtLeastHalfSecond": 0,
+    "meanAudioDb": -20.0,
+    "container": "MP4",
+    "resolution": "1440x810",
+    "frameRate": 30,
+    "videoSeconds": 351.321029,
+    "audioSeconds": 351.387667,
+    "spokenCaptionSeconds": 329.915
+  },
+  "short": {
+    "file": "ACTOVYN-product-showcase.mp4",
+    "bytes": 3672757,
+    "sha256": "2281ff171453650306c892369509e033f9f198bd329f5bcca90c80f95b83e76c",
+    "seconds": 79.02,
+    "video": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1440x810 [SAR 1:1 DAR 16:9], 309 kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "audio": "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 53 kb/s (default)",
+    "chapters": [
+      {
+        "title": "A local workspace",
+        "start": 0,
+        "end": 10.0,
+        "recordedSeconds": 22.68
+      },
+      {
+        "title": "Workspace and local AI",
+        "start": 10.0,
+        "end": 22.0,
+        "recordedSeconds": 28.52
+      },
+      {
+        "title": "Documents and citations",
+        "start": 22.0,
+        "end": 34.0,
+        "recordedSeconds": 32.08
+      },
+      {
+        "title": "Action Agent and exact approval",
+        "start": 34.0,
+        "end": 48.0,
+        "recordedSeconds": 33.76
+      },
+      {
+        "title": "ScreenCoach and OCR",
+        "start": 48.0,
+        "end": 60.0,
+        "recordedSeconds": 27.12
+      },
+      {
+        "title": "Artifact Studio and export",
+        "start": 60.0,
+        "end": 70.0,
+        "recordedSeconds": 21.76
+      },
+      {
+        "title": "VYN and next steps",
+        "start": 70.0,
+        "end": 79.0,
+        "recordedSeconds": 21.52
+      }
+    ],
+    "captionCues": 7,
+    "captionEnd": 75.575,
+    "decodeVerified": true,
+    "blackIntervalsAtLeastHalfSecond": 0,
+    "meanAudioDb": -22.1,
+    "container": "MP4",
+    "resolution": "1440x810",
+    "frameRate": 30,
+    "videoSeconds": 78.954362,
+    "audioSeconds": 79.021333,
+    "spokenCaptionSeconds": 46.525
+  }
+}

@@ -426,3 +426,7 @@ Backend 120 passed. Frontend 21 passed. TypeScript and Vite build passed. Produc
 ## Part 14 publication regression
 
 A fresh Windows virtual environment and npm install used the locked manifests. The clean core backend run reported 117 passes and three optional native OCR skips before the Part 14 tests were added. The final candidate used the verified existing OCR provider and reported 123 passes. Frontend units reported 21 passes, and strict TypeScript and the production build passed. See the [publication checkpoint](docs/development/PART_14_PROGRESS.md).
+
+## Part 15 demo regressions
+
+124 backend tests and 21 frontend tests passed. Strict TypeScript and the Vite production build passed. The isolated production recording exercised the local AI, approved write, evidence, and export paths. The demo API test covered missing assets, fixed media names and byte ranges. The final H.264 and AAC masters decoded successfully, with no black intervals of at least half a second. Both English sidecar formats have identical cue intervals. [Media validation](docs/development/PART_15_VIDEO_VALIDATION.json)

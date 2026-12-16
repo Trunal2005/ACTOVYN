@@ -21,3 +21,7 @@ backend/.venv/Scripts/python.exe scripts/initialize_demo.py
 6. For local OCR use the [synthetic screenshot](../../demo/fixtures/synthetic-screen.png). For speech import your own short synthetic or expressly authorized WAV, and check the transcript and timestamps before use.
 
 Press Ctrl+C in the dedicated port 8013 terminal to stop the demo. The demo records remain inside the directory you chose. To remove them, close the demo and move that directory to the Recycle Bin. Keep the personal knowledge root separate.
+
+## Narrated recordings
+
+The two edited cuts use the same isolated synthetic scenario. [Play, download or reproduce the recordings](VIDEO_DEMONSTRATION.md).

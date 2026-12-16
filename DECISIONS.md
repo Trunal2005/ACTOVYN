@@ -102,3 +102,9 @@ Use a matched, grouped operational comparison for the proposed read-only assista
 - Use a reviewed public source tree with procedural fallback renders. Retain the original workstation data and reference artwork locally.
 - Publish compact synthetic evidence and generate the demo Git bundle locally. Keep private datasets, logs, installed providers and pretrained weights outside Git.
 - Keep version 0.1.0 and document the pending manual acceptance. Preserve individual third-party terms and leave the original source licensing decision to the project owner.
+
+## Part 15
+
+- Use the established publication checkout for Git history and commit review. Sync explicit runtime changes into the workstation without moving its private data or artwork.
+- Record only the dedicated synthetic loopback app. Use actual captured browser footage and local sentence-level voice timing.
+- Serve a fixed list of verified public MP4s locally after explicit provisioning. Keep raw recordings, databases, narration WAVs and release masters outside Git.

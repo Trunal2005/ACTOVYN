@@ -3,6 +3,7 @@ from array import array
 from dataclasses import dataclass
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
@@ -12,7 +13,8 @@ import wave
 
 import psutil
 
-SPEECH_ROOT = Path(__file__).resolve().parents[2] / 'data' / 'tools' / 'speech'
+SPEECH_ROOT = Path(os.environ.get('ACTOVYN_SPEECH_HOME') or
+                   Path(__file__).resolve().parents[2] / 'data' / 'tools' / 'speech')
 MODEL = 'ggml-small-q5_1.bin'
 MODEL_BYTES = 190085487
 VAD_MODEL = 'ggml-silero-v6.2.0.bin'

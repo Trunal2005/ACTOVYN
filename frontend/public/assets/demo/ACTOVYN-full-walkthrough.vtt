@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.955
+This is ACTOVYN, pronounced act oh vin. The walkthrough uses one fictional dispatch project and a separate local workspace.
+
+00:00:10.195 --> 00:00:21.850
+The landing page leads to documents, meetings, repositories, screen evidence and approved actions. VYN is the workspace companion.
+
+00:00:22.090 --> 00:00:28.970
+We will follow a dispatch cutoff from its original notice through a reviewed action and a downloadable report.
+
+00:00:29.833 --> 00:00:38.008
+The workspace starts with a task. I ask the installed Qwen model for one simple dispatch checklist item.
+
+00:00:38.248 --> 00:00:48.428
+The real request goes to the dedicated local model service. The composer reports its progress, and VYN reacts to that activity.
+
+00:00:48.668 --> 00:00:57.453
+A general answer is useful for brainstorming. For an operational deadline, I switch to the document evidence.
+
+00:00:58.833 --> 00:01:07.398
+I upload a synthetic handover note and let the local index process it. The selected document bounds the question.
+
+00:01:07.638 --> 00:01:15.873
+The result points back to a stored passage. I open the citation to check the cutoff against the source wording.
+
+00:01:16.113 --> 00:01:26.363
+The second question asks for a vehicle registration. That detail is absent, so the product cannot establish it from the selected file.
+
+00:01:31.833 --> 00:01:40.873
+MeetingFlow accepts an audio file or existing transcript. This recording contains only an offline synthetic voice.
+
+00:01:41.113 --> 00:01:50.683
+Local Whisper produces timestamped segments. I check what it heard against the audio and mark the current transcript version reviewed.
+
+00:01:50.923 --> 00:02:00.333
+I then inspect the action from our synthetic dispatch transcript. A meeting finding remains a proposal until somebody reviews it.
+
+00:02:00.573 --> 00:02:10.388
+Speech recognition can mishear names or mixed languages. The review step lets a person catch problems before an action is approved.
+
+00:02:11.233 --> 00:02:20.573
+GitHub Intelligence opens a local snapshot of our small example source tree. I select the file that builds the dispatch notice.
+
+00:02:20.813 --> 00:02:30.533
+Architecture Analyzer follows the static import from dispatch dot py to clock dot py. The relationship comes from the stored source.
+
+00:02:30.773 --> 00:02:39.518
+This is static evidence. It describes the saved snapshot and does not imply complete runtime dependency coverage.
+
+00:02:40.367 --> 00:02:48.452
+I ask for a local issue draft and bind the approved meeting action, repository snapshot and exact source file.
+
+00:02:48.692 --> 00:02:57.667
+The engine prepares its registered steps and produces a preview. The proposed effect is visible before I confirm anything.
+
+00:02:57.907 --> 00:03:06.622
+I confirm this local draft. The engine reads the saved result back, and the completed run records the effect.
+
+00:03:06.862 --> 00:03:16.532
+The second instruction requests publication to GitHub. ACTOVYN reports that it is unsupported and creates no external issue.
+
+00:03:17.400 --> 00:03:25.890
+Teach Once stores a workflow contract from a completed run. I save the document evidence workflow as a template.
+
+00:03:26.130 --> 00:03:37.255
+On replay, I select the current collection and source. The fresh run produces its own result. Templates that write still need a new approval.
+
+00:03:37.495 --> 00:03:47.335
+I save a short user-authored note in the project collection. Intelligent Memory keeps its origin visible alongside the reference document.
+
+00:03:48.200 --> 00:03:57.920
+ScreenCoach receives a synthetic screenshot. I choose what to submit so the application never needs a continuous desktop recording.
+
+00:03:58.160 --> 00:04:08.035
+Local Tesseract recognizes the connection timeout. I inspect the region, then ask about this frame and check the visible evidence.
+
+00:04:08.275 --> 00:04:15.200
+The guidance is tied to the current frame. I clear the session once the example is finished.
+
+00:04:17.200 --> 00:04:26.840
+I bring the verified document evidence into Artifact Studio. The draft is editable, and the source references remain attached.
+
+00:04:27.080 --> 00:04:36.340
+I save a revision and export that revision as a PDF. The browser downloads the actual file from the local application.
+
+00:04:36.580 --> 00:04:47.100
+The recording pipeline checks that downloaded PDF for the expected cutoff. A draft or unsaved edit is kept separate from the exported revision.
+
+00:04:47.967 --> 00:04:58.237
+Smart AI Engine reports the actual local providers and run activity. Model Lab shows the two locally trained AIR classifier releases.
+
+00:04:58.477 --> 00:05:09.587
+I make a real diagnostic prediction and inspect the selected workflow and confidence. These numerical classifiers are separate from the pretrained language model.
+
+00:05:09.827 --> 00:05:20.592
+Hybrid routing stays the default. Assisted reads are experimental, and the research comparison uses synthetic scenarios with provisional labels.
+
+00:05:21.433 --> 00:05:32.598
+VYN wakes and uses articulated animation to guide me to an existing workspace control. The companion follows settings for motion and rendering quality.
+
+00:05:32.838 --> 00:05:43.728
+The dispatch example ends with cited evidence, a local approved draft and a verified export. Everything shown ran in a disposable workspace.
+
+00:05:43.968 --> 00:05:50.523
+Open the workspace to explore, or visit the GitHub release for this video and the source code.

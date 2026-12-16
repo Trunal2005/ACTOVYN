@@ -58,3 +58,7 @@ No new libraries, tools, models, fonts, assets, services or licenses were added.
 ## Part 13 inventory
 
 No new dependencies, model weights, fonts, assets, runtime services or licenses were required. Standard-library SQLite backup and existing production runtime and browser tools were reused. [Part 13 cost report](docs/development/PART_13_PROGRESS.md#zero-cost-compliance-report)
+
+## Part 15 recording tools
+
+The workstation reused its existing Windows System.Speech voice and Chromium installation, Playwright, and FFmpeg 7.1 as already installed with imageio-ffmpeg 0.6.0. The producer renders locally from measured speech files and recorded browser clips. Only rendered narration, browser footage and captions are included in the release. No voice binary, browser, Playwright runtime, FFmpeg executable or model weights are redistributed as demonstration assets. [Windows System.Speech](https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer) · [Playwright license](https://github.com/microsoft/playwright/blob/main/LICENSE) · [FFmpeg licensing](https://ffmpeg.org/legal.html) · [imageio-ffmpeg license](https://github.com/imageio/imageio-ffmpeg/blob/main/LICENSE)

@@ -156,3 +156,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [x] Prepare the reviewed source tree, provenance, public synthetic fixtures and academic deliverables.
 - [x] Document core scope, zero-cost installation and clean-checkout verification.
 - [ ] Complete native manual acceptance and independent benchmark review.
+
+## Part 15
+
+- [x] Establish the canonical publication workflow and document runtime differences.
+- [x] Add reproducible recording, local narration, captions, assembly and offline playback.
+- [x] Validate both narrated cuts, both English subtitle formats, and actual browser playback.
+- [ ] Preserve native manual acceptance and independent-label review as separate follow-up checks.
+
+[Part 15 checkpoint](docs/development/PART_15_PROGRESS.md) · [Published media handoff](docs/final/VIDEO_DEMONSTRATION.md)

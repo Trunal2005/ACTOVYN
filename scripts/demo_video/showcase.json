@@ -1,0 +1,9 @@
+{
+  "intro":"Meet ACTOVYN. A Windows workspace for turning local evidence into reviewed actions.",
+  "workspace":"Run a local Qwen request in the workspace. VYN responds to real activity.",
+  "documents":"Upload a document, ask about the cutoff, and open the cited passage yourself.",
+  "agent":"Bind the meeting task and source file. The local draft waits for exact human confirmation.",
+  "screen":"Tesseract reads the selected frame. Guidance cites what the screenshot actually shows.",
+  "artifact":"Save an evidence-linked artifact and download the verified PDF from the local app.",
+  "finish":"Explore the complete walkthrough to see the rest of the dispatch workflow in action."
+}

@@ -8,3 +8,9 @@
 - Publication-safe assets and research summaries. Native Windows capture and microphone, Narrator, native zoom, Office layout and independent benchmark annotation remain acceptance items.
 
 The application and API are 0.1.0. AIR v1 and AIR v2 identify model registry releases independently.
+
+## 0.1.0 release candidate demonstration
+
+- Added a complete narrated walkthrough and a short showcase from the running application.
+- Added /demo with offline playback, English captions, chapter seeking and transcript.
+- Included local recording and assembly source, media fingerprints and a GitHub release asset provisioning command.

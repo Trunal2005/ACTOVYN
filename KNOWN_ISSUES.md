@@ -80,3 +80,7 @@ LLM fine-tuning was blocked before provisioning. The Hindi speech fixture still 
 ## Part 13
 
 Part 13 repaired the recorded Hinglish assisted regression and separately resolved the Hindi request. Final independent labels, native Windows picker and physical microphone, Narrator, native browser zoom, native Office layout and exhaustive control acceptance are open. Natural code-switched speech reliability remains limited. See the [manual checks](docs/final/MANUAL_ACCEPTANCE.md).
+
+## Demonstration playback
+
+Fresh source checkouts show a setup message until media is provisioned. The supplied recordings use the public procedural VYN artwork, Windows English system narration and native 1440 × 810 capture. Rerunning capture requires a Windows machine with the verified local providers set up. The demonstration does not close the manual native acceptance or independent AIR review items.

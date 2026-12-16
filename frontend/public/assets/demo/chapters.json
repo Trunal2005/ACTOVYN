@@ -1,0 +1,256 @@
+{
+  "full": {
+    "seconds": 351.39,
+    "chapters": [
+      {
+        "title": "A local workspace",
+        "start": 0,
+        "end": 29.833,
+        "recordedSeconds": 22.68
+      },
+      {
+        "title": "Workspace and local AI",
+        "start": 29.833,
+        "end": 58.833,
+        "recordedSeconds": 28.52
+      },
+      {
+        "title": "Documents and citations",
+        "start": 58.833,
+        "end": 91.833,
+        "recordedSeconds": 32.08
+      },
+      {
+        "title": "MeetingFlow and review",
+        "start": 91.833,
+        "end": 131.233,
+        "recordedSeconds": 36.84
+      },
+      {
+        "title": "Repository and architecture",
+        "start": 131.233,
+        "end": 160.367,
+        "recordedSeconds": 20.8
+      },
+      {
+        "title": "Action Agent and exact approval",
+        "start": 160.367,
+        "end": 197.4,
+        "recordedSeconds": 33.76
+      },
+      {
+        "title": "Teach Once and memory",
+        "start": 197.4,
+        "end": 228.2,
+        "recordedSeconds": 28.76
+      },
+      {
+        "title": "ScreenCoach and OCR",
+        "start": 228.2,
+        "end": 257.2,
+        "recordedSeconds": 27.12
+      },
+      {
+        "title": "Artifact Studio and export",
+        "start": 257.2,
+        "end": 287.967,
+        "recordedSeconds": 21.76
+      },
+      {
+        "title": "Smart AI Engine and AIR",
+        "start": 287.967,
+        "end": 321.433,
+        "recordedSeconds": 29.04
+      },
+      {
+        "title": "VYN and next steps",
+        "start": 321.433,
+        "end": 351.367,
+        "recordedSeconds": 21.52
+      }
+    ],
+    "transcript": [
+      {
+        "title": "A local workspace",
+        "lines": [
+          "This is ACTOVYN, pronounced act oh vin. The walkthrough uses one fictional dispatch project and a separate local workspace.",
+          "The landing page leads to documents, meetings, repositories, screen evidence and approved actions. VYN is the workspace companion.",
+          "We will follow a dispatch cutoff from its original notice through a reviewed action and a downloadable report."
+        ]
+      },
+      {
+        "title": "Workspace and local AI",
+        "lines": [
+          "The workspace starts with a task. I ask the installed Qwen model for one simple dispatch checklist item.",
+          "The real request goes to the dedicated local model service. The composer reports its progress, and VYN reacts to that activity.",
+          "A general answer is useful for brainstorming. For an operational deadline, I switch to the document evidence."
+        ]
+      },
+      {
+        "title": "Documents and citations",
+        "lines": [
+          "I upload a synthetic handover note and let the local index process it. The selected document bounds the question.",
+          "The result points back to a stored passage. I open the citation to check the cutoff against the source wording.",
+          "The second question asks for a vehicle registration. That detail is absent, so the product cannot establish it from the selected file."
+        ]
+      },
+      {
+        "title": "MeetingFlow and review",
+        "lines": [
+          "MeetingFlow accepts an audio file or existing transcript. This recording contains only an offline synthetic voice.",
+          "Local Whisper produces timestamped segments. I check what it heard against the audio and mark the current transcript version reviewed.",
+          "I then inspect the action from our synthetic dispatch transcript. A meeting finding remains a proposal until somebody reviews it.",
+          "Speech recognition can mishear names or mixed languages. The review step lets a person catch problems before an action is approved."
+        ]
+      },
+      {
+        "title": "Repository and architecture",
+        "lines": [
+          "GitHub Intelligence opens a local snapshot of our small example source tree. I select the file that builds the dispatch notice.",
+          "Architecture Analyzer follows the static import from dispatch dot py to clock dot py. The relationship comes from the stored source.",
+          "This is static evidence. It describes the saved snapshot and does not imply complete runtime dependency coverage."
+        ]
+      },
+      {
+        "title": "Action Agent and exact approval",
+        "lines": [
+          "I ask for a local issue draft and bind the approved meeting action, repository snapshot and exact source file.",
+          "The engine prepares its registered steps and produces a preview. The proposed effect is visible before I confirm anything.",
+          "I confirm this local draft. The engine reads the saved result back, and the completed run records the effect.",
+          "The second instruction requests publication to GitHub. ACTOVYN reports that it is unsupported and creates no external issue."
+        ]
+      },
+      {
+        "title": "Teach Once and memory",
+        "lines": [
+          "Teach Once stores a workflow contract from a completed run. I save the document evidence workflow as a template.",
+          "On replay, I select the current collection and source. The fresh run produces its own result. Templates that write still need a new approval.",
+          "I save a short user-authored note in the project collection. Intelligent Memory keeps its origin visible alongside the reference document."
+        ]
+      },
+      {
+        "title": "ScreenCoach and OCR",
+        "lines": [
+          "ScreenCoach receives a synthetic screenshot. I choose what to submit so the application never needs a continuous desktop recording.",
+          "Local Tesseract recognizes the connection timeout. I inspect the region, then ask about this frame and check the visible evidence.",
+          "The guidance is tied to the current frame. I clear the session once the example is finished."
+        ]
+      },
+      {
+        "title": "Artifact Studio and export",
+        "lines": [
+          "I bring the verified document evidence into Artifact Studio. The draft is editable, and the source references remain attached.",
+          "I save a revision and export that revision as a PDF. The browser downloads the actual file from the local application.",
+          "The recording pipeline checks that downloaded PDF for the expected cutoff. A draft or unsaved edit is kept separate from the exported revision."
+        ]
+      },
+      {
+        "title": "Smart AI Engine and AIR",
+        "lines": [
+          "Smart AI Engine reports the actual local providers and run activity. Model Lab shows the two locally trained AIR classifier releases.",
+          "I make a real diagnostic prediction and inspect the selected workflow and confidence. These numerical classifiers are separate from the pretrained language model.",
+          "Hybrid routing stays the default. Assisted reads are experimental, and the research comparison uses synthetic scenarios with provisional labels."
+        ]
+      },
+      {
+        "title": "VYN and next steps",
+        "lines": [
+          "VYN wakes and uses articulated animation to guide me to an existing workspace control. The companion follows settings for motion and rendering quality.",
+          "The dispatch example ends with cited evidence, a local approved draft and a verified export. Everything shown ran in a disposable workspace.",
+          "Open the workspace to explore, or visit the GitHub release for this video and the source code."
+        ]
+      }
+    ]
+  },
+  "short": {
+    "seconds": 79.02,
+    "chapters": [
+      {
+        "title": "A local workspace",
+        "start": 0,
+        "end": 10.0,
+        "recordedSeconds": 22.68
+      },
+      {
+        "title": "Workspace and local AI",
+        "start": 10.0,
+        "end": 22.0,
+        "recordedSeconds": 28.52
+      },
+      {
+        "title": "Documents and citations",
+        "start": 22.0,
+        "end": 34.0,
+        "recordedSeconds": 32.08
+      },
+      {
+        "title": "Action Agent and exact approval",
+        "start": 34.0,
+        "end": 48.0,
+        "recordedSeconds": 33.76
+      },
+      {
+        "title": "ScreenCoach and OCR",
+        "start": 48.0,
+        "end": 60.0,
+        "recordedSeconds": 27.12
+      },
+      {
+        "title": "Artifact Studio and export",
+        "start": 60.0,
+        "end": 70.0,
+        "recordedSeconds": 21.76
+      },
+      {
+        "title": "VYN and next steps",
+        "start": 70.0,
+        "end": 79.0,
+        "recordedSeconds": 21.52
+      }
+    ],
+    "transcript": [
+      {
+        "title": "A local workspace",
+        "lines": [
+          "Meet ACTOVYN. A Windows workspace for turning local evidence into reviewed actions."
+        ]
+      },
+      {
+        "title": "Workspace and local AI",
+        "lines": [
+          "Run a local Qwen request in the workspace. VYN responds to real activity."
+        ]
+      },
+      {
+        "title": "Documents and citations",
+        "lines": [
+          "Upload a document, ask about the cutoff, and open the cited passage yourself."
+        ]
+      },
+      {
+        "title": "Action Agent and exact approval",
+        "lines": [
+          "Bind the meeting task and source file. The local draft waits for exact human confirmation."
+        ]
+      },
+      {
+        "title": "ScreenCoach and OCR",
+        "lines": [
+          "Tesseract reads the selected frame. Guidance cites what the screenshot actually shows."
+        ]
+      },
+      {
+        "title": "Artifact Studio and export",
+        "lines": [
+          "Save an evidence-linked artifact and download the verified PDF from the local app."
+        ]
+      },
+      {
+        "title": "VYN and next steps",
+        "lines": [
+          "Explore the complete walkthrough to see the rest of the dispatch workflow in action."
+        ]
+      }
+    ]
+  }
+}

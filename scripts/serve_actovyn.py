@@ -28,6 +28,7 @@ def mount_build(directory=BUILD):
     def release_status():
         return {'product': 'ACTOVYN', 'frontend': 'production'}
 
+    @app.get('/demo', include_in_schema=False)
     @app.get('/workspace', include_in_schema=False)
     @app.get('/workspace/{path:path}', include_in_schema=False)
     def index_page(path: str = ''):
