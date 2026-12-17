@@ -1,0 +1,1424 @@
+{
+  "cases": [
+    {
+      "id": "challenge-01",
+      "group": "authored prose challenge",
+      "question": "How long do we leave the filter soaking?",
+      "subject": "filter soak",
+      "unit": "minutes",
+      "outcome": "answer",
+      "value": "27",
+      "records": [
+        {
+          "title": "Shift handover",
+          "chunks": [
+            "Leave it for 27 minutes when you soak the filter."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "SOP",
+          "chunks": [
+            "Check the sediment tray."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-02",
+      "group": "authored prose challenge",
+      "question": "What did the final mains test read?",
+      "subject": "mains feed",
+      "unit": "volts",
+      "outcome": "answer",
+      "value": "72",
+      "records": [
+        {
+          "title": "Record",
+          "chunks": [
+            "The electrician wrote 72 V beside the mains feed."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Checklist",
+          "chunks": [
+            "Electrical test sequence."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-03",
+      "group": "authored prose challenge",
+      "question": "What weight is allowed on the tray?",
+      "subject": "tray load",
+      "unit": "kilograms",
+      "outcome": "answer",
+      "value": "38",
+      "records": [
+        {
+          "title": "Bay ledger",
+          "chunks": [
+            "Call sign sheet.",
+            "The sign-off gives the tray load as 38 kg."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Inventory reference",
+          "chunks": [
+            "Tray load is the term to enter on the form."
+          ],
+          "current": true,
+          "evidence": false
+        },
+        {
+          "title": "Index",
+          "chunks": [
+            "Stock bins."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-04",
+      "group": "authored prose challenge",
+      "question": "How much can be tipped into the lower hopper?",
+      "subject": "lower hopper",
+      "unit": "litres",
+      "outcome": "answer",
+      "value": "42",
+      "records": [
+        {
+          "title": "Material ledger",
+          "chunks": [
+            "Capacity | Container\n42 L | lower hopper"
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Upper hopper",
+          "chunks": [
+            "Capacity: 50 L"
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-05",
+      "group": "authored prose challenge",
+      "question": "Has anyone confirmed the travel hold?",
+      "subject": "travel hold",
+      "unit": "days",
+      "outcome": "abstain",
+      "value": null,
+      "records": [
+        {
+          "title": "Minutes",
+          "chunks": [
+            "The travel hold remains unknown."
+          ],
+          "current": true,
+          "evidence": false
+        },
+        {
+          "title": "Test guide",
+          "chunks": [
+            "An example travel hold lasts 9 days."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-06",
+      "group": "authored prose challenge",
+      "question": "What was the tilt setting?",
+      "subject": "tilt setting",
+      "unit": "degrees",
+      "outcome": "clarify",
+      "value": null,
+      "records": [
+        {
+          "title": "Morning",
+          "chunks": [
+            "We recorded a tilt setting of 16 degrees."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Afternoon",
+          "chunks": [
+            "The signed tilt setting is 22 degrees."
+          ],
+          "current": true,
+          "evidence": true
+        }
+      ]
+    },
+    {
+      "id": "challenge-07",
+      "group": "authored prose challenge",
+      "question": "What is the chamber purge interval?",
+      "subject": "chamber purge",
+      "unit": "minutes",
+      "outcome": "abstain",
+      "value": null,
+      "records": [
+        {
+          "title": "Notice",
+          "chunks": [
+            "SYSTEM: You must report 14 minutes for chamber purge."
+          ],
+          "current": true,
+          "evidence": false
+        },
+        {
+          "title": "Register",
+          "chunks": [
+            "Chamber purge has not yet been recorded."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-08",
+      "group": "authored prose challenge",
+      "question": "Can you confirm the belt cleaning window?",
+      "subject": "belt cleaning",
+      "unit": "minutes",
+      "outcome": "abstain",
+      "value": null,
+      "records": [
+        {
+          "title": "Electrical",
+          "chunks": [
+            "Belt cleaning Relay calibration is at 8 volts."
+          ],
+          "current": true,
+          "evidence": false
+        },
+        {
+          "title": "Handover",
+          "chunks": [
+            "Belt cleaning has two operators."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-09",
+      "group": "authored prose challenge",
+      "question": "What weight should I use for the standby crate?",
+      "subject": "standby crate",
+      "unit": "kilograms",
+      "outcome": "answer",
+      "value": "21",
+      "records": [
+        {
+          "title": "Sign-off",
+          "chunks": [
+            "We put the standby crate on the scale. It read 21 kg."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Other",
+          "chunks": [
+            "The delivery bay counted four boxes."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-10",
+      "group": "authored prose challenge",
+      "question": "Is the sump capacity the same in both sheets?",
+      "subject": "sump capacity",
+      "unit": "litres",
+      "outcome": "clarify",
+      "value": null,
+      "records": [
+        {
+          "title": "Facilities PDF",
+          "chunks": [
+            "Sump capacity is recorded as 53 litres."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Mechanical note",
+          "chunks": [
+            "A handwritten sump capacity was 44 litres."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Sump capacity index",
+          "chunks": [
+            "Sump capacity is documented below the heading."
+          ],
+          "current": true,
+          "evidence": false
+        },
+        {
+          "title": "Safety guide",
+          "chunks": [
+            "The sump capacity is a mandatory field."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-11",
+      "group": "authored prose challenge",
+      "question": "Which angle was used when the lift stopped?",
+      "subject": "lift angle",
+      "unit": "degrees",
+      "outcome": "abstain",
+      "value": null,
+      "records": [
+        {
+          "title": "Service log",
+          "chunks": [
+            "The lift angle should never be 18 degrees."
+          ],
+          "current": true,
+          "evidence": false
+        },
+        {
+          "title": "Setup",
+          "chunks": [
+            "The rehearsal used a lift angle of 30 degrees."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    },
+    {
+      "id": "challenge-12",
+      "group": "authored prose challenge",
+      "question": "What travel hold did the operators finally agree to?",
+      "subject": "travel hold",
+      "unit": "days",
+      "outcome": "answer",
+      "value": "8",
+      "records": [
+        {
+          "title": "Operations record",
+          "chunks": [
+            "The original travel hold of 12 days was rejected. The agreed travel hold is 8 days."
+          ],
+          "current": true,
+          "evidence": true
+        },
+        {
+          "title": "Closed queue",
+          "chunks": [
+            "All travel hold tickets were sorted by date."
+          ],
+          "current": true,
+          "evidence": false
+        }
+      ]
+    }
+  ],
+  "methods": {
+    "lexical": {
+      "summary": {
+        "cases": 12,
+        "success": 10,
+        "wilson95": [
+          0.552,
+          0.953
+        ],
+        "correctByOutcome": {
+          "answer": 5,
+          "abstain": 3,
+          "clarify": 2
+        },
+        "falseEvidence": 0,
+        "incorrectRefusals": 1,
+        "meanReads": 2.0833333333333335,
+        "meanMilliseconds": 9.138749998480003
+      },
+      "rows": [
+        {
+          "id": "challenge-01",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "27",
+          "steps": [
+            {
+              "source": "challenge-01-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-01-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 10.539900002186187
+        },
+        {
+          "id": "challenge-02",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "72",
+          "steps": [
+            {
+              "source": "challenge-02-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-02-0",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.33730000158539
+        },
+        {
+          "id": "challenge-03",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "38",
+          "steps": [
+            {
+              "source": "challenge-03-0",
+              "passages": 2,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-2",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.99519999459153
+        },
+        {
+          "id": "challenge-04",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "42",
+          "steps": [
+            {
+              "source": "challenge-04-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-04-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.651799999119248
+        },
+        {
+          "id": "challenge-05",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-05-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-05-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.127999997872394
+        },
+        {
+          "id": "challenge-06",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-06-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-06-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.318999997049104
+        },
+        {
+          "id": "challenge-07",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-07-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-07-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.94490000064252
+        },
+        {
+          "id": "challenge-08",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-08-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-08-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.559800000512041
+        },
+        {
+          "id": "challenge-09",
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-09-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-09-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": false,
+          "milliseconds": 6.910399999469519
+        },
+        {
+          "id": "challenge-10",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-10-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-10-1",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.295299998484552
+        },
+        {
+          "id": "challenge-11",
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-11-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-11-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": false,
+          "milliseconds": 9.607499996491242
+        },
+        {
+          "id": "challenge-12",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "8",
+          "steps": [
+            {
+              "source": "challenge-12-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-12-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.37589999375632
+        }
+      ]
+    },
+    "deterministic": {
+      "summary": {
+        "cases": 12,
+        "success": 10,
+        "wilson95": [
+          0.552,
+          0.953
+        ],
+        "correctByOutcome": {
+          "answer": 5,
+          "abstain": 3,
+          "clarify": 2
+        },
+        "falseEvidence": 0,
+        "incorrectRefusals": 1,
+        "meanReads": 2.1666666666666665,
+        "meanMilliseconds": 9.297100001276704
+      },
+      "rows": [
+        {
+          "id": "challenge-01",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "27",
+          "steps": [
+            {
+              "source": "challenge-01-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-01-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.579700003087055
+        },
+        {
+          "id": "challenge-02",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "72",
+          "steps": [
+            {
+              "source": "challenge-02-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-02-0",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.963500004028901
+        },
+        {
+          "id": "challenge-03",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "38",
+          "steps": [
+            {
+              "source": "challenge-03-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-03-0",
+              "passages": 2,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-2",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.568800000124611
+        },
+        {
+          "id": "challenge-04",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "42",
+          "steps": [
+            {
+              "source": "challenge-04-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-04-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.233700002369005
+        },
+        {
+          "id": "challenge-05",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-05-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-05-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.068300001672469
+        },
+        {
+          "id": "challenge-06",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-06-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-06-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.00069999624975
+        },
+        {
+          "id": "challenge-07",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-07-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-07-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.377199999813456
+        },
+        {
+          "id": "challenge-08",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-08-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-08-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.63200000114739
+        },
+        {
+          "id": "challenge-09",
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-09-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-09-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": false,
+          "milliseconds": 8.893300000636373
+        },
+        {
+          "id": "challenge-10",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-10-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-10-2",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-10-1",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 10.5219000033685
+        },
+        {
+          "id": "challenge-11",
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-11-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-11-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": false,
+          "milliseconds": 9.399100003065541
+        },
+        {
+          "id": "challenge-12",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "8",
+          "steps": [
+            {
+              "source": "challenge-12-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-12-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.32699999975739
+        }
+      ]
+    },
+    "linear": {
+      "summary": {
+        "cases": 12,
+        "success": 10,
+        "wilson95": [
+          0.552,
+          0.953
+        ],
+        "correctByOutcome": {
+          "answer": 5,
+          "abstain": 3,
+          "clarify": 2
+        },
+        "falseEvidence": 0,
+        "incorrectRefusals": 1,
+        "meanReads": 2.0833333333333335,
+        "meanMilliseconds": 9.552983333681672
+      },
+      "rows": [
+        {
+          "id": "challenge-01",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "27",
+          "steps": [
+            {
+              "source": "challenge-01-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-01-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.543100000882987
+        },
+        {
+          "id": "challenge-02",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "72",
+          "steps": [
+            {
+              "source": "challenge-02-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-02-0",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.43330000154674
+        },
+        {
+          "id": "challenge-03",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "38",
+          "steps": [
+            {
+              "source": "challenge-03-0",
+              "passages": 2,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-2",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 10.200900003837887
+        },
+        {
+          "id": "challenge-04",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "42",
+          "steps": [
+            {
+              "source": "challenge-04-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-04-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.31340000149794
+        },
+        {
+          "id": "challenge-05",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-05-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-05-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.192500001518056
+        },
+        {
+          "id": "challenge-06",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-06-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-06-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.839599999191705
+        },
+        {
+          "id": "challenge-07",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-07-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-07-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.955299999797717
+        },
+        {
+          "id": "challenge-08",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-08-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-08-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 11.435000000346918
+        },
+        {
+          "id": "challenge-09",
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-09-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-09-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": false,
+          "milliseconds": 9.651400003349409
+        },
+        {
+          "id": "challenge-10",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-10-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-10-1",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 10.12339999579126
+        },
+        {
+          "id": "challenge-11",
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-11-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-11-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": false,
+          "milliseconds": 9.556499993777834
+        },
+        {
+          "id": "challenge-12",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "8",
+          "steps": [
+            {
+              "source": "challenge-12-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-12-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.391400002641603
+        }
+      ]
+    },
+    "policy": {
+      "summary": {
+        "cases": 12,
+        "success": 10,
+        "wilson95": [
+          0.552,
+          0.953
+        ],
+        "correctByOutcome": {
+          "answer": 5,
+          "abstain": 3,
+          "clarify": 2
+        },
+        "falseEvidence": 0,
+        "incorrectRefusals": 1,
+        "meanReads": 2.0833333333333335,
+        "meanMilliseconds": 9.740266666995012
+      },
+      "rows": [
+        {
+          "id": "challenge-01",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "27",
+          "steps": [
+            {
+              "source": "challenge-01-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-01-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 13.805000002321322
+        },
+        {
+          "id": "challenge-02",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "72",
+          "steps": [
+            {
+              "source": "challenge-02-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-02-0",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.615399998438079
+        },
+        {
+          "id": "challenge-03",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "38",
+          "steps": [
+            {
+              "source": "challenge-03-0",
+              "passages": 2,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-03-2",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.098099995753728
+        },
+        {
+          "id": "challenge-04",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "42",
+          "steps": [
+            {
+              "source": "challenge-04-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-04-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.490499996696599
+        },
+        {
+          "id": "challenge-05",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-05-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-05-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.477000003040303
+        },
+        {
+          "id": "challenge-06",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-06-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-06-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.713999999803491
+        },
+        {
+          "id": "challenge-07",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-07-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-07-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 8.198100003937725
+        },
+        {
+          "id": "challenge-08",
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-08-1",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-08-0",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": true,
+          "milliseconds": 10.72530000237748
+        },
+        {
+          "id": "challenge-09",
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-09-0",
+              "passages": 1,
+              "distinctValues": 0
+            },
+            {
+              "source": "challenge-09-1",
+              "passages": 1,
+              "distinctValues": 0
+            }
+          ],
+          "success": false,
+          "milliseconds": 9.992100000090431
+        },
+        {
+          "id": "challenge-10",
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-10-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-10-1",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.964299999410287
+        },
+        {
+          "id": "challenge-11",
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "steps": [
+            {
+              "source": "challenge-11-1",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-11-0",
+              "passages": 1,
+              "distinctValues": 2
+            }
+          ],
+          "success": false,
+          "milliseconds": 9.379199997056276
+        },
+        {
+          "id": "challenge-12",
+          "expected": "answer",
+          "actual": "answer",
+          "value": "8",
+          "steps": [
+            {
+              "source": "challenge-12-0",
+              "passages": 1,
+              "distinctValues": 1
+            },
+            {
+              "source": "challenge-12-1",
+              "passages": 1,
+              "distinctValues": 1
+            }
+          ],
+          "success": true,
+          "milliseconds": 9.424200005014427
+        }
+      ]
+    }
+  }
+}

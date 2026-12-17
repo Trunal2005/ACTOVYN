@@ -1,0 +1,16 @@
+{
+  "logicalCpuThreads": 16,
+  "trainingThreads": 4,
+  "hostTotalBytes": 16831729664,
+  "hostAvailableAtPreflightBytes": 4335796224,
+  "diskFreeAtPreflightBytes": 293796655104,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpuMemoryMiB": 4096,
+  "gpuFreeDuringRunMiB": 3308,
+  "device": "CPU float32",
+  "newDownloadBytes": 0,
+  "newDependencies": [],
+  "newServices": [],
+  "additionalCostINR": 0,
+  "mandatoryRuntimeAdditionalCostINR": 0
+}

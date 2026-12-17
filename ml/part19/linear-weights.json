@@ -1,0 +1,49 @@
+{
+  "features": [
+    "preview overlap",
+    "title overlap",
+    "lexical reciprocal rank",
+    "preview length",
+    "value hints",
+    "remaining reads",
+    "observed values",
+    "previous result overlap",
+    "remaining sources"
+  ],
+  "layers": [
+    {
+      "weights": [
+        [
+          6.762712714473914
+        ],
+        [
+          -2.744970960695397
+        ],
+        [
+          5.617149521064288
+        ],
+        [
+          -0.12885759356953125
+        ],
+        [
+          1.430865968149642
+        ],
+        [
+          0.8149127296760996
+        ],
+        [
+          -0.009653650942994538
+        ],
+        [
+          -0.028136683484320718
+        ],
+        [
+          0.7348736871447188
+        ]
+      ],
+      "bias": [
+        -9.703581297633777
+      ]
+    }
+  ]
+}

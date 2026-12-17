@@ -1,0 +1,36 @@
+{
+  "cases": 240,
+  "groups": {
+    "train": [
+      "archive",
+      "bakery",
+      "beacon",
+      "farm",
+      "ferry",
+      "garden",
+      "mill",
+      "theatre",
+      "travel",
+      "workshop"
+    ],
+    "dev": [
+      "foundry",
+      "studio"
+    ],
+    "test": [
+      "clinic",
+      "observatory",
+      "rail",
+      "rental",
+      "warehouse",
+      "waterworks"
+    ]
+  },
+  "splits": {
+    "train": 160,
+    "dev": 20,
+    "test": 60
+  },
+  "states": 596,
+  "datasetSha256": "31b2b3d00824c05a7f1111a638c9951d76fb216e20822cfa2c68d099ee973e1f"
+}

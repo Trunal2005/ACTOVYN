@@ -1,0 +1,16 @@
+{
+  "productionRoute": "hybrid",
+  "part19Policy": "live synthetic ranks only",
+  "part19Adapter": "research only",
+  "licensedBaseReused": "SmolLM2-135M-Instruct",
+  "independentAnnotation": false,
+  "semanticTrainingGate": {
+    "required": 11,
+    "examples": 12,
+    "compact": 2,
+    "spacedRaw": 5,
+    "spacedConstrained": 5
+  },
+  "fullTrainingStatus": "DEFERRED",
+  "newProductionActions": []
+}

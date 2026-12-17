@@ -1,0 +1,22 @@
+{
+  "eosId": 2,
+  "eosToken": "<|im_end|>",
+  "attentionDropout": 0.0,
+  "mask": "prompt excluded, one terminal EOS supervised, trailing chat newline excluded",
+  "compact": {
+    "rows": 760,
+    "maxSequenceTokens": 244,
+    "minSequenceTokens": 178,
+    "maxTargetTokensIncludingEOS": 5,
+    "minTargetTokensIncludingEOS": 4,
+    "allEndAtEOS": true
+  },
+  "spaced": {
+    "rows": 760,
+    "maxSequenceTokens": 256,
+    "minSequenceTokens": 191,
+    "maxTargetTokensIncludingEOS": 6,
+    "minTargetTokensIncludingEOS": 6,
+    "allEndAtEOS": true
+  }
+}

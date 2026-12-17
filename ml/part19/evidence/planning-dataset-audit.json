@@ -1,0 +1,94 @@
+{
+  "rows": 760,
+  "partitions": {
+    "train": 480,
+    "dev": 120,
+    "test": 160
+  },
+  "groups": {
+    "train": [
+      "basalt",
+      "bridge",
+      "cedar",
+      "clover",
+      "copper",
+      "delta",
+      "grove",
+      "harbor",
+      "kennel",
+      "lantern",
+      "orchard",
+      "saffron"
+    ],
+    "dev": [
+      "lagoon",
+      "silt",
+      "thistle"
+    ],
+    "test": [
+      "flint",
+      "juniper",
+      "meadow",
+      "velvet"
+    ]
+  },
+  "normalizedDuplicatePrompts": 0,
+  "language": "English",
+  "independentAnnotation": false,
+  "datasetSha256": "4695040a0c6653f095364faab1dade463cc320dd653c2459198ef6f521757d30",
+  "registeredContracts": {
+    "documents.evidence_brief": {
+      "required": [
+        "collection",
+        "sources"
+      ],
+      "writes": false
+    },
+    "repository.impact_analysis": {
+      "required": [
+        "repo",
+        "snapshot",
+        "source"
+      ],
+      "writes": false
+    },
+    "workspace.project_brief": {
+      "required": [
+        "collection",
+        "sources",
+        "meeting",
+        "transcript_version",
+        "repo",
+        "snapshot"
+      ],
+      "writes": false
+    },
+    "meeting.issue_draft": {
+      "required": [
+        "collection",
+        "meeting",
+        "transcript_version",
+        "tasks",
+        "repo",
+        "snapshot"
+      ],
+      "writes": true
+    },
+    "meeting.batch_issue_drafts": {
+      "required": [
+        "collection",
+        "meeting",
+        "transcript_version",
+        "tasks",
+        "repo",
+        "snapshot"
+      ],
+      "writes": true
+    }
+  },
+  "nameMaskedRequestCollisions": 513,
+  "uniqueTestInstructionFingerprints": 52,
+  "maxTrainTestWordTrigramJaccard": 0.631578947368421,
+  "testFingerprintsAtLeast70PercentSimilar": 0,
+  "scope": "Synthetic candidate choice. No instance bindings, approvals, compilation, or task execution."
+}

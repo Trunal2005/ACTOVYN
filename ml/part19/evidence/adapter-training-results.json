@@ -1,0 +1,54 @@
+{
+  "status": "FULL_TRAINING_DEFERRED",
+  "gateExactMinimum": 11,
+  "base": "SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "seed": 1933,
+  "rank": 4,
+  "alpha": 8,
+  "configuredTrainableParameters": 30720,
+  "experiments": {
+    "compact": {
+      "optimizerSteps": 60,
+      "uniqueTrainingExamples": 12,
+      "secondsIncludingTinyEvaluation": 243.26940110000214,
+      "raw": {
+        "schema": 2,
+        "exact": 2,
+        "workflow": 2,
+        "reference": 2,
+        "outcome": 2,
+        "constraint": 2,
+        "terminated": 11
+      },
+      "constrained": null
+    },
+    "spaced": {
+      "optimizerSteps": 60,
+      "uniqueTrainingExamples": 12,
+      "secondsIncludingTinyEvaluation": 359.9710830999975,
+      "raw": {
+        "schema": 11,
+        "exact": 5,
+        "workflow": 8,
+        "reference": 8,
+        "outcome": 7,
+        "constraint": 11,
+        "terminated": 12
+      },
+      "constrained": {
+        "schema": 12,
+        "exact": 5,
+        "workflow": 8,
+        "reference": 8,
+        "outcome": 6,
+        "constraint": 11,
+        "terminated": 12
+      },
+      "changedParameters": 30720,
+      "peakWorkingSetBytes": 1119186944,
+      "finalTensorSha256": "b9d707e722d70564258a0e37167f42aa9bea3dc0ca468bf60a2b621dd7b4a0f6",
+      "localSafeTensorsSha256": "3e856630ebe44ad985820d3288f96e1e61233c14303058ce9b55c5978f716ed7"
+    }
+  }
+}

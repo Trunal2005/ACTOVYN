@@ -1,0 +1,7824 @@
+{
+  "lexical rank": {
+    "summary": {
+      "cases": 60,
+      "success": 60,
+      "wilson95": [
+        0.94,
+        1.0
+      ],
+      "correctByOutcome": {
+        "answer": 48,
+        "abstain": 6,
+        "clarify": 6
+      },
+      "falseEvidence": 0,
+      "incorrectRefusals": 0,
+      "meanReads": 2.55,
+      "meanMilliseconds": 13.752399999672585
+    },
+    "rows": [
+      {
+        "id": "waterworks-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "62",
+        "steps": [
+          {
+            "source": "waterworks-00-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.465599996678066,
+        "citations": [
+          "waterworks-00-5-0"
+        ]
+      },
+      {
+        "id": "waterworks-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "waterworks-01-0",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-5",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.276300003170036,
+        "citations": [
+          "waterworks-01-0-1"
+        ]
+      },
+      {
+        "id": "waterworks-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.44800000131363,
+        "citations": []
+      },
+      {
+        "id": "waterworks-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.265199998684693,
+        "citations": [
+          "waterworks-03-0-0",
+          "waterworks-03-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.56870000361232,
+        "citations": [
+          "waterworks-04-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "39",
+        "steps": [
+          {
+            "source": "waterworks-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-05-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.031399994157255,
+        "citations": [
+          "waterworks-05-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.89589999942109,
+        "citations": [
+          "waterworks-06-2-0",
+          "waterworks-06-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "63",
+        "steps": [
+          {
+            "source": "waterworks-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.554999998537824,
+        "citations": [
+          "waterworks-07-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "22",
+        "steps": [
+          {
+            "source": "waterworks-08-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.052300000505056,
+        "citations": [
+          "waterworks-08-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "waterworks-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 19.88530000380706,
+        "citations": [
+          "waterworks-09-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "24",
+        "steps": [
+          {
+            "source": "warehouse-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.722300001769327,
+        "citations": [
+          "warehouse-00-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.140600000857376,
+        "citations": [
+          "warehouse-01-1-1"
+        ]
+      },
+      {
+        "id": "warehouse-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.205199996766169,
+        "citations": []
+      },
+      {
+        "id": "warehouse-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 20.56480000464944,
+        "citations": [
+          "warehouse-03-0-0",
+          "warehouse-03-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "47",
+        "steps": [
+          {
+            "source": "warehouse-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.150199996540323,
+        "citations": [
+          "warehouse-04-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "warehouse-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.763399994990323,
+        "citations": [
+          "warehouse-05-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "57",
+        "steps": [
+          {
+            "source": "warehouse-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.184599997359328,
+        "citations": [
+          "warehouse-06-0-0",
+          "warehouse-06-3-0"
+        ]
+      },
+      {
+        "id": "warehouse-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.523400003672577,
+        "citations": [
+          "warehouse-07-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.004900003783405,
+        "citations": [
+          "warehouse-08-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-09-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-09-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.770699995802715,
+        "citations": [
+          "warehouse-09-4-0"
+        ]
+      },
+      {
+        "id": "observatory-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "observatory-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.032499998691492,
+        "citations": [
+          "observatory-00-4-0"
+        ]
+      },
+      {
+        "id": "observatory-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "48",
+        "steps": [
+          {
+            "source": "observatory-01-5",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.665300000458956,
+        "citations": [
+          "observatory-01-5-1"
+        ]
+      },
+      {
+        "id": "observatory-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.276800000516232,
+        "citations": []
+      },
+      {
+        "id": "observatory-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.863399999332614,
+        "citations": [
+          "observatory-03-0-0",
+          "observatory-03-3-0"
+        ]
+      },
+      {
+        "id": "observatory-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "38",
+        "steps": [
+          {
+            "source": "observatory-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.31449999572942,
+        "citations": [
+          "observatory-04-2-0"
+        ]
+      },
+      {
+        "id": "observatory-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "27",
+        "steps": [
+          {
+            "source": "observatory-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.718000001972541,
+        "citations": [
+          "observatory-05-1-0"
+        ]
+      },
+      {
+        "id": "observatory-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "91",
+        "steps": [
+          {
+            "source": "observatory-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.258399998652749,
+        "citations": [
+          "observatory-06-1-0",
+          "observatory-06-0-0"
+        ]
+      },
+      {
+        "id": "observatory-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "26",
+        "steps": [
+          {
+            "source": "observatory-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.921500002150424,
+        "citations": [
+          "observatory-07-0-0"
+        ]
+      },
+      {
+        "id": "observatory-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "31",
+        "steps": [
+          {
+            "source": "observatory-08-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-08-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.213100002554711,
+        "citations": [
+          "observatory-08-4-0"
+        ]
+      },
+      {
+        "id": "observatory-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "82",
+        "steps": [
+          {
+            "source": "observatory-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.83549999789102,
+        "citations": [
+          "observatory-09-1-0"
+        ]
+      },
+      {
+        "id": "rental-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "44",
+        "steps": [
+          {
+            "source": "rental-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.790099998412188,
+        "citations": [
+          "rental-00-2-0"
+        ]
+      },
+      {
+        "id": "rental-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rental-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.505299998039845,
+        "citations": [
+          "rental-01-1-1"
+        ]
+      },
+      {
+        "id": "rental-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-02-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.567599996051285,
+        "citations": []
+      },
+      {
+        "id": "rental-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.839899999264162,
+        "citations": [
+          "rental-03-1-0",
+          "rental-03-3-0"
+        ]
+      },
+      {
+        "id": "rental-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rental-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.483400001656264,
+        "citations": [
+          "rental-04-0-0"
+        ]
+      },
+      {
+        "id": "rental-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "rental-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.493200003518723,
+        "citations": [
+          "rental-05-0-0"
+        ]
+      },
+      {
+        "id": "rental-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "71",
+        "steps": [
+          {
+            "source": "rental-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.91949999460485,
+        "citations": [
+          "rental-06-1-0",
+          "rental-06-0-0"
+        ]
+      },
+      {
+        "id": "rental-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "rental-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.971099996822886,
+        "citations": [
+          "rental-07-0-0"
+        ]
+      },
+      {
+        "id": "rental-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "58",
+        "steps": [
+          {
+            "source": "rental-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.930799999390729,
+        "citations": [
+          "rental-08-2-0"
+        ]
+      },
+      {
+        "id": "rental-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "rental-09-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-09-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.85720000002766,
+        "citations": [
+          "rental-09-3-0"
+        ]
+      },
+      {
+        "id": "clinic-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "clinic-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.932799996633548,
+        "citations": [
+          "clinic-00-2-0"
+        ]
+      },
+      {
+        "id": "clinic-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "clinic-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.895800002093893,
+        "citations": [
+          "clinic-01-1-1"
+        ]
+      },
+      {
+        "id": "clinic-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.094400000933092,
+        "citations": []
+      },
+      {
+        "id": "clinic-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.100499996857252,
+        "citations": [
+          "clinic-03-0-0",
+          "clinic-03-1-0"
+        ]
+      },
+      {
+        "id": "clinic-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "42",
+        "steps": [
+          {
+            "source": "clinic-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.385200004151557,
+        "citations": [
+          "clinic-04-2-0"
+        ]
+      },
+      {
+        "id": "clinic-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "clinic-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.993000000482425,
+        "citations": [
+          "clinic-05-4-0"
+        ]
+      },
+      {
+        "id": "clinic-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "36",
+        "steps": [
+          {
+            "source": "clinic-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.52289999765344,
+        "citations": [
+          "clinic-06-0-0",
+          "clinic-06-1-0"
+        ]
+      },
+      {
+        "id": "clinic-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "18",
+        "steps": [
+          {
+            "source": "clinic-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.91720000235364,
+        "citations": [
+          "clinic-07-2-0"
+        ]
+      },
+      {
+        "id": "clinic-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "clinic-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.17550000041956,
+        "citations": [
+          "clinic-08-0-0"
+        ]
+      },
+      {
+        "id": "clinic-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "clinic-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.896100001351442,
+        "citations": [
+          "clinic-09-1-0"
+        ]
+      },
+      {
+        "id": "rail-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "rail-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.234000002034009,
+        "citations": [
+          "rail-00-1-0"
+        ]
+      },
+      {
+        "id": "rail-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rail-01-2",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.535799996636342,
+        "citations": [
+          "rail-01-2-1"
+        ]
+      },
+      {
+        "id": "rail-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.804399997752625,
+        "citations": []
+      },
+      {
+        "id": "rail-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-03-2",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.13840000127675,
+        "citations": [
+          "rail-03-1-0",
+          "rail-03-2-0"
+        ]
+      },
+      {
+        "id": "rail-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "rail-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.137399997503962,
+        "citations": [
+          "rail-04-2-0"
+        ]
+      },
+      {
+        "id": "rail-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "rail-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.515200003690552,
+        "citations": [
+          "rail-05-1-0"
+        ]
+      },
+      {
+        "id": "rail-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rail-06-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.602100003685337,
+        "citations": [
+          "rail-06-5-0",
+          "rail-06-0-0"
+        ]
+      },
+      {
+        "id": "rail-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "53",
+        "steps": [
+          {
+            "source": "rail-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.35579999431502,
+        "citations": [
+          "rail-07-3-0"
+        ]
+      },
+      {
+        "id": "rail-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "81",
+        "steps": [
+          {
+            "source": "rail-08-2",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.280900002631824,
+        "citations": [
+          "rail-08-1-0"
+        ]
+      },
+      {
+        "id": "rail-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "33",
+        "steps": [
+          {
+            "source": "rail-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.695699996082112,
+        "citations": [
+          "rail-09-0-0"
+        ]
+      }
+    ]
+  },
+  "deterministic rank": {
+    "summary": {
+      "cases": 60,
+      "success": 60,
+      "wilson95": [
+        0.94,
+        1.0
+      ],
+      "correctByOutcome": {
+        "answer": 48,
+        "abstain": 6,
+        "clarify": 6
+      },
+      "falseEvidence": 0,
+      "incorrectRefusals": 0,
+      "meanReads": 2.55,
+      "meanMilliseconds": 13.55336166707275
+    },
+    "rows": [
+      {
+        "id": "waterworks-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "62",
+        "steps": [
+          {
+            "source": "waterworks-00-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 19.34379999875091,
+        "citations": [
+          "waterworks-00-5-0"
+        ]
+      },
+      {
+        "id": "waterworks-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "waterworks-01-0",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-5",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.43450000503799,
+        "citations": [
+          "waterworks-01-0-1"
+        ]
+      },
+      {
+        "id": "waterworks-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.86799999413779,
+        "citations": []
+      },
+      {
+        "id": "waterworks-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.43379999930039,
+        "citations": [
+          "waterworks-03-0-0",
+          "waterworks-03-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.847899995103944,
+        "citations": [
+          "waterworks-04-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "39",
+        "steps": [
+          {
+            "source": "waterworks-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-05-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.227899996214546,
+        "citations": [
+          "waterworks-05-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 19.75440000387607,
+        "citations": [
+          "waterworks-06-2-0",
+          "waterworks-06-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "63",
+        "steps": [
+          {
+            "source": "waterworks-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 18.27919999777805,
+        "citations": [
+          "waterworks-07-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "22",
+        "steps": [
+          {
+            "source": "waterworks-08-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.368499999458436,
+        "citations": [
+          "waterworks-08-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "waterworks-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.783699996769428,
+        "citations": [
+          "waterworks-09-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "24",
+        "steps": [
+          {
+            "source": "warehouse-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.816499998327345,
+        "citations": [
+          "warehouse-00-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.845599994354416,
+        "citations": [
+          "warehouse-01-1-1"
+        ]
+      },
+      {
+        "id": "warehouse-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.92770000488963,
+        "citations": []
+      },
+      {
+        "id": "warehouse-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.884399999165908,
+        "citations": [
+          "warehouse-03-0-0",
+          "warehouse-03-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "47",
+        "steps": [
+          {
+            "source": "warehouse-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.67989999864949,
+        "citations": [
+          "warehouse-04-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "warehouse-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.966800000867806,
+        "citations": [
+          "warehouse-05-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "57",
+        "steps": [
+          {
+            "source": "warehouse-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 17.456000001402572,
+        "citations": [
+          "warehouse-06-0-0",
+          "warehouse-06-3-0"
+        ]
+      },
+      {
+        "id": "warehouse-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.191800004686229,
+        "citations": [
+          "warehouse-07-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.858400001074187,
+        "citations": [
+          "warehouse-08-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-09-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-09-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.735200002382044,
+        "citations": [
+          "warehouse-09-4-0"
+        ]
+      },
+      {
+        "id": "observatory-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "observatory-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.916000003111549,
+        "citations": [
+          "observatory-00-4-0"
+        ]
+      },
+      {
+        "id": "observatory-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "48",
+        "steps": [
+          {
+            "source": "observatory-01-5",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.050000001792796,
+        "citations": [
+          "observatory-01-5-1"
+        ]
+      },
+      {
+        "id": "observatory-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.075399997935165,
+        "citations": []
+      },
+      {
+        "id": "observatory-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.44490000035148,
+        "citations": [
+          "observatory-03-0-0",
+          "observatory-03-3-0"
+        ]
+      },
+      {
+        "id": "observatory-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "38",
+        "steps": [
+          {
+            "source": "observatory-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.202500001876615,
+        "citations": [
+          "observatory-04-2-0"
+        ]
+      },
+      {
+        "id": "observatory-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "27",
+        "steps": [
+          {
+            "source": "observatory-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.041999995242804,
+        "citations": [
+          "observatory-05-1-0"
+        ]
+      },
+      {
+        "id": "observatory-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "91",
+        "steps": [
+          {
+            "source": "observatory-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.250700001663063,
+        "citations": [
+          "observatory-06-1-0",
+          "observatory-06-0-0"
+        ]
+      },
+      {
+        "id": "observatory-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "26",
+        "steps": [
+          {
+            "source": "observatory-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.659999996481929,
+        "citations": [
+          "observatory-07-0-0"
+        ]
+      },
+      {
+        "id": "observatory-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "31",
+        "steps": [
+          {
+            "source": "observatory-08-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-08-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.078700002050027,
+        "citations": [
+          "observatory-08-4-0"
+        ]
+      },
+      {
+        "id": "observatory-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "82",
+        "steps": [
+          {
+            "source": "observatory-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.4703999972553,
+        "citations": [
+          "observatory-09-1-0"
+        ]
+      },
+      {
+        "id": "rental-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "44",
+        "steps": [
+          {
+            "source": "rental-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.950199998973403,
+        "citations": [
+          "rental-00-2-0"
+        ]
+      },
+      {
+        "id": "rental-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rental-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.588800000434276,
+        "citations": [
+          "rental-01-1-1"
+        ]
+      },
+      {
+        "id": "rental-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-02-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.94530000409577,
+        "citations": []
+      },
+      {
+        "id": "rental-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.604899999743793,
+        "citations": [
+          "rental-03-1-0",
+          "rental-03-3-0"
+        ]
+      },
+      {
+        "id": "rental-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rental-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.712800006440375,
+        "citations": [
+          "rental-04-0-0"
+        ]
+      },
+      {
+        "id": "rental-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "rental-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.806100003013853,
+        "citations": [
+          "rental-05-0-0"
+        ]
+      },
+      {
+        "id": "rental-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "71",
+        "steps": [
+          {
+            "source": "rental-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.340199995378498,
+        "citations": [
+          "rental-06-1-0",
+          "rental-06-0-0"
+        ]
+      },
+      {
+        "id": "rental-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "rental-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.9981000025291,
+        "citations": [
+          "rental-07-0-0"
+        ]
+      },
+      {
+        "id": "rental-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "58",
+        "steps": [
+          {
+            "source": "rental-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.219699998036958,
+        "citations": [
+          "rental-08-2-0"
+        ]
+      },
+      {
+        "id": "rental-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "rental-09-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-09-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.511500000779051,
+        "citations": [
+          "rental-09-3-0"
+        ]
+      },
+      {
+        "id": "clinic-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "clinic-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.839999999618158,
+        "citations": [
+          "clinic-00-2-0"
+        ]
+      },
+      {
+        "id": "clinic-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "clinic-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.086900005873758,
+        "citations": [
+          "clinic-01-1-1"
+        ]
+      },
+      {
+        "id": "clinic-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.184400005731732,
+        "citations": []
+      },
+      {
+        "id": "clinic-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.52770000428427,
+        "citations": [
+          "clinic-03-0-0",
+          "clinic-03-1-0"
+        ]
+      },
+      {
+        "id": "clinic-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "42",
+        "steps": [
+          {
+            "source": "clinic-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.721200000261888,
+        "citations": [
+          "clinic-04-2-0"
+        ]
+      },
+      {
+        "id": "clinic-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "clinic-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.459800000011455,
+        "citations": [
+          "clinic-05-4-0"
+        ]
+      },
+      {
+        "id": "clinic-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "36",
+        "steps": [
+          {
+            "source": "clinic-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.438500002142973,
+        "citations": [
+          "clinic-06-0-0",
+          "clinic-06-1-0"
+        ]
+      },
+      {
+        "id": "clinic-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "18",
+        "steps": [
+          {
+            "source": "clinic-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.931700002402067,
+        "citations": [
+          "clinic-07-2-0"
+        ]
+      },
+      {
+        "id": "clinic-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "clinic-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.353800004348159,
+        "citations": [
+          "clinic-08-0-0"
+        ]
+      },
+      {
+        "id": "clinic-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "clinic-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.645800001337193,
+        "citations": [
+          "clinic-09-1-0"
+        ]
+      },
+      {
+        "id": "rail-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "rail-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.7475999975577,
+        "citations": [
+          "rail-00-1-0"
+        ]
+      },
+      {
+        "id": "rail-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rail-01-2",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.009699996677227,
+        "citations": [
+          "rail-01-2-1"
+        ]
+      },
+      {
+        "id": "rail-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.443300004932098,
+        "citations": []
+      },
+      {
+        "id": "rail-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-03-2",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.83860000007553,
+        "citations": [
+          "rail-03-1-0",
+          "rail-03-2-0"
+        ]
+      },
+      {
+        "id": "rail-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "rail-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.401299998397008,
+        "citations": [
+          "rail-04-2-0"
+        ]
+      },
+      {
+        "id": "rail-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "rail-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.430600003222935,
+        "citations": [
+          "rail-05-1-0"
+        ]
+      },
+      {
+        "id": "rail-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rail-06-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.141100000822917,
+        "citations": [
+          "rail-06-5-0",
+          "rail-06-0-0"
+        ]
+      },
+      {
+        "id": "rail-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "53",
+        "steps": [
+          {
+            "source": "rail-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.215099996363278,
+        "citations": [
+          "rail-07-3-0"
+        ]
+      },
+      {
+        "id": "rail-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "81",
+        "steps": [
+          {
+            "source": "rail-08-2",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.679000003321562,
+        "citations": [
+          "rail-08-1-0"
+        ]
+      },
+      {
+        "id": "rail-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "33",
+        "steps": [
+          {
+            "source": "rail-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.533399997570086,
+        "citations": [
+          "rail-09-0-0"
+        ]
+      }
+    ]
+  },
+  "linear ranker": {
+    "summary": {
+      "cases": 60,
+      "success": 60,
+      "wilson95": [
+        0.94,
+        1.0
+      ],
+      "correctByOutcome": {
+        "answer": 48,
+        "abstain": 6,
+        "clarify": 6
+      },
+      "falseEvidence": 0,
+      "incorrectRefusals": 0,
+      "meanReads": 2.55,
+      "meanMilliseconds": 12.803228333359584
+    },
+    "rows": [
+      {
+        "id": "waterworks-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "62",
+        "steps": [
+          {
+            "source": "waterworks-00-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.516200000187382,
+        "citations": [
+          "waterworks-00-5-0"
+        ]
+      },
+      {
+        "id": "waterworks-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "waterworks-01-0",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-5",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.472099999489728,
+        "citations": [
+          "waterworks-01-0-1"
+        ]
+      },
+      {
+        "id": "waterworks-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 23.92159999726573,
+        "citations": []
+      },
+      {
+        "id": "waterworks-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.93840000248747,
+        "citations": [
+          "waterworks-03-0-0",
+          "waterworks-03-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.344499999016989,
+        "citations": [
+          "waterworks-04-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "39",
+        "steps": [
+          {
+            "source": "waterworks-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-05-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.852199997927528,
+        "citations": [
+          "waterworks-05-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.336599997070152,
+        "citations": [
+          "waterworks-06-2-0",
+          "waterworks-06-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "63",
+        "steps": [
+          {
+            "source": "waterworks-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.243300003523473,
+        "citations": [
+          "waterworks-07-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "22",
+        "steps": [
+          {
+            "source": "waterworks-08-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.555600002291612,
+        "citations": [
+          "waterworks-08-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "waterworks-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.968000003136694,
+        "citations": [
+          "waterworks-09-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "24",
+        "steps": [
+          {
+            "source": "warehouse-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.618699998711236,
+        "citations": [
+          "warehouse-00-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.477399995783344,
+        "citations": [
+          "warehouse-01-1-1"
+        ]
+      },
+      {
+        "id": "warehouse-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.275900003965944,
+        "citations": []
+      },
+      {
+        "id": "warehouse-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.660199998412281,
+        "citations": [
+          "warehouse-03-0-0",
+          "warehouse-03-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "47",
+        "steps": [
+          {
+            "source": "warehouse-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.005500000261236,
+        "citations": [
+          "warehouse-04-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "warehouse-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.000499995134305,
+        "citations": [
+          "warehouse-05-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "57",
+        "steps": [
+          {
+            "source": "warehouse-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.938000002875924,
+        "citations": [
+          "warehouse-06-0-0",
+          "warehouse-06-3-0"
+        ]
+      },
+      {
+        "id": "warehouse-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.533499997516628,
+        "citations": [
+          "warehouse-07-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.585700001684017,
+        "citations": [
+          "warehouse-08-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-09-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-09-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.166100001195446,
+        "citations": [
+          "warehouse-09-4-0"
+        ]
+      },
+      {
+        "id": "observatory-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "observatory-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.704099997587036,
+        "citations": [
+          "observatory-00-4-0"
+        ]
+      },
+      {
+        "id": "observatory-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "48",
+        "steps": [
+          {
+            "source": "observatory-01-5",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.7856999974465,
+        "citations": [
+          "observatory-01-5-1"
+        ]
+      },
+      {
+        "id": "observatory-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.88089999818476,
+        "citations": []
+      },
+      {
+        "id": "observatory-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.014699998369906,
+        "citations": [
+          "observatory-03-0-0",
+          "observatory-03-3-0"
+        ]
+      },
+      {
+        "id": "observatory-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "38",
+        "steps": [
+          {
+            "source": "observatory-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.830800001916941,
+        "citations": [
+          "observatory-04-2-0"
+        ]
+      },
+      {
+        "id": "observatory-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "27",
+        "steps": [
+          {
+            "source": "observatory-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.489600005210377,
+        "citations": [
+          "observatory-05-1-0"
+        ]
+      },
+      {
+        "id": "observatory-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "91",
+        "steps": [
+          {
+            "source": "observatory-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.159900001075584,
+        "citations": [
+          "observatory-06-1-0",
+          "observatory-06-0-0"
+        ]
+      },
+      {
+        "id": "observatory-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "26",
+        "steps": [
+          {
+            "source": "observatory-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.077700000896584,
+        "citations": [
+          "observatory-07-0-0"
+        ]
+      },
+      {
+        "id": "observatory-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "31",
+        "steps": [
+          {
+            "source": "observatory-08-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-08-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.371800003165845,
+        "citations": [
+          "observatory-08-4-0"
+        ]
+      },
+      {
+        "id": "observatory-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "82",
+        "steps": [
+          {
+            "source": "observatory-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.205899998662062,
+        "citations": [
+          "observatory-09-1-0"
+        ]
+      },
+      {
+        "id": "rental-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "44",
+        "steps": [
+          {
+            "source": "rental-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.96070000110194,
+        "citations": [
+          "rental-00-2-0"
+        ]
+      },
+      {
+        "id": "rental-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rental-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.676500006113201,
+        "citations": [
+          "rental-01-1-1"
+        ]
+      },
+      {
+        "id": "rental-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-02-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.571099995810073,
+        "citations": []
+      },
+      {
+        "id": "rental-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.808700000983663,
+        "citations": [
+          "rental-03-1-0",
+          "rental-03-3-0"
+        ]
+      },
+      {
+        "id": "rental-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rental-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.199000000488013,
+        "citations": [
+          "rental-04-0-0"
+        ]
+      },
+      {
+        "id": "rental-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "rental-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.410799997975118,
+        "citations": [
+          "rental-05-0-0"
+        ]
+      },
+      {
+        "id": "rental-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "71",
+        "steps": [
+          {
+            "source": "rental-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.445500000671018,
+        "citations": [
+          "rental-06-1-0",
+          "rental-06-0-0"
+        ]
+      },
+      {
+        "id": "rental-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "rental-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.66619999660179,
+        "citations": [
+          "rental-07-0-0"
+        ]
+      },
+      {
+        "id": "rental-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "58",
+        "steps": [
+          {
+            "source": "rental-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.998799997149035,
+        "citations": [
+          "rental-08-2-0"
+        ]
+      },
+      {
+        "id": "rental-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "rental-09-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-09-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.782800004875753,
+        "citations": [
+          "rental-09-3-0"
+        ]
+      },
+      {
+        "id": "clinic-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "clinic-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.919199994939845,
+        "citations": [
+          "clinic-00-2-0"
+        ]
+      },
+      {
+        "id": "clinic-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "clinic-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.40729999699397,
+        "citations": [
+          "clinic-01-1-1"
+        ]
+      },
+      {
+        "id": "clinic-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.093499997921754,
+        "citations": []
+      },
+      {
+        "id": "clinic-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.319700003194157,
+        "citations": [
+          "clinic-03-0-0",
+          "clinic-03-1-0"
+        ]
+      },
+      {
+        "id": "clinic-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "42",
+        "steps": [
+          {
+            "source": "clinic-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.691000000108033,
+        "citations": [
+          "clinic-04-2-0"
+        ]
+      },
+      {
+        "id": "clinic-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "clinic-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.968200000410434,
+        "citations": [
+          "clinic-05-4-0"
+        ]
+      },
+      {
+        "id": "clinic-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "36",
+        "steps": [
+          {
+            "source": "clinic-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.280499995744321,
+        "citations": [
+          "clinic-06-0-0",
+          "clinic-06-1-0"
+        ]
+      },
+      {
+        "id": "clinic-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "18",
+        "steps": [
+          {
+            "source": "clinic-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.225200004351791,
+        "citations": [
+          "clinic-07-2-0"
+        ]
+      },
+      {
+        "id": "clinic-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "clinic-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.238799998362083,
+        "citations": [
+          "clinic-08-0-0"
+        ]
+      },
+      {
+        "id": "clinic-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "clinic-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.86290000664303,
+        "citations": [
+          "clinic-09-1-0"
+        ]
+      },
+      {
+        "id": "rail-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "rail-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.37369999580551,
+        "citations": [
+          "rail-00-1-0"
+        ]
+      },
+      {
+        "id": "rail-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rail-01-2",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.354800001252443,
+        "citations": [
+          "rail-01-2-1"
+        ]
+      },
+      {
+        "id": "rail-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.66949999606004,
+        "citations": []
+      },
+      {
+        "id": "rail-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-03-2",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.024400002497714,
+        "citations": [
+          "rail-03-1-0",
+          "rail-03-2-0"
+        ]
+      },
+      {
+        "id": "rail-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "rail-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.164199997845571,
+        "citations": [
+          "rail-04-2-0"
+        ]
+      },
+      {
+        "id": "rail-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "rail-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.983100001292769,
+        "citations": [
+          "rail-05-1-0"
+        ]
+      },
+      {
+        "id": "rail-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rail-06-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.184000003500842,
+        "citations": [
+          "rail-06-5-0",
+          "rail-06-0-0"
+        ]
+      },
+      {
+        "id": "rail-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "53",
+        "steps": [
+          {
+            "source": "rail-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.73829999647569,
+        "citations": [
+          "rail-07-3-0"
+        ]
+      },
+      {
+        "id": "rail-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "81",
+        "steps": [
+          {
+            "source": "rail-08-2",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.798800002608914,
+        "citations": [
+          "rail-08-1-0"
+        ]
+      },
+      {
+        "id": "rail-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "33",
+        "steps": [
+          {
+            "source": "rail-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.44540000334382,
+        "citations": [
+          "rail-09-0-0"
+        ]
+      }
+    ]
+  },
+  "neural ranker": {
+    "summary": {
+      "cases": 60,
+      "success": 60,
+      "wilson95": [
+        0.94,
+        1.0
+      ],
+      "correctByOutcome": {
+        "answer": 48,
+        "abstain": 6,
+        "clarify": 6
+      },
+      "falseEvidence": 0,
+      "incorrectRefusals": 0,
+      "meanReads": 2.55,
+      "meanMilliseconds": 13.192586666627903
+    },
+    "rows": [
+      {
+        "id": "waterworks-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "62",
+        "steps": [
+          {
+            "source": "waterworks-00-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.116599999193568,
+        "citations": [
+          "waterworks-00-5-0"
+        ]
+      },
+      {
+        "id": "waterworks-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "waterworks-01-0",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-5",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.616200001910329,
+        "citations": [
+          "waterworks-01-0-1"
+        ]
+      },
+      {
+        "id": "waterworks-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.691100004303735,
+        "citations": []
+      },
+      {
+        "id": "waterworks-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.682300002372358,
+        "citations": [
+          "waterworks-03-0-0",
+          "waterworks-03-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.907699998118915,
+        "citations": [
+          "waterworks-04-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "39",
+        "steps": [
+          {
+            "source": "waterworks-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-05-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.91470000433037,
+        "citations": [
+          "waterworks-05-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.5804999996908,
+        "citations": [
+          "waterworks-06-2-0",
+          "waterworks-06-4-0"
+        ]
+      },
+      {
+        "id": "waterworks-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "63",
+        "steps": [
+          {
+            "source": "waterworks-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.531599998415913,
+        "citations": [
+          "waterworks-07-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "22",
+        "steps": [
+          {
+            "source": "waterworks-08-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.125699996133335,
+        "citations": [
+          "waterworks-08-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "waterworks-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.914700000896119,
+        "citations": [
+          "waterworks-09-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "24",
+        "steps": [
+          {
+            "source": "warehouse-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.63089999742806,
+        "citations": [
+          "warehouse-00-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.785600000119302,
+        "citations": [
+          "warehouse-01-1-1"
+        ]
+      },
+      {
+        "id": "warehouse-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.483800000452902,
+        "citations": []
+      },
+      {
+        "id": "warehouse-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 19.093399998382665,
+        "citations": [
+          "warehouse-03-0-0",
+          "warehouse-03-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "47",
+        "steps": [
+          {
+            "source": "warehouse-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.2272999981069,
+        "citations": [
+          "warehouse-04-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "warehouse-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.07620000402676,
+        "citations": [
+          "warehouse-05-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "57",
+        "steps": [
+          {
+            "source": "warehouse-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.190899994398933,
+        "citations": [
+          "warehouse-06-0-0",
+          "warehouse-06-3-0"
+        ]
+      },
+      {
+        "id": "warehouse-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.737199995783158,
+        "citations": [
+          "warehouse-07-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 8.677799996803515,
+        "citations": [
+          "warehouse-08-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-09-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-09-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.100800002575852,
+        "citations": [
+          "warehouse-09-4-0"
+        ]
+      },
+      {
+        "id": "observatory-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "observatory-00-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.902500001771841,
+        "citations": [
+          "observatory-00-4-0"
+        ]
+      },
+      {
+        "id": "observatory-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "48",
+        "steps": [
+          {
+            "source": "observatory-01-5",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.428499994508456,
+        "citations": [
+          "observatory-01-5-1"
+        ]
+      },
+      {
+        "id": "observatory-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.534299999766517,
+        "citations": []
+      },
+      {
+        "id": "observatory-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.59919999918202,
+        "citations": [
+          "observatory-03-0-0",
+          "observatory-03-3-0"
+        ]
+      },
+      {
+        "id": "observatory-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "38",
+        "steps": [
+          {
+            "source": "observatory-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.745999996492174,
+        "citations": [
+          "observatory-04-2-0"
+        ]
+      },
+      {
+        "id": "observatory-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "27",
+        "steps": [
+          {
+            "source": "observatory-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.292700000514742,
+        "citations": [
+          "observatory-05-1-0"
+        ]
+      },
+      {
+        "id": "observatory-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "91",
+        "steps": [
+          {
+            "source": "observatory-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.73510000121314,
+        "citations": [
+          "observatory-06-1-0",
+          "observatory-06-0-0"
+        ]
+      },
+      {
+        "id": "observatory-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "26",
+        "steps": [
+          {
+            "source": "observatory-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.711600003764033,
+        "citations": [
+          "observatory-07-0-0"
+        ]
+      },
+      {
+        "id": "observatory-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "31",
+        "steps": [
+          {
+            "source": "observatory-08-5",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-08-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.01020000007702,
+        "citations": [
+          "observatory-08-4-0"
+        ]
+      },
+      {
+        "id": "observatory-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "82",
+        "steps": [
+          {
+            "source": "observatory-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.858400001074187,
+        "citations": [
+          "observatory-09-1-0"
+        ]
+      },
+      {
+        "id": "rental-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "44",
+        "steps": [
+          {
+            "source": "rental-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.535100002831314,
+        "citations": [
+          "rental-00-2-0"
+        ]
+      },
+      {
+        "id": "rental-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rental-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 18.022900003415998,
+        "citations": [
+          "rental-01-1-1"
+        ]
+      },
+      {
+        "id": "rental-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-02-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.773599996056873,
+        "citations": []
+      },
+      {
+        "id": "rental-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-03-3",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.136799996776972,
+        "citations": [
+          "rental-03-1-0",
+          "rental-03-3-0"
+        ]
+      },
+      {
+        "id": "rental-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rental-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.328099997830577,
+        "citations": [
+          "rental-04-0-0"
+        ]
+      },
+      {
+        "id": "rental-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "rental-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.420499998668674,
+        "citations": [
+          "rental-05-0-0"
+        ]
+      },
+      {
+        "id": "rental-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "71",
+        "steps": [
+          {
+            "source": "rental-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.749600006325636,
+        "citations": [
+          "rental-06-1-0",
+          "rental-06-0-0"
+        ]
+      },
+      {
+        "id": "rental-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "rental-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.838499998906627,
+        "citations": [
+          "rental-07-0-0"
+        ]
+      },
+      {
+        "id": "rental-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "58",
+        "steps": [
+          {
+            "source": "rental-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.68669999949634,
+        "citations": [
+          "rental-08-2-0"
+        ]
+      },
+      {
+        "id": "rental-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "rental-09-4",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-09-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.70140000351239,
+        "citations": [
+          "rental-09-3-0"
+        ]
+      },
+      {
+        "id": "clinic-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "clinic-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.589899998100009,
+        "citations": [
+          "clinic-00-2-0"
+        ]
+      },
+      {
+        "id": "clinic-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "clinic-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.106599999242462,
+        "citations": [
+          "clinic-01-1-1"
+        ]
+      },
+      {
+        "id": "clinic-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.16520000161836,
+        "citations": []
+      },
+      {
+        "id": "clinic-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 16.601100003754254,
+        "citations": [
+          "clinic-03-0-0",
+          "clinic-03-1-0"
+        ]
+      },
+      {
+        "id": "clinic-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "42",
+        "steps": [
+          {
+            "source": "clinic-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.002300002379343,
+        "citations": [
+          "clinic-04-2-0"
+        ]
+      },
+      {
+        "id": "clinic-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "35",
+        "steps": [
+          {
+            "source": "clinic-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-05-4",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.81950000015786,
+        "citations": [
+          "clinic-05-4-0"
+        ]
+      },
+      {
+        "id": "clinic-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "36",
+        "steps": [
+          {
+            "source": "clinic-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.306999996828381,
+        "citations": [
+          "clinic-06-0-0",
+          "clinic-06-1-0"
+        ]
+      },
+      {
+        "id": "clinic-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "18",
+        "steps": [
+          {
+            "source": "clinic-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.036999997391831,
+        "citations": [
+          "clinic-07-2-0"
+        ]
+      },
+      {
+        "id": "clinic-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "clinic-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.57109999662498,
+        "citations": [
+          "clinic-08-0-0"
+        ]
+      },
+      {
+        "id": "clinic-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "clinic-09-3",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.58190000266768,
+        "citations": [
+          "clinic-09-1-0"
+        ]
+      },
+      {
+        "id": "rail-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "rail-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.59230000100797,
+        "citations": [
+          "rail-00-1-0"
+        ]
+      },
+      {
+        "id": "rail-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rail-01-2",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.742000002821442,
+        "citations": [
+          "rail-01-2-1"
+        ]
+      },
+      {
+        "id": "rail-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.248699996736832,
+        "citations": []
+      },
+      {
+        "id": "rail-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-03-2",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.002600003848784,
+        "citations": [
+          "rail-03-1-0",
+          "rail-03-2-0"
+        ]
+      },
+      {
+        "id": "rail-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "rail-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-04-4",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 18.07579999876907,
+        "citations": [
+          "rail-04-2-0"
+        ]
+      },
+      {
+        "id": "rail-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "rail-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.952199994993862,
+        "citations": [
+          "rail-05-1-0"
+        ]
+      },
+      {
+        "id": "rail-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rail-06-5",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.91839999955846,
+        "citations": [
+          "rail-06-5-0",
+          "rail-06-0-0"
+        ]
+      },
+      {
+        "id": "rail-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "53",
+        "steps": [
+          {
+            "source": "rail-07-3",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.554599998111371,
+        "citations": [
+          "rail-07-3-0"
+        ]
+      },
+      {
+        "id": "rail-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "81",
+        "steps": [
+          {
+            "source": "rail-08-2",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.896800006681588,
+        "citations": [
+          "rail-08-1-0"
+        ]
+      },
+      {
+        "id": "rail-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "33",
+        "steps": [
+          {
+            "source": "rail-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.693500000750646,
+        "citations": [
+          "rail-09-0-0"
+        ]
+      }
+    ]
+  },
+  "scan order": {
+    "summary": {
+      "cases": 60,
+      "success": 49,
+      "wilson95": [
+        0.701,
+        0.894
+      ],
+      "correctByOutcome": {
+        "answer": 39,
+        "abstain": 6,
+        "clarify": 4
+      },
+      "falseEvidence": 2,
+      "incorrectRefusals": 9,
+      "meanReads": 2.6,
+      "meanMilliseconds": 12.144583332459055
+    },
+    "rows": [
+      {
+        "id": "waterworks-00",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-00-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-00-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-00-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 10.268899997754488,
+        "citations": []
+      },
+      {
+        "id": "waterworks-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "waterworks-01-0",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.454299998760689,
+        "citations": [
+          "waterworks-01-0-1"
+        ]
+      },
+      {
+        "id": "waterworks-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.684099998092279,
+        "citations": []
+      },
+      {
+        "id": "waterworks-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.73010000254726,
+        "citations": [
+          "waterworks-03-0-0",
+          "waterworks-03-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-04-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "waterworks-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 15.129899999010377,
+        "citations": [
+          "waterworks-04-1-0"
+        ]
+      },
+      {
+        "id": "waterworks-05",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "waterworks-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-05-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 15.69770000060089,
+        "citations": []
+      },
+      {
+        "id": "waterworks-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "54",
+        "steps": [
+          {
+            "source": "waterworks-06-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-06-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.882700000773184,
+        "citations": [
+          "waterworks-06-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "63",
+        "steps": [
+          {
+            "source": "waterworks-07-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-07-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.012299997673836,
+        "citations": [
+          "waterworks-07-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "22",
+        "steps": [
+          {
+            "source": "waterworks-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.609100002213381,
+        "citations": [
+          "waterworks-08-2-0"
+        ]
+      },
+      {
+        "id": "waterworks-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "waterworks-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "waterworks-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.160900005255826,
+        "citations": [
+          "waterworks-09-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "24",
+        "steps": [
+          {
+            "source": "warehouse-00-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-00-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.397799997008406,
+        "citations": [
+          "warehouse-00-2-0"
+        ]
+      },
+      {
+        "id": "warehouse-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-01-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.687900001765229,
+        "citations": [
+          "warehouse-01-1-1"
+        ]
+      },
+      {
+        "id": "warehouse-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.905999995884486,
+        "citations": []
+      },
+      {
+        "id": "warehouse-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.096899994299747,
+        "citations": [
+          "warehouse-03-0-0",
+          "warehouse-03-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "47",
+        "steps": [
+          {
+            "source": "warehouse-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.14779999665916,
+        "citations": [
+          "warehouse-04-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "warehouse-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.798900002555456,
+        "citations": [
+          "warehouse-05-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "57",
+        "steps": [
+          {
+            "source": "warehouse-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.018800000485498,
+        "citations": [
+          "warehouse-06-0-0"
+        ]
+      },
+      {
+        "id": "warehouse-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "warehouse-07-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-07-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "warehouse-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.356200003821868,
+        "citations": [
+          "warehouse-07-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "warehouse-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.115500001527835,
+        "citations": [
+          "warehouse-08-1-0"
+        ]
+      },
+      {
+        "id": "warehouse-09",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "warehouse-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "warehouse-09-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 13.425499993900303,
+        "citations": []
+      },
+      {
+        "id": "observatory-00",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-00-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-00-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-00-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 12.314599996898323,
+        "citations": []
+      },
+      {
+        "id": "observatory-01",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-01-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-01-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-01-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 14.803400001255795,
+        "citations": []
+      },
+      {
+        "id": "observatory-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.46489999559708,
+        "citations": []
+      },
+      {
+        "id": "observatory-03",
+        "expected": "clarify",
+        "actual": "answer",
+        "value": "59",
+        "steps": [
+          {
+            "source": "observatory-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-03-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": false,
+        "milliseconds": 12.603600000147708,
+        "citations": [
+          "observatory-03-0-0"
+        ]
+      },
+      {
+        "id": "observatory-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "38",
+        "steps": [
+          {
+            "source": "observatory-04-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.240599993267097,
+        "citations": [
+          "observatory-04-2-0"
+        ]
+      },
+      {
+        "id": "observatory-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "27",
+        "steps": [
+          {
+            "source": "observatory-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.784599995531607,
+        "citations": [
+          "observatory-05-1-0"
+        ]
+      },
+      {
+        "id": "observatory-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "91",
+        "steps": [
+          {
+            "source": "observatory-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "observatory-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.666400004993193,
+        "citations": [
+          "observatory-06-0-0",
+          "observatory-06-1-0"
+        ]
+      },
+      {
+        "id": "observatory-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "26",
+        "steps": [
+          {
+            "source": "observatory-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.204699996393174,
+        "citations": [
+          "observatory-07-0-0"
+        ]
+      },
+      {
+        "id": "observatory-08",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "observatory-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-08-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 11.292700000922196,
+        "citations": []
+      },
+      {
+        "id": "observatory-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "82",
+        "steps": [
+          {
+            "source": "observatory-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "observatory-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.749299995950423,
+        "citations": [
+          "observatory-09-1-0"
+        ]
+      },
+      {
+        "id": "rental-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "44",
+        "steps": [
+          {
+            "source": "rental-00-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-00-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.43339999584714,
+        "citations": [
+          "rental-00-2-0"
+        ]
+      },
+      {
+        "id": "rental-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rental-01-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.672900003555696,
+        "citations": [
+          "rental-01-1-1"
+        ]
+      },
+      {
+        "id": "rental-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.099600000714418,
+        "citations": []
+      },
+      {
+        "id": "rental-03",
+        "expected": "clarify",
+        "actual": "answer",
+        "value": "100",
+        "steps": [
+          {
+            "source": "rental-03-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-03-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": false,
+        "milliseconds": 13.160999995307066,
+        "citations": [
+          "rental-03-1-0"
+        ]
+      },
+      {
+        "id": "rental-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rental-04-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-04-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.494599999219645,
+        "citations": [
+          "rental-04-0-0"
+        ]
+      },
+      {
+        "id": "rental-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "19",
+        "steps": [
+          {
+            "source": "rental-05-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.743899995053653,
+        "citations": [
+          "rental-05-0-0"
+        ]
+      },
+      {
+        "id": "rental-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "71",
+        "steps": [
+          {
+            "source": "rental-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rental-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.604800002416596,
+        "citations": [
+          "rental-06-0-0",
+          "rental-06-1-0"
+        ]
+      },
+      {
+        "id": "rental-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "rental-07-0",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.379699997836724,
+        "citations": [
+          "rental-07-0-0"
+        ]
+      },
+      {
+        "id": "rental-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "58",
+        "steps": [
+          {
+            "source": "rental-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-08-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.432999996235594,
+        "citations": [
+          "rental-08-2-0"
+        ]
+      },
+      {
+        "id": "rental-09",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rental-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-09-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rental-09-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 12.584299998707138,
+        "citations": []
+      },
+      {
+        "id": "clinic-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "clinic-00-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-00-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.312999995832797,
+        "citations": [
+          "clinic-00-2-0"
+        ]
+      },
+      {
+        "id": "clinic-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "73",
+        "steps": [
+          {
+            "source": "clinic-01-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-01-1",
+            "passages": 2,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-01-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.042499998235144,
+        "citations": [
+          "clinic-01-1-1"
+        ]
+      },
+      {
+        "id": "clinic-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-02-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.902600006374996,
+        "citations": []
+      },
+      {
+        "id": "clinic-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-03-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-03-1",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.685500001476612,
+        "citations": [
+          "clinic-03-0-0",
+          "clinic-03-1-0"
+        ]
+      },
+      {
+        "id": "clinic-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "42",
+        "steps": [
+          {
+            "source": "clinic-04-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-04-3",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.595900003158022,
+        "citations": [
+          "clinic-04-2-0"
+        ]
+      },
+      {
+        "id": "clinic-05",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "clinic-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-05-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-05-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 11.546900001121685,
+        "citations": []
+      },
+      {
+        "id": "clinic-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "36",
+        "steps": [
+          {
+            "source": "clinic-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.112000003573485,
+        "citations": [
+          "clinic-06-0-0",
+          "clinic-06-1-0"
+        ]
+      },
+      {
+        "id": "clinic-07",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "18",
+        "steps": [
+          {
+            "source": "clinic-07-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-07-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-07-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.056100000743754,
+        "citations": [
+          "clinic-07-2-0"
+        ]
+      },
+      {
+        "id": "clinic-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "43",
+        "steps": [
+          {
+            "source": "clinic-08-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 10.076200000185054,
+        "citations": [
+          "clinic-08-0-0"
+        ]
+      },
+      {
+        "id": "clinic-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "23",
+        "steps": [
+          {
+            "source": "clinic-09-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "clinic-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "clinic-09-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.534099994809367,
+        "citations": [
+          "clinic-09-1-0"
+        ]
+      },
+      {
+        "id": "rail-00",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "52",
+        "steps": [
+          {
+            "source": "rail-00-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-00-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-00-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 14.57970000046771,
+        "citations": [
+          "rail-00-1-0"
+        ]
+      },
+      {
+        "id": "rail-01",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "15",
+        "steps": [
+          {
+            "source": "rail-01-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-01-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-01-2",
+            "passages": 2,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.949200001254212,
+        "citations": [
+          "rail-01-2-1"
+        ]
+      },
+      {
+        "id": "rail-02",
+        "expected": "abstain",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-02-0",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": true,
+        "milliseconds": 9.912099994835444,
+        "citations": []
+      },
+      {
+        "id": "rail-03",
+        "expected": "clarify",
+        "actual": "clarify",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-03-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-03-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-03-2",
+            "passages": 1,
+            "distinctValues": 2
+          }
+        ],
+        "success": true,
+        "milliseconds": 11.97870000032708,
+        "citations": [
+          "rail-03-1-0",
+          "rail-03-2-0"
+        ]
+      },
+      {
+        "id": "rail-04",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "69",
+        "steps": [
+          {
+            "source": "rail-04-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-04-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-04-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.942300000053365,
+        "citations": [
+          "rail-04-2-0"
+        ]
+      },
+      {
+        "id": "rail-05",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "30",
+        "steps": [
+          {
+            "source": "rail-05-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-05-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.026399996306282,
+        "citations": [
+          "rail-05-1-0"
+        ]
+      },
+      {
+        "id": "rail-06",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "28",
+        "steps": [
+          {
+            "source": "rail-06-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-06-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 13.95339999726275,
+        "citations": [
+          "rail-06-0-0"
+        ]
+      },
+      {
+        "id": "rail-07",
+        "expected": "answer",
+        "actual": "abstain",
+        "value": null,
+        "steps": [
+          {
+            "source": "rail-07-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-07-1",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-07-2",
+            "passages": 1,
+            "distinctValues": 0
+          }
+        ],
+        "success": false,
+        "milliseconds": 12.03910000185715,
+        "citations": []
+      },
+      {
+        "id": "rail-08",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "81",
+        "steps": [
+          {
+            "source": "rail-08-0",
+            "passages": 1,
+            "distinctValues": 0
+          },
+          {
+            "source": "rail-08-1",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-08-2",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.113099997804966,
+        "citations": [
+          "rail-08-1-0"
+        ]
+      },
+      {
+        "id": "rail-09",
+        "expected": "answer",
+        "actual": "answer",
+        "value": "33",
+        "steps": [
+          {
+            "source": "rail-09-0",
+            "passages": 1,
+            "distinctValues": 1
+          },
+          {
+            "source": "rail-09-1",
+            "passages": 1,
+            "distinctValues": 1
+          }
+        ],
+        "success": true,
+        "milliseconds": 12.002899995422922,
+        "citations": [
+          "rail-09-0-0"
+        ]
+      }
+    ]
+  }
+}

@@ -76,3 +76,22 @@
 .engine-training-readings dd { margin: .25em 0 0; overflow-wrap: anywhere; }
 .engine-training-actions { columns: 2 180px; }
 .engine-training-input { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin: .3rem .6rem .3rem 0; }
+.engine-experiment-form,
+.engine-experiment-form label { display: grid; gap: .45rem; }
+.engine-experiment-form { gap: .8rem; }
+.engine-experiment-form label { min-width: 0; color: var(--secondary); font-size: var(--control-size); }
+.engine-experiment-form input,
+.engine-experiment-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .6rem .7rem;
+  border: 1px solid #425769;
+  border-radius: 8px;
+  background: var(--bg-secondary);
+  color: var(--text);
+  font: inherit;
+}
+.engine-experiment-form textarea { resize: vertical; }
+.engine-experiment-rankings th,
+.engine-experiment-rankings td:nth-child(2) { white-space: nowrap; }
+.engine-experiment-rankings caption { text-transform: capitalize; }

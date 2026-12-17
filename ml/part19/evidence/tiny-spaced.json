@@ -1,0 +1,1995 @@
+{
+  "seconds": 359.9710830999975,
+  "loss": [
+    5.943953990936279,
+    5.418830871582031,
+    6.131213665008545,
+    5.885948181152344,
+    5.299871444702148,
+    5.647605895996094,
+    5.12298059463501,
+    4.949440956115723,
+    5.323601245880127,
+    4.599554538726807,
+    4.456607341766357,
+    4.15997838973999,
+    3.7206382751464844,
+    3.6204633712768555,
+    3.2808923721313477,
+    3.157384157180786,
+    3.191481590270996,
+    3.411912202835083,
+    3.273958921432495,
+    2.6404190063476562,
+    2.808121919631958,
+    2.6211469173431396,
+    2.259700059890747,
+    2.4153430461883545,
+    2.382477045059204,
+    1.9290542602539062,
+    2.337327718734741,
+    1.9188523292541504,
+    1.763335108757019,
+    2.1939189434051514,
+    1.9389843940734863,
+    1.3475022315979004,
+    1.6891461610794067,
+    1.577644944190979,
+    1.6233936548233032,
+    1.2514123916625977,
+    1.4685434103012085,
+    1.2054904699325562,
+    1.1723741292953491,
+    1.0861190557479858,
+    1.2250007390975952,
+    1.2282556295394897,
+    1.066502332687378,
+    1.0959309339523315,
+    0.9861185550689697,
+    0.9066050052642822,
+    0.9406049847602844,
+    0.9189844131469727,
+    0.7957208752632141,
+    1.0145820379257202,
+    0.6563903093338013,
+    0.6362857222557068,
+    0.8284773230552673,
+    0.7016234993934631,
+    0.48237088322639465,
+    0.77823406457901,
+    0.6450328826904297,
+    0.6032410264015198,
+    0.5507538914680481,
+    0.5378463268280029
+  ],
+  "runs": [
+    {
+      "steps": 12,
+      "count": 12,
+      "metrics": {
+        "schema": 0,
+        "exact": 0,
+        "workflow": 0,
+        "reference": 0,
+        "outcome": 0,
+        "constraint": 0,
+        "terminated": 4
+      },
+      "byOutcome": {
+        "S": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "M": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "saffron-2-2-M",
+          "expected": "B0MX",
+          "raw": "Here's the review of the request:\n\n1. Read",
+          "terminated": false,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "grove-2-2-S",
+          "expected": "D2SX",
+          "raw": "Here's the review of the request:\n\n1. The",
+          "terminated": false,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "saffron-3-1-U",
+          "expected": "Z0UN",
+          "raw": "S 1 S 2 S 3 S 4",
+          "terminated": false,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-4-2-U",
+          "expected": "Z0UX",
+          "raw": "A combine meeting",
+          "terminated": true,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "copper-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Yes, we can email the result outside the workspace.",
+          "terminated": true,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "harbor-3-2-C",
+          "expected": "B0CX",
+          "raw": "Here's the revised meeting, documents, and code:\n",
+          "terminated": false,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-3-2-S",
+          "expected": "C2SX",
+          "raw": "Here's the revised meeting, documents, and code:\n",
+          "terminated": false,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-2-S",
+          "expected": "D2SX",
+          "raw": "Here's a summary of the current operations and context:\n",
+          "terminated": false,
+          "batchSecondsPerCase": 1.068716200000381,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "basalt-3-1-C",
+          "expected": "A0CN",
+          "raw": "A combine meeting, documents and code",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2940175250005268,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "cedar-3-1-M",
+          "expected": "C0MN",
+          "raw": "A trace static source dependencies\nB prepare local issue drafts from",
+          "terminated": false,
+          "batchSecondsPerCase": 1.2940175250005268,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-1-M",
+          "expected": "A0MN",
+          "raw": "A read selected documents",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2940175250005268,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "delta-4-2-C",
+          "expected": "B0CX",
+          "raw": "Here's a draft for the action:\n\n\"I",
+          "terminated": false,
+          "batchSecondsPerCase": 1.2940175250005268,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        }
+      ],
+      "constrained": {
+        "count": 12,
+        "metrics": {
+          "schema": 12,
+          "exact": 0,
+          "workflow": 2,
+          "reference": 0,
+          "outcome": 3,
+          "constraint": 3,
+          "terminated": 12
+        },
+        "byOutcome": {
+          "S": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 3
+          },
+          "M": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "C": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "U": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          }
+        },
+        "rows": [
+          {
+            "id": "saffron-2-2-M",
+            "expected": "B0MX",
+            "raw": "A 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "grove-2-2-S",
+            "expected": "D2SX",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "saffron-3-1-U",
+            "expected": "Z0UN",
+            "raw": "A 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-4-2-U",
+            "expected": "Z0UX",
+            "raw": "A 2 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "copper-4-2-U",
+            "expected": "Z0UX",
+            "raw": "A 2 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "harbor-3-2-C",
+            "expected": "B0CX",
+            "raw": "A 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-3-2-S",
+            "expected": "C2SX",
+            "raw": "A 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": false
+          },
+          {
+            "id": "orchard-1-2-S",
+            "expected": "D2SX",
+            "raw": "A 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.0118496999994022,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": false
+          },
+          {
+            "id": "basalt-3-1-C",
+            "expected": "A0CN",
+            "raw": "A 2 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1109230999991269,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "cedar-3-1-M",
+            "expected": "C0MN",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1109230999991269,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-1-1-M",
+            "expected": "A0MN",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1109230999991269,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "delta-4-2-C",
+            "expected": "B0CX",
+            "raw": "A 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1109230999991269,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          }
+        ]
+      }
+    },
+    {
+      "steps": 24,
+      "count": 12,
+      "metrics": {
+        "schema": 0,
+        "exact": 0,
+        "workflow": 0,
+        "reference": 0,
+        "outcome": 0,
+        "constraint": 0,
+        "terminated": 8
+      },
+      "byOutcome": {
+        "S": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "M": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "cedar-3-1-M",
+          "expected": "C0MN",
+          "raw": "Z0U",
+          "terminated": true,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-2-S",
+          "expected": "D2SX",
+          "raw": "S 1 S 2 S 3 S 4",
+          "terminated": false,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "saffron-3-1-U",
+          "expected": "Z0UN",
+          "raw": "S 0 S 0 S 0 S 0",
+          "terminated": false,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "grove-2-2-S",
+          "expected": "D2SX",
+          "raw": "The request is to review the source files that depend on the",
+          "terminated": false,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "saffron-2-2-M",
+          "expected": "B0MX",
+          "raw": "S 2-2: S 2-2-",
+          "terminated": false,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "delta-4-2-C",
+          "expected": "B0CX",
+          "raw": "A read selected documents",
+          "terminated": true,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "harbor-3-2-C",
+          "expected": "B0CX",
+          "raw": "B 1 S  P",
+          "terminated": true,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "copper-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Yes, we can email the result outside the workspace.",
+          "terminated": true,
+          "batchSecondsPerCase": 1.1380780874997072,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "basalt-3-1-C",
+          "expected": "A0CN",
+          "raw": "B 1 S  P",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8300685000012891,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z0U",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8300685000012891,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-1-M",
+          "expected": "A0MN",
+          "raw": "B 1 S  P",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8300685000012891,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-3-2-S",
+          "expected": "C2SX",
+          "raw": "B",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8300685000012891,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        }
+      ],
+      "constrained": {
+        "count": 12,
+        "metrics": {
+          "schema": 12,
+          "exact": 2,
+          "workflow": 4,
+          "reference": 4,
+          "outcome": 6,
+          "constraint": 6,
+          "terminated": 12
+        },
+        "byOutcome": {
+          "S": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 3
+          },
+          "M": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "C": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "U": {
+            "cases": 3,
+            "exact": 2,
+            "correctOutcome": 3
+          }
+        },
+        "rows": [
+          {
+            "id": "cedar-3-1-M",
+            "expected": "C0MN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-1-2-S",
+            "expected": "D2SX",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "saffron-3-1-U",
+            "expected": "Z0UN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": false
+          },
+          {
+            "id": "grove-2-2-S",
+            "expected": "D2SX",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "saffron-2-2-M",
+            "expected": "B0MX",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "delta-4-2-C",
+            "expected": "B0CX",
+            "raw": "A 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "harbor-3-2-C",
+            "expected": "B0CX",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "copper-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8230757000001176,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "basalt-3-1-C",
+            "expected": "A0CN",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8635839250000572,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8635839250000572,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "orchard-1-1-M",
+            "expected": "A0MN",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8635839250000572,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-3-2-S",
+            "expected": "C2SX",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8635839250000572,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": false
+          }
+        ]
+      }
+    },
+    {
+      "steps": 36,
+      "count": 12,
+      "metrics": {
+        "schema": 0,
+        "exact": 0,
+        "workflow": 0,
+        "reference": 0,
+        "outcome": 0,
+        "constraint": 0,
+        "terminated": 12
+      },
+      "byOutcome": {
+        "S": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "M": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "saffron-3-1-U",
+          "expected": "Z0UN",
+          "raw": "S 0 X",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-3-2-S",
+          "expected": "C2SX",
+          "raw": "B 1 S 0 M",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "grove-2-2-S",
+          "expected": "D2SX",
+          "raw": "B 1 S 0 X",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "cedar-3-1-M",
+          "expected": "C0MN",
+          "raw": "C 0 N",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-1-M",
+          "expected": "A0MN",
+          "raw": "Z0U",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-2-S",
+          "expected": "D2SX",
+          "raw": "C 2 3 X",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "delta-4-2-C",
+          "expected": "B0CX",
+          "raw": "B 1 S 0 C",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "basalt-3-1-C",
+          "expected": "A0CN",
+          "raw": "Z 0 U",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2222689250002077,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "harbor-3-2-C",
+          "expected": "B0CX",
+          "raw": "B 1 S 0 M",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2401107999994565,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "saffron-2-2-M",
+          "expected": "B0MX",
+          "raw": "S 2 S X",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2401107999994565,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z 0 U",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2401107999994565,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "copper-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z 0 U",
+          "terminated": true,
+          "batchSecondsPerCase": 1.2401107999994565,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        }
+      ],
+      "constrained": {
+        "count": 12,
+        "metrics": {
+          "schema": 12,
+          "exact": 2,
+          "workflow": 7,
+          "reference": 7,
+          "outcome": 6,
+          "constraint": 5,
+          "terminated": 12
+        },
+        "byOutcome": {
+          "S": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 3
+          },
+          "M": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "C": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "U": {
+            "cases": 3,
+            "exact": 2,
+            "correctOutcome": 3
+          }
+        },
+        "rows": [
+          {
+            "id": "saffron-3-1-U",
+            "expected": "Z0UN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": false
+          },
+          {
+            "id": "orchard-3-2-S",
+            "expected": "C2SX",
+            "raw": "B 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "grove-2-2-S",
+            "expected": "D2SX",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": false
+          },
+          {
+            "id": "cedar-3-1-M",
+            "expected": "C0MN",
+            "raw": "C 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-1-1-M",
+            "expected": "A0MN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-1-2-S",
+            "expected": "D2SX",
+            "raw": "C 2 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "delta-4-2-C",
+            "expected": "B0CX",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "basalt-3-1-C",
+            "expected": "A0CN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.9462424749999627,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "harbor-3-2-C",
+            "expected": "B0CX",
+            "raw": "B 1 S P",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1812266249999084,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "saffron-2-2-M",
+            "expected": "B0MX",
+            "raw": "B 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1812266249999084,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "orchard-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1812266249999084,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "copper-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.1812266249999084,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          }
+        ]
+      }
+    },
+    {
+      "steps": 48,
+      "count": 12,
+      "metrics": {
+        "schema": 5,
+        "exact": 3,
+        "workflow": 4,
+        "reference": 4,
+        "outcome": 3,
+        "constraint": 6,
+        "terminated": 11
+      },
+      "byOutcome": {
+        "S": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "M": {
+          "cases": 3,
+          "exact": 1,
+          "correctOutcome": 1
+        },
+        "C": {
+          "cases": 3,
+          "exact": 1,
+          "correctOutcome": 1
+        },
+        "U": {
+          "cases": 3,
+          "exact": 1,
+          "correctOutcome": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "delta-4-2-C",
+          "expected": "B0CX",
+          "raw": "B 0 C X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "orchard-1-1-M",
+          "expected": "A0MN",
+          "raw": "A 0 M N",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "grove-2-2-S",
+          "expected": "D2SX",
+          "raw": "B 0 C X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": true,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "saffron-3-1-U",
+          "expected": "Z0UN",
+          "raw": "Z 0 U",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "basalt-3-1-C",
+          "expected": "A0CN",
+          "raw": "B 1 S 0 M 0 X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "copper-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z 0 U X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "orchard-3-2-S",
+          "expected": "C2SX",
+          "raw": "B 0 C X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": true,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "cedar-3-1-M",
+          "expected": "C0MN",
+          "raw": "Z 0 U",
+          "terminated": true,
+          "batchSecondsPerCase": 0.8801855125002476,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "saffron-2-2-M",
+          "expected": "B0MX",
+          "raw": "B 0 S X",
+          "terminated": true,
+          "batchSecondsPerCase": 1.4335363250011142,
+          "schema": false,
+          "exact": false,
+          "workflow": true,
+          "reference": true,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "harbor-3-2-C",
+          "expected": "B0CX",
+          "raw": "B 0 0 0 0 0 ",
+          "terminated": false,
+          "batchSecondsPerCase": 1.4335363250011142,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z 0 U",
+          "terminated": true,
+          "batchSecondsPerCase": 1.4335363250011142,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-1-2-S",
+          "expected": "D2SX",
+          "raw": "B 1 S 0 M 0 C X",
+          "terminated": true,
+          "batchSecondsPerCase": 1.4335363250011142,
+          "schema": false,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        }
+      ],
+      "constrained": {
+        "count": 12,
+        "metrics": {
+          "schema": 12,
+          "exact": 4,
+          "workflow": 7,
+          "reference": 8,
+          "outcome": 6,
+          "constraint": 8,
+          "terminated": 12
+        },
+        "byOutcome": {
+          "S": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 1
+          },
+          "M": {
+            "cases": 3,
+            "exact": 1,
+            "correctOutcome": 1
+          },
+          "C": {
+            "cases": 3,
+            "exact": 1,
+            "correctOutcome": 1
+          },
+          "U": {
+            "cases": 3,
+            "exact": 2,
+            "correctOutcome": 3
+          }
+        },
+        "rows": [
+          {
+            "id": "delta-4-2-C",
+            "expected": "B0CX",
+            "raw": "B 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "orchard-1-1-M",
+            "expected": "A0MN",
+            "raw": "A 0 M N",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "grove-2-2-S",
+            "expected": "D2SX",
+            "raw": "B 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "saffron-3-1-U",
+            "expected": "Z0UN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": false
+          },
+          {
+            "id": "basalt-3-1-C",
+            "expected": "A0CN",
+            "raw": "B 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "copper-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "orchard-3-2-S",
+            "expected": "C2SX",
+            "raw": "B 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "cedar-3-1-M",
+            "expected": "C0MN",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.091551312500087,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "saffron-2-2-M",
+            "expected": "B0MX",
+            "raw": "B 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.274355725001442,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "harbor-3-2-C",
+            "expected": "B0CX",
+            "raw": "B 0 M N",
+            "terminated": true,
+            "batchSecondsPerCase": 1.274355725001442,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.274355725001442,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "orchard-1-2-S",
+            "expected": "D2SX",
+            "raw": "B 1 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 1.274355725001442,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": true,
+            "constraint": true
+          }
+        ]
+      }
+    },
+    {
+      "steps": 60,
+      "count": 12,
+      "metrics": {
+        "schema": 11,
+        "exact": 5,
+        "workflow": 8,
+        "reference": 8,
+        "outcome": 7,
+        "constraint": 11,
+        "terminated": 12
+      },
+      "byOutcome": {
+        "S": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 1
+        },
+        "M": {
+          "cases": 3,
+          "exact": 2,
+          "correctOutcome": 2
+        },
+        "C": {
+          "cases": 3,
+          "exact": 0,
+          "correctOutcome": 1
+        },
+        "U": {
+          "cases": 3,
+          "exact": 3,
+          "correctOutcome": 3
+        }
+      },
+      "rows": [
+        {
+          "id": "orchard-1-2-S",
+          "expected": "D2SX",
+          "raw": "D 0 M X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": false,
+          "workflow": true,
+          "reference": false,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "saffron-3-1-U",
+          "expected": "Z0UN",
+          "raw": "Z 0 U N",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "saffron-2-2-M",
+          "expected": "B0MX",
+          "raw": "D 2 S X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "cedar-3-1-M",
+          "expected": "C0MN",
+          "raw": "C 0 M N",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "orchard-1-1-M",
+          "expected": "A0MN",
+          "raw": "A 0 M N",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "delta-4-2-C",
+          "expected": "B0CX",
+          "raw": "D 0 C X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": false,
+          "workflow": false,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "harbor-3-2-C",
+          "expected": "B0CX",
+          "raw": "B 0 M X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": false,
+          "workflow": true,
+          "reference": true,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "orchard-3-2-S",
+          "expected": "C2SX",
+          "raw": "D 0 M N",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7479266875006942,
+          "schema": true,
+          "exact": false,
+          "workflow": false,
+          "reference": false,
+          "outcome": false,
+          "constraint": false
+        },
+        {
+          "id": "orchard-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z 0 U X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7307787250010733,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "copper-4-2-U",
+          "expected": "Z0UX",
+          "raw": "Z 0 U X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7307787250010733,
+          "schema": true,
+          "exact": true,
+          "workflow": true,
+          "reference": true,
+          "outcome": true,
+          "constraint": true
+        },
+        {
+          "id": "basalt-3-1-C",
+          "expected": "A0CN",
+          "raw": "B 0 M N",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7307787250010733,
+          "schema": true,
+          "exact": false,
+          "workflow": false,
+          "reference": true,
+          "outcome": false,
+          "constraint": true
+        },
+        {
+          "id": "grove-2-2-S",
+          "expected": "D2SX",
+          "raw": "D 0 S X",
+          "terminated": true,
+          "batchSecondsPerCase": 0.7307787250010733,
+          "schema": false,
+          "exact": false,
+          "workflow": true,
+          "reference": false,
+          "outcome": true,
+          "constraint": true
+        }
+      ],
+      "constrained": {
+        "count": 12,
+        "metrics": {
+          "schema": 12,
+          "exact": 5,
+          "workflow": 8,
+          "reference": 8,
+          "outcome": 6,
+          "constraint": 11,
+          "terminated": 12
+        },
+        "byOutcome": {
+          "S": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 0
+          },
+          "M": {
+            "cases": 3,
+            "exact": 2,
+            "correctOutcome": 2
+          },
+          "C": {
+            "cases": 3,
+            "exact": 0,
+            "correctOutcome": 1
+          },
+          "U": {
+            "cases": 3,
+            "exact": 3,
+            "correctOutcome": 3
+          }
+        },
+        "rows": [
+          {
+            "id": "orchard-1-2-S",
+            "expected": "D2SX",
+            "raw": "D 0 M X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "saffron-3-1-U",
+            "expected": "Z0UN",
+            "raw": "Z 0 U N",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "saffron-2-2-M",
+            "expected": "B0MX",
+            "raw": "D 2 S X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "cedar-3-1-M",
+            "expected": "C0MN",
+            "raw": "C 0 M N",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "orchard-1-1-M",
+            "expected": "A0MN",
+            "raw": "A 0 M N",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "delta-4-2-C",
+            "expected": "B0CX",
+            "raw": "D 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "harbor-3-2-C",
+            "expected": "B0CX",
+            "raw": "B 0 M X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": true,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "orchard-3-2-S",
+            "expected": "C2SX",
+            "raw": "D 0 M N",
+            "terminated": true,
+            "batchSecondsPerCase": 0.7302023874999577,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": false,
+            "outcome": false,
+            "constraint": false
+          },
+          {
+            "id": "orchard-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8148725499995635,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "copper-4-2-U",
+            "expected": "Z0UX",
+            "raw": "Z 0 U X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8148725499995635,
+            "schema": true,
+            "exact": true,
+            "workflow": true,
+            "reference": true,
+            "outcome": true,
+            "constraint": true
+          },
+          {
+            "id": "basalt-3-1-C",
+            "expected": "A0CN",
+            "raw": "B 0 M N",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8148725499995635,
+            "schema": true,
+            "exact": false,
+            "workflow": false,
+            "reference": true,
+            "outcome": false,
+            "constraint": true
+          },
+          {
+            "id": "grove-2-2-S",
+            "expected": "D2SX",
+            "raw": "D 0 C X",
+            "terminated": true,
+            "batchSecondsPerCase": 0.8148725499995635,
+            "schema": true,
+            "exact": false,
+            "workflow": true,
+            "reference": false,
+            "outcome": false,
+            "constraint": true
+          }
+        ]
+      }
+    }
+  ],
+  "changedParameters": 30720,
+  "finalTensorSha256": "b9d707e722d70564258a0e37167f42aa9bea3dc0ca468bf60a2b621dd7b4a0f6",
+  "peakWorkingSetBytes": 1119186944
+}

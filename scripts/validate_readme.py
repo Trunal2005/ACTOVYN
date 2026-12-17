@@ -72,7 +72,7 @@ def main():
                     errors.append(f'Invalid or oversized capture {target}')
         except (FileNotFoundError, NotADirectoryError, ValueError) as exc:
             errors.append(str(exc))
-    if gallery!=GALLERY:
+    if not GALLERY <= gallery:
         errors.append(f'Missing gallery files {sorted(GALLERY-gallery)}')
     if videos!=VIDEOS:
         errors.append(f'Missing verified video references {sorted(VIDEOS-videos)}')

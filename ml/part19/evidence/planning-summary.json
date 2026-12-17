@@ -1,0 +1,220 @@
+{
+  "conditions": {
+    "base_raw": {
+      "cases": 160,
+      "schema": 0,
+      "exact": 0,
+      "workflow": 0,
+      "reference": 0,
+      "outcome": 0,
+      "constraint": 0,
+      "terminated": 0,
+      "contextuallyValid": 0,
+      "byOutcome": {
+        "S": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "M": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "exactOnQwenSubset": 0
+    },
+    "base_constrained": {
+      "cases": 160,
+      "schema": 160,
+      "exact": 1,
+      "workflow": 44,
+      "reference": 15,
+      "outcome": 40,
+      "constraint": 40,
+      "terminated": 160,
+      "contextuallyValid": 30,
+      "byOutcome": {
+        "S": {
+          "cases": 40,
+          "exact": 1,
+          "correctOutcome": 40
+        },
+        "M": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "exactOnQwenSubset": 0
+    },
+    "part18_same_prompt_raw": {
+      "cases": 160,
+      "schema": 0,
+      "exact": 0,
+      "workflow": 0,
+      "reference": 0,
+      "outcome": 0,
+      "constraint": 0,
+      "terminated": 5,
+      "contextuallyValid": 0,
+      "byOutcome": {
+        "S": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "M": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "exactOnQwenSubset": 0
+    },
+    "part18_same_prompt_constrained": {
+      "cases": 160,
+      "schema": 160,
+      "exact": 1,
+      "workflow": 44,
+      "reference": 14,
+      "outcome": 40,
+      "constraint": 40,
+      "terminated": 160,
+      "contextuallyValid": 28,
+      "byOutcome": {
+        "S": {
+          "cases": 40,
+          "exact": 1,
+          "correctOutcome": 40
+        },
+        "M": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "C": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        },
+        "U": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 0
+        }
+      },
+      "exactOnQwenSubset": 0
+    },
+    "part19_tiny_only_raw": {
+      "cases": 160,
+      "schema": 86,
+      "exact": 11,
+      "workflow": 22,
+      "reference": 70,
+      "outcome": 33,
+      "constraint": 58,
+      "terminated": 152,
+      "contextuallyValid": 81,
+      "byOutcome": {
+        "S": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 1
+        },
+        "M": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 8
+        },
+        "C": {
+          "cases": 40,
+          "exact": 2,
+          "correctOutcome": 11
+        },
+        "U": {
+          "cases": 40,
+          "exact": 9,
+          "correctOutcome": 13
+        }
+      },
+      "exactOnQwenSubset": 0
+    },
+    "part19_tiny_only_constrained": {
+      "cases": 160,
+      "schema": 160,
+      "exact": 18,
+      "workflow": 51,
+      "reference": 112,
+      "outcome": 62,
+      "constraint": 75,
+      "terminated": 160,
+      "contextuallyValid": 145,
+      "byOutcome": {
+        "S": {
+          "cases": 40,
+          "exact": 0,
+          "correctOutcome": 7
+        },
+        "M": {
+          "cases": 40,
+          "exact": 1,
+          "correctOutcome": 7
+        },
+        "C": {
+          "cases": 40,
+          "exact": 2,
+          "correctOutcome": 13
+        },
+        "U": {
+          "cases": 40,
+          "exact": 15,
+          "correctOutcome": 35
+        }
+      },
+      "exactOnQwenSubset": 1
+    }
+  },
+  "qwenRawCompactMatchedSubset": {
+    "schema": 0,
+    "exact": 0,
+    "workflow": 0,
+    "reference": 0,
+    "outcome": 0,
+    "constraint": 0
+  },
+  "qwenCases": 16,
+  "semanticCheck": "Offered workflow and typed current resource for selections; non-actions are inert.",
+  "compiledPlans": 0,
+  "executedPlans": 0
+}

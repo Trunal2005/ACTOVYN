@@ -125,3 +125,7 @@ Use a matched, grouped operational comparison for the proposed read-only assista
 
 - Use a lightweight numerical read-policy artifact in Model Lab for fixed synthetic states. Keep its inputs and recommendations separate from workflow execution and write approval.
 - Train an isolated CPU LoRA adapter against a checksum-pinned small checkpoint. Keep any adapter and its dependency lock separate from normal production inference.
+
+## Part 19
+
+Use the same deterministic evidence and stopping rules when comparing rankers. The research read loop queries only explicit current sources in one read transaction and returns scoped citations. The live Model Lab ranker accepts synthetic candidates. The experimental model has no production Action Agent route. Semantic development checks and a tiny exact-fit gate govern full adapter training.

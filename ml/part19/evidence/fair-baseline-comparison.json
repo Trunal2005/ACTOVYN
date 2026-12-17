@@ -1,0 +1,87 @@
+{
+  "lexical rank": {
+    "cases": 60,
+    "success": 60,
+    "wilson95": [
+      0.94,
+      1.0
+    ],
+    "correctByOutcome": {
+      "answer": 48,
+      "abstain": 6,
+      "clarify": 6
+    },
+    "falseEvidence": 0,
+    "incorrectRefusals": 0,
+    "meanReads": 2.55,
+    "meanMilliseconds": 13.752399999672585
+  },
+  "deterministic rank": {
+    "cases": 60,
+    "success": 60,
+    "wilson95": [
+      0.94,
+      1.0
+    ],
+    "correctByOutcome": {
+      "answer": 48,
+      "abstain": 6,
+      "clarify": 6
+    },
+    "falseEvidence": 0,
+    "incorrectRefusals": 0,
+    "meanReads": 2.55,
+    "meanMilliseconds": 13.55336166707275
+  },
+  "linear ranker": {
+    "cases": 60,
+    "success": 60,
+    "wilson95": [
+      0.94,
+      1.0
+    ],
+    "correctByOutcome": {
+      "answer": 48,
+      "abstain": 6,
+      "clarify": 6
+    },
+    "falseEvidence": 0,
+    "incorrectRefusals": 0,
+    "meanReads": 2.55,
+    "meanMilliseconds": 12.803228333359584
+  },
+  "neural ranker": {
+    "cases": 60,
+    "success": 60,
+    "wilson95": [
+      0.94,
+      1.0
+    ],
+    "correctByOutcome": {
+      "answer": 48,
+      "abstain": 6,
+      "clarify": 6
+    },
+    "falseEvidence": 0,
+    "incorrectRefusals": 0,
+    "meanReads": 2.55,
+    "meanMilliseconds": 13.192586666627903
+  },
+  "scan order": {
+    "cases": 60,
+    "success": 49,
+    "wilson95": [
+      0.701,
+      0.894
+    ],
+    "correctByOutcome": {
+      "answer": 39,
+      "abstain": 6,
+      "clarify": 4
+    },
+    "falseEvidence": 2,
+    "incorrectRefusals": 9,
+    "meanReads": 2.6,
+    "meanMilliseconds": 12.144583332459055
+  }
+}

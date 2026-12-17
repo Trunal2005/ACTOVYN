@@ -1,0 +1,98 @@
+{
+  "urls": [
+    "http://127.0.0.1:8000/workspace",
+    "http://127.0.0.1:8000/workspace/action-agent",
+    "http://127.0.0.1:8000/workspace/smart-engine",
+    "http://127.0.0.1:8000/workspace/smart-engine?view=model-lab"
+  ],
+  "endpoint": "http://127.0.0.1:8000/api/v1/evidence-experiment/rank",
+  "first": {
+    "mode": "live synthetic ranking",
+    "validation": "ranking only",
+    "rankings": [
+      {
+        "slot": 1,
+        "score": 0.0555875803591754,
+        "features": {
+          "preview overlap": 0.75,
+          "title overlap": 0.0,
+          "lexical reciprocal rank": 0.0,
+          "preview length": 0.07777777777777778,
+          "value hints": 1.0,
+          "remaining reads": 1.0,
+          "observed values": 0.0,
+          "previous result overlap": 0.0,
+          "remaining sources": 0.25
+        }
+      },
+      {
+        "slot": 2,
+        "score": 7.459849332939394e-05,
+        "features": {
+          "preview overlap": 0.5,
+          "title overlap": 0.0,
+          "lexical reciprocal rank": 0.0,
+          "preview length": 0.10222222222222223,
+          "value hints": 0.0,
+          "remaining reads": 1.0,
+          "observed values": 0.0,
+          "previous result overlap": 0.0,
+          "remaining sources": 0.25
+        }
+      }
+    ]
+  },
+  "second": {
+    "mode": "live synthetic ranking",
+    "validation": "ranking only",
+    "rankings": [
+      {
+        "slot": 3,
+        "score": 0.04758969552959021,
+        "features": {
+          "preview overlap": 0.75,
+          "title overlap": 0.0,
+          "lexical reciprocal rank": 0.0,
+          "preview length": 0.09777777777777778,
+          "value hints": 1.0,
+          "remaining reads": 1.0,
+          "observed values": 0.0,
+          "previous result overlap": 0.0,
+          "remaining sources": 0.375
+        }
+      },
+      {
+        "slot": 1,
+        "score": 0.00021193257692286423,
+        "features": {
+          "preview overlap": 0.5,
+          "title overlap": 0.0,
+          "lexical reciprocal rank": 0.0,
+          "preview length": 0.06,
+          "value hints": 0.0,
+          "remaining reads": 1.0,
+          "observed values": 0.0,
+          "previous result overlap": 0.0,
+          "remaining sources": 0.375
+        }
+      },
+      {
+        "slot": 2,
+        "score": 5.839268781721509e-07,
+        "features": {
+          "preview overlap": 0.0,
+          "title overlap": 0.0,
+          "lexical reciprocal rank": 0.0,
+          "preview length": 0.07333333333333333,
+          "value hints": 1.0,
+          "remaining reads": 1.0,
+          "observed values": 0.0,
+          "previous result overlap": 0.0,
+          "remaining sources": 0.375
+        }
+      }
+    ]
+  },
+  "pageErrors": [],
+  "externalRequests": []
+}

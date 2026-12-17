@@ -192,3 +192,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [ ] Complete independent label review before evaluating any activation proposal.
 
 [Part 18 evidence](docs/development/PART_18_PROGRESS.md)
+
+## Part 19
+
+- [x] Reproduce historical neural predictions and saved adapter tensors. Audit the 36 raw adapter outputs and historical feature shortcuts.
+- [x] Author grouped planning and evidence cohorts. Exercise matched rankers with bounded, scoped SQLite reads and a persisted-citation check.
+- [x] Run compact and spaced adapter pilots. The tiny semantic gate failed, so full adapter training and promotion remain deferred.
+- [x] Expose live synthetic ranking in Model Lab. Keep production hybrid routing and approval rules in place.
+
+[Part 19 evidence](docs/development/PART_19_PROGRESS.md)

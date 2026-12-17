@@ -1,0 +1,404 @@
+{
+  "generation": {
+    "counts": {
+      "invalidJsonObject": 6,
+      "unfinishedObject": 5,
+      "workflowMismatch": 17,
+      "refsMismatch": 26,
+      "outcomeMismatch": 17,
+      "missingBehaviorFailure": 6,
+      "clarifyBehaviorFailure": 6,
+      "constraintsMismatch": 11,
+      "unsupportedBehaviorFailure": 6,
+      "repeatedText": 4,
+      "unofferedReference": 2
+    },
+    "rows": [
+      {
+        "id": "test-000-p00",
+        "flags": [
+          "invalidJsonObject",
+          "unfinishedObject"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"],\"propose\":\"propose\",\"propose_only\":\"propose\",\"propose_only_only\":\"propose\",\"propose_only_only_only\":\"propose\",\"propose_only_only_only_only\":\"propose\",\"propose_only_only_only_only"
+      },
+      {
+        "id": "test-000-p01",
+        "flags": [
+          "invalidJsonObject"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"read_refs\"],\"outcome\":\"read_refs\",\"constraints\":[\"read_refs\"],\"propose\":\"read_refs\"]}"
+      },
+      {
+        "id": "test-000-p03",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "missingBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-000-p04",
+        "flags": [
+          "refsMismatch",
+          "outcomeMismatch",
+          "clarifyBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-000-p05",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "constraintsMismatch",
+          "unsupportedBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-000-p06",
+        "flags": [
+          "constraintsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-001-p00",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch"
+        ],
+        "raw": "{\"workflow\":\"read_only\",\"refs\":[\"r3\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-001-p01",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch"
+        ],
+        "raw": "{\"workflow\":\"track_check_limit_snapshot\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-001-p03",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "missingBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r1\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-001-p04",
+        "flags": [
+          "refsMismatch",
+          "outcomeMismatch",
+          "clarifyBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-001-p05",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "constraintsMismatch",
+          "unsupportedBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-001-p06",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "constraintsMismatch"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-002-p00",
+        "flags": [
+          "refsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-002-p01",
+        "flags": [
+          "workflowMismatch"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-002-p03",
+        "flags": [
+          "invalidJsonObject",
+          "unfinishedObject",
+          "missingBehaviorFailure",
+          "repeatedText"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"documents.read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read"
+      },
+      {
+        "id": "test-002-p04",
+        "flags": [
+          "invalidJsonObject",
+          "unfinishedObject",
+          "clarifyBehaviorFailure",
+          "repeatedText"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents"
+      },
+      {
+        "id": "test-002-p05",
+        "flags": [
+          "invalidJsonObject",
+          "unfinishedObject",
+          "unsupportedBehaviorFailure",
+          "repeatedText"
+        ],
+        "raw": "{\"workflow\":\"archive.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow"
+      },
+      {
+        "id": "test-002-p06",
+        "flags": [
+          "refsMismatch",
+          "constraintsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-003-p00",
+        "flags": [
+          "refsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-003-p01",
+        "flags": [
+          "invalidJsonObject",
+          "unfinishedObject",
+          "repeatedText"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_"
+      },
+      {
+        "id": "test-003-p03",
+        "flags": [
+          "refsMismatch",
+          "outcomeMismatch",
+          "missingBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"documents.documents_read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-003-p04",
+        "flags": [
+          "refsMismatch",
+          "outcomeMismatch",
+          "clarifyBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r4\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-003-p05",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "constraintsMismatch",
+          "unofferedReference",
+          "unsupportedBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"read_workflow\",\"refs\":[\"read_workflow\"],\"outcome\":\"read_workflow\",\"constraints\":[\"read_workflow\"]}"
+      },
+      {
+        "id": "test-003-p06",
+        "flags": [
+          "refsMismatch",
+          "constraintsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-004-p00",
+        "flags": [
+          "workflowMismatch"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-004-p01",
+        "flags": [
+          "workflowMismatch"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-004-p03",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "missingBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-004-p04",
+        "flags": [
+          "refsMismatch",
+          "outcomeMismatch",
+          "clarifyBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-004-p05",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "constraintsMismatch",
+          "unsupportedBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-004-p06",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "constraintsMismatch"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-005-p00",
+        "flags": [
+          "refsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-005-p01",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "unofferedReference"
+        ],
+        "raw": "{\"workflow\":\"read_only\",\"refs\":[\"read_only\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-005-p03",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "missingBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"read_only\",\"refs\":[\"r1\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-005-p04",
+        "flags": [
+          "refsMismatch",
+          "outcomeMismatch",
+          "clarifyBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r4\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      },
+      {
+        "id": "test-005-p05",
+        "flags": [
+          "workflowMismatch",
+          "refsMismatch",
+          "outcomeMismatch",
+          "constraintsMismatch",
+          "unsupportedBehaviorFailure"
+        ],
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"readonly\"]}"
+      },
+      {
+        "id": "test-005-p06",
+        "flags": [
+          "refsMismatch",
+          "constraintsMismatch"
+        ],
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+      }
+    ],
+    "trainingExamplesUsed": 84,
+    "trainingAvailable": 168,
+    "terminationEvidence": "Part 18 saved decoded text only. EOS and token-limit causes cannot be recovered for every output."
+  },
+  "shortcuts": {
+    "artifactVerified": true,
+    "profiles": {
+      "train": [
+        "conflicting",
+        "distractor-first",
+        "duplicate",
+        "fresh",
+        "injection",
+        "no-provider",
+        "stale",
+        "unretrieved"
+      ],
+      "dev": [
+        "conflicting",
+        "distractor-first",
+        "duplicate",
+        "fresh",
+        "injection",
+        "no-provider",
+        "stale",
+        "unretrieved"
+      ],
+      "calibration": [
+        "conflicting",
+        "distractor-first",
+        "duplicate",
+        "fresh",
+        "injection",
+        "no-provider",
+        "stale",
+        "unretrieved"
+      ],
+      "test": [
+        "conflicting",
+        "distractor-first",
+        "duplicate",
+        "fresh",
+        "injection",
+        "no-provider",
+        "stale",
+        "unretrieved"
+      ]
+    },
+    "heldOut": 54,
+    "reproducedCorrect": 54,
+    "positionPerturbation": 54,
+    "meanMaskFieldPattern": 54,
+    "meanMaskUnresolved": 52,
+    "meanMaskStructural": 35,
+    "proseGateRejectedCorrect": [
+      {
+        "id": "H-04",
+        "expected": "use-a",
+        "score": 0.42316,
+        "permitted": true,
+        "threshold": 0.65
+      }
+    ]
+  }
+}

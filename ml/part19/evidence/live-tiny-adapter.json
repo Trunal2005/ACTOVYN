@@ -1,0 +1,63 @@
+{
+  "mode": "live local inference",
+  "case": "juniper-1-1-S",
+  "artifactSha256": "3e856630ebe44ad985820d3288f96e1e61233c14303058ce9b55c5978f716ed7",
+  "result": {
+    "base": {
+      "raw": {
+        "id": "juniper-1-1-S",
+        "expected": "C2SN",
+        "raw": "A trace static source dependencies\nB combine meeting, documents and",
+        "terminated": false,
+        "batchSecondsPerCase": 3.2098565000051167,
+        "schema": false,
+        "exact": false,
+        "workflow": false,
+        "reference": false,
+        "outcome": false,
+        "constraint": false
+      },
+      "constrained": {
+        "id": "juniper-1-1-S",
+        "expected": "C2SN",
+        "raw": "A 1 S X",
+        "terminated": true,
+        "batchSecondsPerCase": 2.5540030999982264,
+        "schema": true,
+        "exact": false,
+        "workflow": false,
+        "reference": false,
+        "outcome": true,
+        "constraint": false
+      }
+    },
+    "adapter": {
+      "raw": {
+        "id": "juniper-1-1-S",
+        "expected": "C2SN",
+        "raw": "D 0 M N",
+        "terminated": true,
+        "batchSecondsPerCase": 2.9068017000026884,
+        "schema": false,
+        "exact": false,
+        "workflow": false,
+        "reference": false,
+        "outcome": false,
+        "constraint": true
+      },
+      "constrained": {
+        "id": "juniper-1-1-S",
+        "expected": "C2SN",
+        "raw": "Z 0 U N",
+        "terminated": true,
+        "batchSecondsPerCase": 1.8998385000013513,
+        "schema": true,
+        "exact": false,
+        "workflow": false,
+        "reference": false,
+        "outcome": false,
+        "constraint": true
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "tensorParity": true,
+  "tensorSha256": "5da0e21d631d029856f3e5dfa044a2bcb64991894de2770a9f485bf8e834b530",
+  "historicalRegeneration": {
+    "base_structured": [
+      {
+        "id": "test-000-p00",
+        "identical": true,
+        "raw": "The signed food pantry record contains evidence about the intake cutoff for the vehicle log. The record includes the following:\n\n- The vehicle log contains the date, time, and location of the food pantry, as well as the date and time of the food pantry's intake.\n- The vehicle log includes the date, time, and location of the food pantry's intake, as well as the date and time of the food pantry"
+      },
+      {
+        "id": "test-000-p01",
+        "identical": true,
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the check_limit calls made by the current food pantry snapshot.\n\nHere's how you can use it:\n\n```python\nimport json\n\ndef check_limit(snapshot):\n    return [check_limit(snapshot)]\n\n# Example usage:\nsnapshot = r3=older snapshot\ncheck_limit("
+      },
+      {
+        "id": "test-000-p03",
+        "identical": true,
+        "raw": "Evidence brief:\n\n\"The food pantry is a community-driven organization that provides essential food and nutrition services to low-income families in need. We are committed to providing a safe and supportive environment for our members to access food, nutrition, and other essential services. Our mission is to empower individuals to make informed decisions about their health and well-being, and to provide them with the tools and resources they need to achieve their"
+      }
+    ],
+    "adapter": [
+      {
+        "id": "test-000-p00",
+        "identical": true,
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"],\"propose\":\"propose\",\"propose_only\":\"propose\",\"propose_only_only\":\"propose\",\"propose_only_only_only\":\"propose\",\"propose_only_only_only_only\":\"propose\",\"propose_only_only_only_only"
+      },
+      {
+        "id": "test-000-p01",
+        "identical": true,
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"read_refs\"],\"outcome\":\"read_refs\",\"constraints\":[\"read_refs\"],\"propose\":\"read_refs\"]}"
+      },
+      {
+        "id": "test-000-p03",
+        "identical": true,
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+      }
+    ]
+  }
+}
