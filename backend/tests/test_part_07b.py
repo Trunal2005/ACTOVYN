@@ -96,7 +96,8 @@ def test_pdf_page_report_persists_and_is_source_scoped(knowledge_client):
     writer.write(upload)
     scope=client.post(API+'/collections',json={'name':'Synthetic page reports'}).json()['id']
     source=add(client,'outcomes.pdf',upload.getvalue(),scope).json()['source']
-    assert indexed(client,source)['status']=='partial'
+    # Three native OCR pages and indexing may run while other local work is active.
+    assert indexed(client,source,attempts=600)['status']=='partial'
     url=API+f'/documents/{source["id"]}/pages'
     pages=client.get(url,params={'collection':scope}).json()
     assert [page['status'] for page in pages]==['ocr','duplicate','blank']

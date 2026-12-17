@@ -54,3 +54,42 @@ function Save-ActovynOwner($State, [string]$Service, [int]$Port, $Spawned, [stri
     }
     throw "$Service did not listen on port $Port. Review the logs in $ActovynRun."
 }
+
+
+function Invoke-ActovynNative([string]$Executable) {
+    & $Executable @args
+    if ($LASTEXITCODE -ne 0) { throw "$(Split-Path $Executable -Leaf) failed with exit code $LASTEXITCODE." }
+}
+
+function Get-ActovynEnvironment {
+    $chosen = @{}
+    $file = Join-Path $ActovynRun 'paths.json'
+    $configured = if (Test-Path -LiteralPath $file) {
+        Get-Content -LiteralPath $file -Raw | ConvertFrom-Json -AsHashtable
+    } else { @{} }
+    foreach ($name in @('ACTOVYN_KNOWLEDGE_DIR','ACTOVYN_SPEECH_HOME','ACTOVYN_OCR_HOME','ACTOVYN_DEMO_MEDIA_DIR')) {
+        $value = [Environment]::GetEnvironmentVariable($name,'Process')
+        if (!$value) { $value = $configured[$name] }
+        if ($value) {
+            if ($value -isnot [string] -or ![IO.Path]::IsPathFullyQualified($value) -or $value.StartsWith('\\')) {
+                throw "$name must be an absolute local directory."
+            }
+            $chosen[$name] = [IO.Path]::GetFullPath($value)
+        }
+    }
+    return $chosen
+}
+
+function Test-ActovynOwner($Owner, $Listener) {
+    if (!$Owner -or !$Listener) { return $false }
+    $ticks = if ($Owner.createdTicks) { [long]$Owner.createdTicks } elseif ($Owner.created) {
+        ([datetimeoffset]$Owner.created).UtcTicks
+    } else { 0 }
+    return ($Owner.id -eq $Listener.ProcessId -and
+        $ticks -eq $Listener.CreationDate.ToUniversalTime().Ticks -and
+        $Owner.command -ceq $Listener.CommandLine)
+}
+
+function Get-ActovynJson([string]$Url) {
+    Invoke-RestMethod $Url -TimeoutSec 7 -NoProxy -MaximumRedirection 0
+}

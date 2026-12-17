@@ -24,21 +24,15 @@ Both cuts record real browser interactions in a disposable synthetic workspace. 
 
 ## Run on Windows
 
-Use Python 3.13 x64, PowerShell 7.4 or later, Git, and a Node release supported by Vite 7. The publication workstation used Python 3.13.5, Node 26.13.1 and npm 11.20.0. [Full setup and optional providers](docs/INSTALL.md)
+Clone the repository with Git for Windows. Install PowerShell 7.4 or later, Python 3.13 x64 and a supported Node release. [Installation and provider options](docs/INSTALL.md)
 
-```powershell
-git clone https://github.com/Trunal2005/ACTOVYN.git
-Set-Location ACTOVYN
-python -m venv backend/.venv
-backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.lock
-npm --prefix frontend ci
-npm --prefix frontend run build
-pwsh -File scripts/start-actovyn.ps1 -OpenWorkspace
-```
+1. Double-click **SETUP_ACTOVYN.cmd** to create the local Python environment, install the locked packages, and build the frontend.
+2. Double-click **START_ACTOVYN.cmd** to start the project and open the workspace at port 8000.
+3. Use **CHECK_ACTOVYN.cmd** for provider status or **STOP_ACTOVYN.cmd** to shut down services owned by this checkout.
+
+**START_DEMO_ACTOVYN.cmd** opens the synthetic dispatch workspace on port 8013. **STOP_DEMO_ACTOVYN.cmd** stops its server. The demo has its own data directory and keeps your personal records separate. [Synthetic scenario and recovery](docs/final/DEMO.md)
 
 [Workspace](http://127.0.0.1:8000/workspace) · [Local API docs](http://127.0.0.1:8000/docs) · [Local health](http://127.0.0.1:8000/api/v1/health)
-
-Stop launcher-owned services with `pwsh -File scripts/stop-actovyn.ps1`. Online access is needed to provision packages and optional models. Ordinary runtime uses loopback and remains usable without the optional providers. GitHub hosts the source and documentation.
 
 ## Architecture and measured results
 

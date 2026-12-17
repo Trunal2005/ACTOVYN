@@ -1,6 +1,8 @@
 """Seed an explicitly chosen disposable ACTOVYN demo server on loopback port 8013."""
 
+import argparse
 import json
+from pathlib import Path
 
 import httpx
 
@@ -19,9 +21,15 @@ TRANSCRIPT = ('Mina: We agreed to verify the dispatch cutoff against the revised
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--receipt', type=Path)
+    args = parser.parse_args()
+    receipt = Path(__file__).resolve().parents[1] / '.actovyn-run/demo-knowledge/fixture-receipt.json'
+    if args.receipt and args.receipt.resolve() != receipt:
+        parser.error('The launcher receipt must be inside the dedicated demo store.')
     with httpx.Client(base_url=BASE, timeout=30, trust_env=False) as api:
         site = api.get('/release/status').raise_for_status().json()
-        if site != {'product':'ACTOVYN','frontend':'production'}:
+        if site != {'product':'ACTOVYN','frontend':'production','synthetic_demo':True}:
             raise RuntimeError('Start the isolated ACTOVYN production demo on port 8013.')
 
         def post(path, **kwargs):
@@ -29,6 +37,12 @@ def main():
 
         collections = api.get('/api/v1/collections').raise_for_status().json()
         repositories = api.get('/api/v1/repositories').raise_for_status().json()
+        if args.receipt and receipt.is_file():
+            previous = json.loads(receipt.read_text(encoding='utf-8'))
+            if any(row['id'] == previous['collection'] for row in collections):
+                print('Synthetic dispatch collection already initialized.')
+                return
+            raise RuntimeError('The prepared demo collection is missing. Review the demo store before restoring it.')
         if repositories or any(row['id'] != 'personal' or row['source_count'] for row in collections):
             raise RuntimeError('Use a fresh demo store. Existing records were left alone.')
         collection = post('collections', json={'name':TITLE, 'description':'Synthetic sample data for the final demonstration.'})['id']
@@ -38,9 +52,13 @@ def main():
         repository = post('repositories', json={'name':TITLE, 'files':FILES})
         meeting = post('meetings/transcript', params={'collection':collection},
                        json={'title':TITLE, 'text':TRANSCRIPT})
-        print(json.dumps({'collection':collection, 'sources':sources, 'repository':repository['id'],
+        result = json.dumps({'collection':collection, 'sources':sources, 'repository':repository['id'],
                           'snapshot':repository['snapshot'], 'meeting':meeting['id'],
-                          'workspace':BASE+'/workspace'}, indent=2))
+                          'workspace':BASE+'/workspace'}, indent=2)
+        if args.receipt:
+            with receipt.open('x', encoding='utf-8') as saved:
+                saved.write(result+'\n')
+        print(result)
 
 
 if __name__ == '__main__':

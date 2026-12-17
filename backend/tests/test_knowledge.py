@@ -31,8 +31,8 @@ def add(client, name, data, collection="personal", **extra):
                        content=data, headers={"Content-Type": "application/octet-stream"})
 
 
-def wait(client, source):
-    for _ in range(140):
+def wait(client, source, *, attempts=140):
+    for _ in range(attempts):
         status = client.get(f"/api/v1/knowledge/jobs/{source['job_id']}",
                             params={"collection": source["collection_id"]}).json()
         if status["status"] in ("ready", "partial", "failed", "cancelled"):

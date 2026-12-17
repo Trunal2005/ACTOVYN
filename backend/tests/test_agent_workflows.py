@@ -1,9 +1,11 @@
 """Isolated multi-workflow execution and approval regressions."""
 
+import pytest
+
 from app.main import app
 from app.inference import Inventory
 from app.knowledge.indexing import digest
-from test_agent import API, HEADERS, RUNS, client, confirm, context, draft, wait
+from test_agent import API, HEADERS, RUNS, TEXT, client, confirm, context, draft, meeting_context, wait
 
 
 def start(client, workflow, **scope):
@@ -142,3 +144,29 @@ def test_batch_rolls_back_all_selected_writes_if_later_task_changes(client, cont
     assert confirm(client,run).json()['status']=='failed'
     assert draft(client,context) is None
     assert draft(client,context | {'task':second}) is None
+
+@pytest.mark.parametrize('text,expected', [('Please send the invoice by Friday.', 200), (TEXT, 422)])
+def test_verified_registered_draft_can_prepare_scoped_artifact(client, text, expected):
+    context = meeting_context(client, text)
+    scope = {key: value for key,value in context.items() if key != 'task'}
+    run = start(client, 'meeting.issue_draft', **scope, tasks=[context['task']])
+    assert run['status'] == 'awaiting_approval'
+    path = API+'/artifacts/draft'
+    headers = {'X-Actovyn-Studio':'1'}
+    payload = {'title':'Draft report','agent_run':run['id']}
+    personal = {'collection':'personal'}
+    assert client.post(path,params=personal,headers=headers,json=payload).status_code == 404
+    assert confirm(client,run).json()['status'] == 'completed'
+    response = client.post(path,params=personal,headers=headers,json=payload)
+    assert response.status_code == expected, response.text
+    if expected == 422:
+        assert 'instruction-like' in response.json()['detail']
+        return
+    body = response.json()
+    assert body['route'] == 'agent_result' and body['run_id'] == run['id']
+    section, = body['content']['sections']
+    assert section['title'] == run['preview']['drafts'][0]['title']
+    assert section['blocks'][0]['text'] == run['preview']['drafts'][0]['description']
+    assert body['evidence_ids'] == [run['preview']['drafts'][0]['task']['evidence_id']]
+    other = client.post(API+'/collections',json={'name':'Separate collection'}).json()['id']
+    assert client.post(path,params={'collection':other},headers=headers,json=payload).status_code == 404

@@ -165,3 +165,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [ ] Preserve native manual acceptance and independent-label review as separate follow-up checks.
 
 [Part 15 checkpoint](docs/development/PART_15_PROGRESS.md) · [Published media handoff](docs/final/VIDEO_DEMONSTRATION.md)
+
+## Part 16
+
+- [x] Establish the canonical checkout and configure production to reuse the existing local store.
+- [x] Add Windows setup, start, stop and readiness launchers and a separate synthetic demo.
+- [x] Repair confirmed workflow and video player defects.
+- [ ] Complete interactive native acceptance and independent research review.
+
+[Part 16 progress and acceptance matrix](docs/development/PART_16_PROGRESS.md) · [Manual checks](docs/final/MANUAL_ACCEPTANCE.md)

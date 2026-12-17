@@ -37,12 +37,11 @@ def client(tmp_path, monkeypatch):
         yield test
 
 
-@pytest.fixture
-def context(client):
+def meeting_context(client, text):
     repo = client.post(API+'/repositories', json={
         'name': 'Synthetic invoice', 'files': {'invoice.py': 'def send_invoice():\n    return "ready"\n'},
     }).json()
-    meeting = client.post(API+'/meetings/transcript?collection=personal', json={'title': 'Synthetic meeting', 'text': TEXT}).json()
+    meeting = client.post(API+'/meetings/transcript?collection=personal', json={'title': 'Synthetic meeting', 'text': text}).json()
     endpoint = f'{API}/meetings/{meeting["id"]}'
     response = client.post(endpoint+'/analyze?collection=personal')
     assert response.is_success, response.text
@@ -54,6 +53,10 @@ def context(client):
     return dict(collection='personal', meeting=meeting['id'], task=task['id'], transcript_version=1,
                 repo=repo['id'], snapshot=repo['snapshot'], source='send_invoice')
 
+
+@pytest.fixture
+def context(client):
+    return meeting_context(client, TEXT)
 
 def current(client, run_id):
     return client.get(f'{RUNS}/{run_id}').json()

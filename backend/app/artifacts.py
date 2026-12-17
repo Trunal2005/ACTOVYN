@@ -16,6 +16,7 @@ from pydantic import Field, ValidationError
 
 from .agent import state as agent_state
 from .agent_policy import Id
+from .agent_workflows import WriteResult
 from .artifact_content import Content, Format, Label, Provenance, Reference, ResearchReference, Strict
 from .artifact_export import FONT, MIME, export, filename
 from .inference import DEFAULT_MODEL, api_client, eligible_models, local_write, model_slot
@@ -178,13 +179,19 @@ def agent_content(store,collection,identifier):
     if relationships:
         sections.append({'title':'Source relationships','blocks':[{'kind':'table',
             'headers':['Source','Target','Line'],'rows':[[item['source'][:295],item['target'][:295],item['line']] for item in relationships]}]})
+    if isinstance(run.result, WriteResult) and run.result.kind == 'drafts_saved':
+        for saved in run.result.drafts:
+            preview = saved.preview
+            sections.append({'title':preview.title[:120],
+                             'blocks':[{'kind':'paragraph','text':preview.description}]})
+            ids.append(preview.task.evidence_id)
     if not sections and run.preview and hasattr(run.preview,'description'):
         sections.append({'title':'Verified local draft','blocks':[{'kind':'paragraph','text':run.preview.description}]})
         ids.append(run.preview.task.evidence_id)
     if not sections:
         raise HTTPException(422,'This workflow result has no supported artifact content.')
     title=result.get('title') or 'Verified agent result'
-    return Content.model_validate({'title':title[:120],'sections':sections}),ids
+    return Content.model_validate({'title':title[:120],'sections':sections}),list(dict.fromkeys(ids))
 
 
 async def select_outline(prompt,items):

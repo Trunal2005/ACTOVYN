@@ -1,15 +1,6 @@
 # ACTOVYN local user guide
 
-From the project root, build the frontend when source changes and use PowerShell 7.4 or later to start the production app. The project uses the installed backend virtual environment and Vite build, and it checks the pinned default model on local startup.
-
-```powershell
-Push-Location frontend
-npm run build
-Pop-Location
-pwsh -File scripts/start-actovyn.ps1 -OpenWorkspace
-```
-
-When you finish, run `pwsh -File scripts/stop-actovyn.ps1`. It handles only verified processes started by the launcher. If a development backend owns port 8000, stop it from its existing terminal before starting the production app. Logs for launcher-owned processes live in `.actovyn-run`. [Workspace](http://127.0.0.1:8000/workspace) · [API docs](http://127.0.0.1:8000/docs)
+Double-click **SETUP_ACTOVYN.cmd** once and whenever source dependencies change. **START_ACTOVYN.cmd** opens the production workspace. Use **CHECK_ACTOVYN.cmd** to inspect local model and native provider readiness. **STOP_ACTOVYN.cmd** shuts down only verified services started by this checkout. If a different app uses port 8000, close it from its own launcher or terminal. Logs are under the ignored .actovyn-run directory. [Workspace](http://127.0.0.1:8000/workspace) · [API docs](http://127.0.0.1:8000/docs)
 
 - **Workspace and Settings.** Choose a local task from the workspace, check runtime status, and adjust VYN motion, quality or visibility in Settings. The workspace can run local text and extraction jobs or deterministic word count.
 - **Document Intelligence and Intelligent Memory.** Select a collection. Upload local files and wait for indexing, then select sources, search evidence or ask a question. Open the cited passage to check it. Save user-authored notes or approved facts with an optional document reference.

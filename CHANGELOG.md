@@ -14,3 +14,9 @@ The application and API are 0.1.0. AIR v1 and AIR v2 identify model registry rel
 - Added a complete narrated walkthrough and a short showcase from the running application.
 - Added /demo with offline playback, English captions, chapter seeking and transcript.
 - Included local recording and assembly source, media fingerprints and a GitHub release asset provisioning command.
+
+## 0.1.0 release candidate 2
+
+- Added one-click Windows setup, startup, shutdown, readiness and synthetic demo launchers.
+- Fixed the handoff of verified local issue drafts to Artifact Studio and preserved paused chapter state when reselecting the current video cut.
+- Added dismissible shortcuts for first-run workflows and a synthetic-workspace indicator.

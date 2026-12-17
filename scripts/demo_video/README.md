@@ -12,7 +12,7 @@ Build the frontend first. From the root of a normal checkout start the productio
 
 ```powershell
 $env:ACTOVYN_KNOWLEDGE_DIR = Join-Path (Get-Location) 'test-output/part-15/video/isolated-knowledge'
-backend/.venv/Scripts/python.exe scripts/serve_actovyn.py --port 8013
+backend/.venv/Scripts/python.exe scripts/serve_actovyn.py --port 8013 --recording-demo
 ```
 
 With the dedicated process running, use the following in another PowerShell terminal. Set the browser path for your installation first.
@@ -29,7 +29,7 @@ python scripts/demo_video/public_assets.py "$out/final"
 
 The recorder seeds its initial collection through the explicit demo initializer. It blocks browser network requests outside port 8013 and keeps generated files and run identifiers under `test-output`. Completed raw chapters are reused. Retry a selected failed chapter with `--chapter <id>`. Use `--replace-chapter` explicitly for an existing clip. Record dependent chapters in the documented order or keep the existing dedicated store and recording state. Assembly refuses to overwrite an existing final output directory. Use `--final <new-directory>` to keep an earlier master while assembling a new edit.
 
-The editable narration is in [chapters.json](chapters.json) and [showcase.json](showcase.json). Each caption's timing comes from the corresponding spoken PCM segment. [Playwright recording](https://playwright.dev/python/docs/videos) · [Local speech synthesis](https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer) · [FFmpeg documentation](https://ffmpeg.org/documentation.html)
+The editable narration is in [chapters.json](chapters.json) and [showcase.json](showcase.json). Each caption's timing comes from the corresponding spoken PCM segment. [Playwright recording](https://playwright.dev/python/docs/videos) Â· [Local speech synthesis](https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer) Â· [FFmpeg documentation](https://ffmpeg.org/documentation.html)
 
 ## Watch offline
 

@@ -108,3 +108,9 @@ Use a matched, grouped operational comparison for the proposed read-only assista
 - Use the established publication checkout for Git history and commit review. Sync explicit runtime changes into the workstation without moving its private data or artwork.
 - Record only the dedicated synthetic loopback app. Use actual captured browser footage and local sentence-level voice timing.
 - Serve a fixed list of verified public MP4s locally after explicit provisioning. Keep raw recordings, databases, narration WAVs and release masters outside Git.
+
+## Part 16
+
+- Serve the canonical Git checkout directly. Windows launchers use an ignored per-checkout paths file to connect to the workstation's existing private store and optional verified provider files.
+- Separate personal production and synthetic demo mode by fixed loopback port, owned process receipt and storage path. The server closes through its verified instance-specific stop signal. The one-time fixture receipt preserves sample edits across launches.
+- Project verified saved-draft results into Artifact Studio using the completed run and collection validation. The handoff creates an editable artifact draft and retains the original meeting evidence.

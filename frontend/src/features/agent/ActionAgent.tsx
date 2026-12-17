@@ -247,6 +247,7 @@ export function ActionAgent() {
   const preview = run?.preview && !('kind' in run.preview) ? run.preview : null
   const batchPreview = run?.preview?.hasOwnProperty('drafts') ? run.preview as Batch : null
   const memoryPreview = run?.preview && 'kind' in run.preview && run.preview.kind === 'memory' ? run.preview : null
+  const savedDrafts = run?.result && 'kind' in run.result && run.result.kind === 'drafts_saved'
   const report = run?.result && 'kind' in run.result && run.result.kind === 'report' ? run.result : null
   const writes = run?.result && 'kind' in run.result && run.result.kind !== 'report' ? run.result : null
   const awaiting = run?.status === 'awaiting_approval'
@@ -467,7 +468,7 @@ export function ActionAgent() {
       <p className="response-meta">{run.context.route === 'assisted' ? 'Experimental assisted read' : run.context.route === 'direct' ? 'Direct' : 'Local Qwen'} · {run.model_calls} model calls{run.planning_ms !== null && ` · ${run.planning_ms} ms planning`}</p>
       {run.status==='completed' && <div className="agent-controls">
         <Link className="button button-outline" to={`/workspace/teach-once?run=${encodeURIComponent(run.id)}`}>Save as workflow template</Link>
-        {(report || preview) && run.context.collection && <Link className="button button-outline"
+        {(report || preview || savedDrafts) && run.context.collection && <Link className="button button-outline"
           to={`/workspace/artifact-studio?${new URLSearchParams({run:run.id,collection:run.context.collection})}`}>Open result in Artifact Studio</Link>}
       </div>}
       {run.error && <p role="alert" className="knowledge-warning">{run.error}</p>}

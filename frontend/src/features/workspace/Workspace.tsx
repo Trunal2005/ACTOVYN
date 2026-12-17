@@ -91,6 +91,7 @@ function Settings() {
     <LocalStatus id="settings-system" />
     <section className="inspector-section"><div className="section-heading"><ShieldCheck size={16} /><h2>Zero-cost policy</h2></div>
       <p>ACTOVYN runs on localhost. This workspace requires no subscription or paid inference.</p>
+      <p>Run <code>CHECK_ACTOVYN.cmd</code> to verify installed models, speech, OCR and demonstration media.</p>
     </section>
   </div>
 }
@@ -108,6 +109,33 @@ function loadDraft(): Draft {
   } catch {
     return { text: '', context: 'personal' }
   }
+}
+
+const gettingStartedKey = 'actovyn.getting-started.dismissed'
+
+function GettingStarted() {
+  const [dismissed, setDismissed] = useState(() => {
+    try { return localStorage.getItem(gettingStartedKey) === 'true' }
+    catch { return false }
+  })
+  if (dismissed) return null
+
+  return <section className="workspace-surface getting-started" aria-labelledby="getting-started-title" data-vyn-reserved>
+    <header className="section-heading"><h2 id="getting-started-title">Get started</h2>
+      <button className="icon-button quiet" aria-label="Dismiss getting started" onClick={() => {
+        setDismissed(true)
+        try { localStorage.setItem(gettingStartedKey, 'true') } catch { /* Dismiss for this visit. */ }
+      }}><X size={16} aria-hidden="true" /></button>
+    </header>
+    <div className="getting-started-links">
+      <Link to={base+'/documents'}>Upload a document</Link>
+      <Link to={base+'/meeting-flow'}>Process a meeting</Link>
+      <Link to={base+'/github'}>Import a repository</Link>
+      <Link to={base+'/action-agent'}>Plan a local action</Link>
+      <Link to="/demo">Watch the walkthrough</Link>
+      <Link to={base+'/settings'}>Check local AI readiness</Link>
+    </div>
+  </section>
 }
 
 function Overview() {
@@ -135,6 +163,7 @@ function Overview() {
           <h1>Workspace overview</h1>
           <p>Ask VYN a question or start a task with the sources you choose.</p>
         </header>
+        <GettingStarted />
         <div className="workspace-context" aria-label="Choose a question source">
           {([{ value:'general', label:'General', Icon:Command },{ value:'knowledge', label:'Documents & memory', Icon:FileText },
              { value:'repository', label:'Repository', Icon:GitBranch },{ value:'meeting', label:'Meeting', Icon:Mic }] as const).map(({value,label,Icon}) =>
@@ -242,6 +271,7 @@ export function Workspace() {
   const [nav, setNav] = useState(false)
   const [collapsed, setCollapsed] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
+  const [syntheticDemo, setSyntheticDemo] = useState(false)
   const navToggle = useRef<HTMLButtonElement>(null)
   const firstNav = useRef<HTMLAnchorElement>(null)
   const { connection, model } = useLocal()
@@ -250,6 +280,14 @@ export function Workspace() {
   const selected = modules.find(({ id }) => id === slug)
   const settings = slug === 'settings'
   const page = settings ? 'Settings' : selected?.name ?? (slug ? 'Page not found' : 'Overview')
+
+  useEffect(() => {
+    const controller = new AbortController()
+    void fetch('/release/status', { signal: controller.signal }).then(async response => {
+      if (response.ok) setSyntheticDemo((await response.json()).synthetic_demo === true)
+    }).catch(() => {})
+    return () => controller.abort()
+  }, [])
 
   useEffect(() => {
     if (nav) firstNav.current?.focus()
@@ -309,6 +347,7 @@ export function Workspace() {
         </div>
       </header>
       <main className="workspace-main" id="workspace-main" tabIndex={-1} key={pathname}>
+        {syntheticDemo && <p className="synthetic-notice" role="status">Synthetic demonstration · changes stay in this sample workspace.</p>}
         <Suspense fallback={<p role="status">Loading workspace tool…</p>}>
         {settings ? <Settings /> : slug === 'documents' || slug === 'memory' ? <Knowledge view={slug} /> :
           slug === 'meeting-flow' ? <MeetingFlow /> :

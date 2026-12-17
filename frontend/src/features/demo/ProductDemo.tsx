@@ -49,6 +49,7 @@ export function ProductDemo() {
   }, [cut, captions, availability, failed])
 
   function select(next: Cut) {
+    if (next === cut && !failed) return
     pendingSeek.current = null
     setActiveTime(0)
     setFailed(false)
