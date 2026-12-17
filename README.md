@@ -4,8 +4,6 @@
 
 ACTOVYN is a Windows-first, local AI workspace for documents, meetings, code and screen evidence. It helps you trace answers back to sources, review and approve local actions, and save reusable workflows. Two supervised intent classifiers support research and diagnostics. VYN is the articulated 3D workspace companion.
 
-![ACTOVYN production landing page with VYN, Launch Workspace and Watch Demo](docs/screenshots/landing-hero.webp)
-
 [Windows quick start](#windows-quick-start) · [Watch the demo](#watch-the-demo) · [Custom ML](#custom-machine-learning) · [Current release candidate](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.2)
 
 ## Watch the demo
