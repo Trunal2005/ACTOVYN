@@ -31,7 +31,7 @@ Executed the full backend suite and saw 128 passed with one existing deprecation
 | Surface | Status | Evidence or boundary |
 | --- | --- | --- |
 | Canonical source safety | PASSED | Located owned services and added the workstation cleanup exclusion marker. Migration was deferred. |
-| Installation and shutdown | PARTIAL | Provider diagnostics and repeat start checked. Fresh installation and complete shutdown/restore cycle were verified in Part 16. |
+| Installation and shutdown | PARTIAL | Provider diagnostics and repeat start checked. The recovery test server stopped cleanly. Fresh installation and the full launcher cycle were verified in Part 16. |
 | Provider readiness and core workflows | PASSED | Current tests, local provider inventory and the new inventory scenario. |
 | Documents and actual persisted effects | PASSED | Scoped citation and abstention, exact approval, separate SQLite effect and approval read-back. |
 | MeetingFlow | PARTIAL | New transcript analysis and review. Physical recording remains open. |
@@ -43,9 +43,11 @@ Executed the full backend suite and saw 128 passed with one existing deprecation
 | Product videos | PASSED | Local browser playback and existing public downloads. |
 | Accessibility | PARTIAL | Landing reflow across seven viewports, keyboard dialog dismissal and focus return. |
 | Physical microphone, Windows picker and Narrator | USER ACTION REQUIRED | Use the synthetic workspace and manual instructions. |
-| Office rendering | PARTIAL | Native Word and Excel produced 1 and 3 rendered PDF pages, respectively, and PowerPoint exported 3 slide images. The short synthetic sample passed visual inspection. Complex layouts remain open. |
+| Office rendering | PARTIAL | Native Word and Excel produced 1 and 3 rendered PDF pages, respectively, and PowerPoint exported 3 slide images. The short synthetic sample passed visual inspection, and Excel saved and reopened a change to a disposable workbook copy. Complex layouts remain open. |
 | Independent evaluation | USER ACTION REQUIRED | The blind reviewer package is ready. |
 | Landing page, screenshots and README | PASSED | Real profile-specific browser checks, gallery and relative-link validation. |
+| Recovery | PASSED | The synthetic backup retained 17 originals. The restored server read back the approved inventory draft and showed the missing-media state without external requests. |
+| GitHub publication | PASSED | Verified remote main and all eight images. Chromium visibly rendered the hero and the Mermaid diagram in the public README. |
 | Production build and regression | PASSED | 128 backend and 21 frontend tests plus strict TypeScript and production build. |
 
 [Manual acceptance worksheet](../final/MANUAL_ACCEPTANCE.md) · [GitHub public main](https://github.com/Trunal2005/ACTOVYN/tree/main) · [Public RC2 release](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.2)

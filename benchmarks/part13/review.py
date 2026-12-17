@@ -46,6 +46,8 @@ def score(path, rows):
         if reference != label:
             disagreement.append(f'{frozen["case_id"]} reference={reference}, reviewer={label}')
     print(f'Reference agreement after blind annotation {len(rows)-len(disagreement)}/{len(rows)}')
+    for (reference, reviewed), count in sorted(pairs.items()):
+        print(f"{reference} -> {reviewed}: {count}")
     for line in disagreement:
         print(line)
 
