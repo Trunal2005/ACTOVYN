@@ -120,3 +120,8 @@ Use a matched, grouped operational comparison for the proposed read-only assista
 - Preserve the active canonical checkout in place and explicitly exclude it from outer generated-output cleanup.
 - Capture production visuals from the public procedural assets and take data-bearing screenshots only from the isolated synthetic server.
 - Retain RC2 after a narrow same-origin landing repair and documentation-focused changes. Keep independent labeling blind to frozen references and predictions.
+
+## Part 18
+
+- Use a lightweight numerical read-policy artifact in Model Lab for fixed synthetic states. Keep its inputs and recommendations separate from workflow execution and write approval.
+- Train an isolated CPU LoRA adapter against a checksum-pinned small checkpoint. Keep any adapter and its dependency lock separate from normal production inference.

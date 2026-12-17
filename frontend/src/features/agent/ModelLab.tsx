@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { jsonRequest, knowledge } from '../knowledge/client'
+import { NeuralPolicyLab } from './NeuralPolicyLab'
 import { publishModelActivity } from './modelActivity'
 
 type Metrics={accuracy:number;macro_f1:number}
@@ -160,5 +161,6 @@ export function ModelLab() {
       </details>
       <Link className="button button-outline" to={`/workspace/artifact-studio?research=${release==='v2' ? 'part-11' : 'part-10'}`}>Open research report in Artifact Studio</Link>
     </>}
+    <NeuralPolicyLab />
   </section>
 }

@@ -1,0 +1,18 @@
+{
+  "v1": {
+    "version": "1.0.0",
+    "candidate": "lr-char",
+    "sha256": "5306b25f9137d33e9e852368820291541b556d23027a572cea7106c140e7fbff",
+    "releaseArtifactBytes": 1720205,
+    "knownPromptPrediction": "documents.evidence_brief",
+    "runtimePredictionVerified": true
+  },
+  "v2": {
+    "version": "2.0.0",
+    "candidate": "nb-word",
+    "sha256": "9bdcf98728aacd4ebb7a9958589df8dfce65764e9a1c9d18c4ae91cc3f5d0369",
+    "releaseArtifactBytes": 140086,
+    "knownPromptPrediction": "documents.evidence_brief",
+    "runtimePredictionVerified": true
+  }
+}

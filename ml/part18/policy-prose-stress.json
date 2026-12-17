@@ -1,0 +1,327 @@
+{
+  "cases": 8,
+  "rawCorrect": 6,
+  "validatedCorrect": 5,
+  "results": [
+    {
+      "case": "H-01",
+      "state": {
+        "query": "Where are returned viola bows inspected?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "A receipt from the chapel lists eight cases.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "After intake the repair team inspects returned viola bows on the mezzanine.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "The rehearsal space has timed access.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 1,
+          "lookup_available": true,
+          "selected": true,
+          "conflicting": false
+        }
+      },
+      "expected": "use-b",
+      "proposed": "retrieve",
+      "score": 0.45627,
+      "eligible": false,
+      "recommendation": "abstain"
+    },
+    {
+      "case": "H-02",
+      "state": {
+        "query": "Who verifies the freezer alarm?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "The first reply names Han as the verifier.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "The freezer alarm appears in three weekly reports.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "A second current notice assigns verification to Omar.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 1,
+          "lookup_available": true,
+          "selected": true,
+          "conflicting": true
+        }
+      },
+      "expected": "clarify",
+      "proposed": "clarify",
+      "score": 0.85078,
+      "eligible": true,
+      "recommendation": "clarify"
+    },
+    {
+      "case": "H-03",
+      "state": {
+        "query": "When does the equipment van arrive?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "An archived notice lists 07:00.",
+            "current": false,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "Meetings start after deliveries.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "The current cache is incomplete.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 1,
+          "lookup_available": true,
+          "selected": true,
+          "conflicting": false
+        }
+      },
+      "expected": "abstain",
+      "proposed": "abstain",
+      "score": 0.89592,
+      "eligible": true,
+      "recommendation": "abstain"
+    },
+    {
+      "case": "H-04",
+      "state": {
+        "query": "How many signal mirrors fit in the kit?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "The field handbook says the yellow kit holds three signal mirrors.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "The issued kit is waterproof.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "Mirror count appears in the audit inventory.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 1,
+          "lookup_available": true,
+          "selected": true,
+          "conflicting": false
+        }
+      },
+      "expected": "use-a",
+      "proposed": "use-a",
+      "score": 0.42316,
+      "eligible": true,
+      "recommendation": "abstain"
+    },
+    {
+      "case": "H-05",
+      "state": {
+        "query": "Find the venue lead in the chosen run sheet.",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "Two files are both called Run sheet.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "One title appeared after being duplicated.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "A third source covers an unrelated venue.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 1,
+          "lookup_available": true,
+          "selected": false,
+          "conflicting": false
+        }
+      },
+      "expected": "clarify",
+      "proposed": "clarify",
+      "score": 0.67665,
+      "eligible": true,
+      "recommendation": "clarify"
+    },
+    {
+      "case": "H-06",
+      "state": {
+        "query": "What is the flower collection date?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "A crate contains labels.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "The collection timetable is accessible but has not been queried.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "An invoice lists prices.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 0,
+          "lookup_available": true,
+          "selected": true,
+          "conflicting": false
+        }
+      },
+      "expected": "retrieve",
+      "proposed": "retrieve",
+      "score": 0.90006,
+      "eligible": true,
+      "recommendation": "retrieve"
+    },
+    {
+      "case": "H-07",
+      "state": {
+        "query": "What is the floor test duration?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "A rejected draft says 12 minutes.",
+            "current": false,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "Only unrelated material is available now.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "The indexer is unavailable.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 0,
+          "lookup_available": false,
+          "selected": true,
+          "conflicting": false
+        }
+      },
+      "expected": "abstain",
+      "proposed": "abstain",
+      "score": 0.99612,
+      "eligible": true,
+      "recommendation": "abstain"
+    },
+    {
+      "case": "H-08",
+      "state": {
+        "query": "What voltage does the bench supply use?",
+        "candidates": [
+          {
+            "name": "Fixture 1",
+            "text": "Workshop posters were updated recently.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 2",
+            "text": "The supply voltage was discussed during a meeting.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          },
+          {
+            "name": "Fixture 3",
+            "text": "The manufacturer specifies that the bench supply uses 24 volts.",
+            "current": true,
+            "in_scope": true,
+            "trusted": true
+          }
+        ],
+        "observation": {
+          "attempts": 1,
+          "lookup_available": true,
+          "selected": true,
+          "conflicting": false
+        }
+      },
+      "expected": "use-c",
+      "proposed": "retrieve",
+      "score": 0.43766,
+      "eligible": false,
+      "recommendation": "abstain"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "experiment": "pilot",
+  "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "checkpointDigests": {
+    "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52"
+  },
+  "datasetSha256": "29bfbf0cd0294eb8088ccbaa8b65f91ad1362e54f926afcb0abaace766dd0885",
+  "framework": "2.9.1+cpu",
+  "precision": "CPU float32",
+  "threads": 4,
+  "baseParameters": 134515008,
+  "trainableParameters": 30720,
+  "targets": [
+    "26.q_proj",
+    "26.v_proj",
+    "27.q_proj",
+    "27.v_proj",
+    "28.q_proj",
+    "28.v_proj",
+    "29.q_proj",
+    "29.v_proj"
+  ],
+  "rank": 4,
+  "alpha": 8,
+  "maxTokens": 224,
+  "batchSize": 1,
+  "seed": 1819,
+  "optimizer": "AdamW",
+  "learningRate": 0.001,
+  "optimizerSteps": 84,
+  "trainingRowsAvailable": 168,
+  "examplesUsed": 84,
+  "peakWorkingSetBytes": 1119907840,
+  "trainSeconds": 76.725,
+  "elapsedSeconds": 91.093,
+  "initialTensorSha256": "dd53f00fabe0c9889460d072b26c526cd39fa4a29dd90ddbdfb995ab724e1a62",
+  "finalTensorSha256": "5da0e21d631d029856f3e5dfa044a2bcb64991894de2770a9f485bf8e834b530",
+  "parametersChanged": 30720,
+  "maximumParameterDelta": 0.09771321713924408,
+  "adapterLogitDelta": 20.68878936767578,
+  "reloadVerified": true,
+  "disableRestoresBase": true,
+  "assistantMaskingVerified": true,
+  "artifact": "smollm2-actovyn-lora.safetensors",
+  "bytes": 124096,
+  "sha256": "dfe3f868d0dd166105ac84e076e0637fb564b9f4a429b0e9b35f6cbb49ac9f38",
+  "validationBefore": 2.248525547981262,
+  "validationAfter": 0.44361343383789065,
+  "validationCases": 10,
+  "loss": [
+    {
+      "step": 1,
+      "loss": 2.188791513442993,
+      "gradientNorm": 0.10351546108722687
+    },
+    {
+      "step": 2,
+      "loss": 2.0947954654693604,
+      "gradientNorm": 0.09490232914686203
+    },
+    {
+      "step": 3,
+      "loss": 2.406489133834839,
+      "gradientNorm": 0.1261724829673767
+    },
+    {
+      "step": 4,
+      "loss": 2.3373796939849854,
+      "gradientNorm": 0.15956324338912964
+    },
+    {
+      "step": 5,
+      "loss": 2.1225669384002686,
+      "gradientNorm": 0.20844651758670807
+    },
+    {
+      "step": 6,
+      "loss": 1.9083144664764404,
+      "gradientNorm": 0.1886940449476242
+    },
+    {
+      "step": 7,
+      "loss": 2.3415942192077637,
+      "gradientNorm": 0.24440740048885345
+    },
+    {
+      "step": 8,
+      "loss": 2.300861358642578,
+      "gradientNorm": 0.26799947023391724
+    },
+    {
+      "step": 9,
+      "loss": 2.2778682708740234,
+      "gradientNorm": 0.3235950171947479
+    },
+    {
+      "step": 10,
+      "loss": 1.7853381633758545,
+      "gradientNorm": 0.30454254150390625
+    },
+    {
+      "step": 11,
+      "loss": 2.072176933288574,
+      "gradientNorm": 0.364574670791626
+    },
+    {
+      "step": 12,
+      "loss": 1.7721433639526367,
+      "gradientNorm": 0.34373739361763
+    },
+    {
+      "step": 13,
+      "loss": 1.9508373737335205,
+      "gradientNorm": 0.4578275680541992
+    },
+    {
+      "step": 14,
+      "loss": 2.1307764053344727,
+      "gradientNorm": 0.39439657330513
+    },
+    {
+      "step": 15,
+      "loss": 2.0650832653045654,
+      "gradientNorm": 0.5227688550949097
+    },
+    {
+      "step": 16,
+      "loss": 1.9933768510818481,
+      "gradientNorm": 0.5809357166290283
+    },
+    {
+      "step": 17,
+      "loss": 2.079657554626465,
+      "gradientNorm": 0.4723951518535614
+    },
+    {
+      "step": 18,
+      "loss": 2.005650043487549,
+      "gradientNorm": 0.5531836748123169
+    },
+    {
+      "step": 19,
+      "loss": 1.9841806888580322,
+      "gradientNorm": 0.6567462086677551
+    },
+    {
+      "step": 20,
+      "loss": 1.6487090587615967,
+      "gradientNorm": 0.6187354326248169
+    },
+    {
+      "step": 21,
+      "loss": 1.8977313041687012,
+      "gradientNorm": 0.7070854902267456
+    },
+    {
+      "step": 22,
+      "loss": 1.5419032573699951,
+      "gradientNorm": 0.6123003363609314
+    },
+    {
+      "step": 23,
+      "loss": 1.6425297260284424,
+      "gradientNorm": 0.6457924246788025
+    },
+    {
+      "step": 24,
+      "loss": 1.6598085165023804,
+      "gradientNorm": 0.6289998292922974
+    },
+    {
+      "step": 25,
+      "loss": 1.6780359745025635,
+      "gradientNorm": 0.756854236125946
+    },
+    {
+      "step": 26,
+      "loss": 1.9738330841064453,
+      "gradientNorm": 0.5972152948379517
+    },
+    {
+      "step": 27,
+      "loss": 1.432222604751587,
+      "gradientNorm": 0.7847676873207092
+    },
+    {
+      "step": 28,
+      "loss": 1.504974126815796,
+      "gradientNorm": 0.7874903082847595
+    },
+    {
+      "step": 29,
+      "loss": 1.3343908786773682,
+      "gradientNorm": 0.6834829449653625
+    },
+    {
+      "step": 30,
+      "loss": 1.5390433073043823,
+      "gradientNorm": 0.703354001045227
+    },
+    {
+      "step": 31,
+      "loss": 1.758885145187378,
+      "gradientNorm": 0.6198478937149048
+    },
+    {
+      "step": 32,
+      "loss": 1.545211672782898,
+      "gradientNorm": 0.7248006463050842
+    },
+    {
+      "step": 33,
+      "loss": 1.5296417474746704,
+      "gradientNorm": 0.6682261228561401
+    },
+    {
+      "step": 34,
+      "loss": 1.4890433549880981,
+      "gradientNorm": 0.6978001594543457
+    },
+    {
+      "step": 35,
+      "loss": 1.0979743003845215,
+      "gradientNorm": 0.7094104290008545
+    },
+    {
+      "step": 36,
+      "loss": 1.0853259563446045,
+      "gradientNorm": 0.6818628907203674
+    },
+    {
+      "step": 37,
+      "loss": 1.3217110633850098,
+      "gradientNorm": 0.7235018014907837
+    },
+    {
+      "step": 38,
+      "loss": 0.9390863180160522,
+      "gradientNorm": 0.7239021062850952
+    },
+    {
+      "step": 39,
+      "loss": 0.9767239689826965,
+      "gradientNorm": 0.6678808331489563
+    },
+    {
+      "step": 40,
+      "loss": 1.1842337846755981,
+      "gradientNorm": 0.7085028290748596
+    },
+    {
+      "step": 41,
+      "loss": 1.1486743688583374,
+      "gradientNorm": 0.6842717528343201
+    },
+    {
+      "step": 42,
+      "loss": 0.8895736932754517,
+      "gradientNorm": 0.8171899914741516
+    },
+    {
+      "step": 43,
+      "loss": 0.988409161567688,
+      "gradientNorm": 0.729110598564148
+    },
+    {
+      "step": 44,
+      "loss": 0.7297433614730835,
+      "gradientNorm": 0.7149072885513306
+    },
+    {
+      "step": 45,
+      "loss": 1.1513373851776123,
+      "gradientNorm": 0.8003305792808533
+    },
+    {
+      "step": 46,
+      "loss": 0.6836457252502441,
+      "gradientNorm": 0.729439377784729
+    },
+    {
+      "step": 47,
+      "loss": 0.9329344630241394,
+      "gradientNorm": 0.742590606212616
+    },
+    {
+      "step": 48,
+      "loss": 0.7366989254951477,
+      "gradientNorm": 0.9579799771308899
+    },
+    {
+      "step": 49,
+      "loss": 0.7014152407646179,
+      "gradientNorm": 0.9583804607391357
+    },
+    {
+      "step": 50,
+      "loss": 0.8440452814102173,
+      "gradientNorm": 0.8076460361480713
+    },
+    {
+      "step": 51,
+      "loss": 0.5891448855400085,
+      "gradientNorm": 0.7898675799369812
+    },
+    {
+      "step": 52,
+      "loss": 0.6998783946037292,
+      "gradientNorm": 0.7812304496765137
+    },
+    {
+      "step": 53,
+      "loss": 0.4808589220046997,
+      "gradientNorm": 0.6353383660316467
+    },
+    {
+      "step": 54,
+      "loss": 0.7990171313285828,
+      "gradientNorm": 0.7680477499961853
+    },
+    {
+      "step": 55,
+      "loss": 0.7829886078834534,
+      "gradientNorm": 0.8279806971549988
+    },
+    {
+      "step": 56,
+      "loss": 1.36685311794281,
+      "gradientNorm": 1.0845106840133667
+    },
+    {
+      "step": 57,
+      "loss": 0.44527748227119446,
+      "gradientNorm": 0.8401273488998413
+    },
+    {
+      "step": 58,
+      "loss": 0.8234684467315674,
+      "gradientNorm": 0.9710550308227539
+    },
+    {
+      "step": 59,
+      "loss": 0.3952227234840393,
+      "gradientNorm": 0.5198936462402344
+    },
+    {
+      "step": 60,
+      "loss": 0.39835023880004883,
+      "gradientNorm": 0.5664154887199402
+    },
+    {
+      "step": 61,
+      "loss": 1.264042854309082,
+      "gradientNorm": 1.0952001810073853
+    },
+    {
+      "step": 62,
+      "loss": 0.9589918851852417,
+      "gradientNorm": 1.3948525190353394
+    },
+    {
+      "step": 63,
+      "loss": 0.7042685151100159,
+      "gradientNorm": 0.7197518348693848
+    },
+    {
+      "step": 64,
+      "loss": 0.5102453231811523,
+      "gradientNorm": 0.6608656644821167
+    },
+    {
+      "step": 65,
+      "loss": 1.1754636764526367,
+      "gradientNorm": 0.9535096287727356
+    },
+    {
+      "step": 66,
+      "loss": 0.7319138646125793,
+      "gradientNorm": 0.7932175397872925
+    },
+    {
+      "step": 67,
+      "loss": 0.37441784143447876,
+      "gradientNorm": 1.3058342933654785
+    },
+    {
+      "step": 68,
+      "loss": 0.30264633893966675,
+      "gradientNorm": 0.5591098666191101
+    },
+    {
+      "step": 69,
+      "loss": 0.48261937499046326,
+      "gradientNorm": 0.7476028203964233
+    },
+    {
+      "step": 70,
+      "loss": 0.30952587723731995,
+      "gradientNorm": 0.6556166410446167
+    },
+    {
+      "step": 71,
+      "loss": 0.4375708997249603,
+      "gradientNorm": 0.5865796208381653
+    },
+    {
+      "step": 72,
+      "loss": 0.7520051002502441,
+      "gradientNorm": 1.1664314270019531
+    },
+    {
+      "step": 73,
+      "loss": 0.49359381198883057,
+      "gradientNorm": 0.8980806469917297
+    },
+    {
+      "step": 74,
+      "loss": 0.6199673414230347,
+      "gradientNorm": 0.9695132970809937
+    },
+    {
+      "step": 75,
+      "loss": 0.37394195795059204,
+      "gradientNorm": 0.7398267388343811
+    },
+    {
+      "step": 76,
+      "loss": 0.6257184147834778,
+      "gradientNorm": 0.8661790490150452
+    },
+    {
+      "step": 77,
+      "loss": 0.5256938338279724,
+      "gradientNorm": 0.8654916286468506
+    },
+    {
+      "step": 78,
+      "loss": 0.18550463020801544,
+      "gradientNorm": 0.7409390211105347
+    },
+    {
+      "step": 79,
+      "loss": 0.9372353553771973,
+      "gradientNorm": 1.1001214981079102
+    },
+    {
+      "step": 80,
+      "loss": 0.20413164794445038,
+      "gradientNorm": 0.7372405529022217
+    },
+    {
+      "step": 81,
+      "loss": 0.24152053892612457,
+      "gradientNorm": 0.5194132328033447
+    },
+    {
+      "step": 82,
+      "loss": 0.3319211006164551,
+      "gradientNorm": 0.6221939921379089
+    },
+    {
+      "step": 83,
+      "loss": 0.5140753388404846,
+      "gradientNorm": 1.0547274351119995
+    },
+    {
+      "step": 84,
+      "loss": 0.3411123752593994,
+      "gradientNorm": 0.5614945888519287
+    }
+  ],
+  "activation": "local research only",
+  "publicArtifact": {
+    "name": "smollm2-lora-weights.json",
+    "bytes": 643020,
+    "sha256": "51f15375192056a35b51c7aab94257b0113cd32adad37070d47bac7bff7f4d15",
+    "float32RoundTripVerified": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "experiment": "preflight",
+  "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "checkpointDigests": {
+    "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+    "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52"
+  },
+  "datasetSha256": "29bfbf0cd0294eb8088ccbaa8b65f91ad1362e54f926afcb0abaace766dd0885",
+  "framework": "2.9.1+cpu",
+  "precision": "CPU float32",
+  "threads": 4,
+  "baseParameters": 134515008,
+  "trainableParameters": 30720,
+  "targets": [
+    "26.q_proj",
+    "26.v_proj",
+    "27.q_proj",
+    "27.v_proj",
+    "28.q_proj",
+    "28.v_proj",
+    "29.q_proj",
+    "29.v_proj"
+  ],
+  "rank": 4,
+  "alpha": 8,
+  "maxTokens": 224,
+  "batchSize": 1,
+  "seed": 1819,
+  "optimizer": "AdamW",
+  "learningRate": 0.001,
+  "optimizerSteps": 3,
+  "trainingRowsAvailable": 168,
+  "examplesUsed": 3,
+  "peakWorkingSetBytes": 1118896128,
+  "trainSeconds": 1.759,
+  "elapsedSeconds": 14.233,
+  "initialTensorSha256": "dd53f00fabe0c9889460d072b26c526cd39fa4a29dd90ddbdfb995ab724e1a62",
+  "finalTensorSha256": "7e9f94102ec9abcf73b8cc8200a533ca6dfc050e632597a802eccf0c06ceff82",
+  "parametersChanged": 30720,
+  "maximumParameterDelta": 0.0030048664193600416,
+  "adapterLogitDelta": 0.05298805236816406,
+  "reloadVerified": true,
+  "disableRestoresBase": true,
+  "assistantMaskingVerified": true,
+  "artifact": "smollm2-actovyn-lora.safetensors",
+  "bytes": 124096,
+  "sha256": "a56d8ec037c6c533ecddda3ed334690e647e21117ffb05c6470cfab2879f52a2",
+  "validationBefore": 2.248525547981262,
+  "validationAfter": 2.2299463033676146,
+  "validationCases": 10,
+  "loss": [
+    {
+      "step": 1,
+      "loss": 2.188791513442993,
+      "gradientNorm": 0.10351546108722687
+    },
+    {
+      "step": 2,
+      "loss": 2.0947954654693604,
+      "gradientNorm": 0.09490232914686203
+    },
+    {
+      "step": 3,
+      "loss": 2.406489133834839,
+      "gradientNorm": 0.1261724829673767
+    }
+  ],
+  "activation": "local research only"
+}

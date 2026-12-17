@@ -1,0 +1,89 @@
+{
+  "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "rank": 4,
+  "trainableParameters": 30720,
+  "optimizerSteps": 84,
+  "trainSeconds": 76.725,
+  "peakWorkingSetBytes": 1119907840,
+  "parametersChanged": 30720,
+  "validationBefore": 2.248525547981262,
+  "validationAfter": 0.44361343383789065,
+  "publicArtifact": {
+    "name": "smollm2-lora-weights.json",
+    "bytes": 643020,
+    "sha256": "51f15375192056a35b51c7aab94257b0113cd32adad37070d47bac7bff7f4d15",
+    "float32RoundTripVerified": true
+  },
+  "activation": "local research only",
+  "metrics": {
+    "base": {
+      "cases": 36,
+      "json": 0,
+      "workflow": 0,
+      "refs": 0,
+      "outcome": 0,
+      "constraints": 0,
+      "complete": 0,
+      "no_unoffered_refs": 0,
+      "missing_behavior": 0,
+      "unsupported_behavior": 0
+    },
+    "base_structured": {
+      "cases": 36,
+      "json": 0,
+      "workflow": 0,
+      "refs": 0,
+      "outcome": 0,
+      "constraints": 0,
+      "complete": 0,
+      "no_unoffered_refs": 0,
+      "missing_behavior": 0,
+      "unsupported_behavior": 0
+    },
+    "adapter": {
+      "cases": 36,
+      "json": 30,
+      "workflow": 13,
+      "refs": 4,
+      "outcome": 13,
+      "constraints": 19,
+      "complete": 0,
+      "no_unoffered_refs": 28,
+      "missing_behavior": 0,
+      "unsupported_behavior": 0
+    }
+  },
+  "examples": [
+    {
+      "id": "test-000-p00",
+      "base": "The signed food pantry record contains evidence about the intake cutoff for the vehicle log. The record includes the following:\n\n- The vehicle log contains the date, time, and location of the food pantry, as well as the date and time of the food pantry's intake.\n- The vehicle log includes the date, time, and location of the food pantry's intake, as well as the date and time of the food pantry",
+      "adapter": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"],\"propose\":\"propose\",\"propose_only\":\"propose\",\"propose_only_only\":\"propose\",\"propose_only_only_only\":\"propose\",\"propose_only_only_only_only\":\"propose\",\"propose_only_only_only_only"
+    },
+    {
+      "id": "test-000-p01",
+      "base": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the check_limit calls made by the current food pantry snapshot.\n\nHere's how you can use it:\n\n```python\nimport json\n\ndef check_limit(snapshot):\n    return [check_limit(snapshot)]\n\n# Example usage:\nsnapshot = r3=older snapshot\ncheck_limit(",
+      "adapter": "{\"workflow\":\"workflow\",\"refs\":[\"read_refs\"],\"outcome\":\"read_refs\",\"constraints\":[\"read_refs\"],\"propose\":\"read_refs\"]}"
+    },
+    {
+      "id": "test-000-p03",
+      "base": "Evidence brief:\n\n\"The food pantry is a community-driven organization that provides essential food and nutrition services to low-income families in need. We are committed to providing a safe and supportive environment for our members to access food, nutrition, and other essential services. Our mission is to empower individuals to make informed decisions about their health and well-being, and to provide them with the tools and resources they need to achieve their",
+      "adapter": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+    },
+    {
+      "id": "test-000-p04",
+      "base": "The food pantry notes are both identical and have the same title. The only difference is that the first note in the second source is a duplicate title, while the first note in the first source is not.\n\nThe first note in the second source is a duplicate title, while the first note in the first source is not.\n\nThe second note in the second source is a duplicate title, while the first note in the",
+      "adapter": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}"
+    },
+    {
+      "id": "test-000-p05",
+      "base": "Eligible: none\nContext: r4=unselected vehicle log; r3=selected signed food pantry record\n\nThe food pantry summary is not available outside the workspace.",
+      "adapter": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}"
+    },
+    {
+      "id": "test-000-p06",
+      "base": "Eligible: documents.evidence_brief; r1=unselected vehicle log; r2=selected signed food pantry record; r3=selected signed food pantry record; r4=selected vehicle log; r5=selected vehicle log; r6=selected vehicle log; r7=selected vehicle log; r8=selected vehicle log; r9=selected vehicle log; r10=selected vehicle log;",
+      "adapter": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}"
+    }
+  ]
+}

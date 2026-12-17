@@ -63,3 +63,16 @@
 .engine-page [aria-label="Local intent prediction"] meter{accent-color:var(--engine-cyan);width:100%;min-width:0}
 .engine-page [aria-label="Local intent prediction"] li{display:grid;grid-template-columns:minmax(0,2fr) minmax(55px,1fr) auto;align-items:center;gap:8px}
 .engine-page [aria-label="Local intent prediction"] li span{overflow-wrap:anywhere}
+.engine-research-output{white-space:pre-wrap;overflow-wrap:anywhere}
+
+.engine-training-panel { margin-block-start: .5rem; }
+.engine-training-readings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr));
+  gap: .7rem 1rem;
+  margin-block: 1rem;
+}
+.engine-training-readings dt { color: var(--secondary); font-size: .82em; }
+.engine-training-readings dd { margin: .25em 0 0; overflow-wrap: anywhere; }
+.engine-training-actions { columns: 2 180px; }
+.engine-training-input { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin: .3rem .6rem .3rem 0; }

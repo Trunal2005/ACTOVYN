@@ -80,6 +80,10 @@ AIR v1 uses character TF-IDF and logistic regression. AIR v2 uses word TF-IDF an
 
 The evaluations are small and substantially synthetic. End-to-end timings depend on the local model, hardware and workload. Independent annotation remains open. [Evaluation evidence](docs/research-results/README.md) · [Current regression and acceptance](docs/development/PART_17_PROGRESS.md)
 
+### Neural next-action research
+
+Part 18 trained a separate 566-parameter neural evidence policy from random initialization. It predicts the next action from observed retrieval state and in-scope candidate features. It matched a linear model on all 54 held-out synthetic states. A separate isolated SQLite experiment measures verified read completion and abstention. Model Lab exposes scores for synthetic cases. A separate CPU pilot fine-tuned 30,720 SmolLM2 adapter parameters in 84 updates. Valid held-out JSON rose from 0/36 to 30/36 with the same prompt, and exact proposals scored 0/36. The adapter stays in research. [Training, datasets and evidence](ml/part18/README.md) · [Acceptance and costs](docs/development/PART_18_PROGRESS.md)
+
 ## Windows quick start
 
 Install Git for Windows, PowerShell 7.4 or later, Python 3.13 x64 and a Node version supported by Vite 7, such as Node 22.12 or later in the 22.x line.

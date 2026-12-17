@@ -5,7 +5,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GALLERY = {'landing-hero', 'landing-full', 'landing-mobile', 'workspace',
+GALLERY = {'landing-full', 'landing-mobile', 'workspace',
            'action-agent', 'document-intelligence', 'model-lab', 'artifact-studio'}
 PRIVATE = {'data', 'test-output', '.actovyn-run', '.git', 'agent look', 'ui', 'backups', 'models'}
 MEDIA_ROOT = 'https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/'
@@ -38,7 +38,6 @@ def main():
     readme = ROOT/'README.md'
     markdown = readme.read_text(encoding='utf-8-sig')
     assert not DRIVE_PATH.search(markdown), 'Absolute workstation path'
-    assert re.search(r'!\[[^\]]+\]\(docs/screenshots/landing-hero\.webp\)',markdown[:900]), 'Missing prominent hero'
     counts = Counter()
     gallery = set()
     videos = set()

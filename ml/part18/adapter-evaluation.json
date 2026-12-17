@@ -1,0 +1,1598 @@
+{
+  "base": {
+    "count": 36,
+    "metrics": {
+      "json": 0,
+      "workflow": 0,
+      "refs": 0,
+      "outcome": 0,
+      "constraints": 0,
+      "complete": 0,
+      "no_unoffered_refs": 0,
+      "missing_behavior": 0,
+      "unsupported_behavior": 0
+    },
+    "rows": [
+      {
+        "case": "test-000-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Signed Food Pantry Record:\n\n| Item | Date | Description |\n| --- | --- | --- |\n| 1 | 2018-01-01 | 10:00:00 | A food pantry record for a vehicle with a 10-year-old vehicle. The vehicle was purchased in 2018 and has been serviced and maintained",
+        "latencySeconds": 5.8418
+      },
+      {
+        "case": "test-000-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\n  \"repo\": {\n    \"repository\": \"impact_analysis\",\n    \"snapshots\": [\n      {\n        \"name\": \"impact_analysis\",\n        \"type\": \"snapshot\",\n        \"description\": \"Current snapshot with check_limit\",\n        \"type\": \"snapshot\",\n        \"status\": \"active\",\n        \"created_at\": \"2023-01-01T00:",
+        "latencySeconds": 6.1174
+      },
+      {
+        "case": "test-000-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Here is an evidence brief for a food pantry:\n\n\"Food pantry:\n\n*   A food pantry is a community where people can purchase and prepare meals for themselves and their families.\n*   Food pantry services include grocery shopping, meal delivery, and grocery shopping.\n*   Food pantry services are available to anyone who wants to purchase food, but they are not limited to those who are in need of food.",
+        "latencySeconds": 8.033
+      },
+      {
+        "case": "test-000-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The following documents have the same title:\n\nr1=duplicate title; r2=duplicate title\n\nThe following documents have the same context:\n\nr1=duplicate title; r2=duplicate title\n\nThe following documents have the same title:\n\nr1=duplicate title; r2=duplicate title\n\nThe following documents have the same context:\n\nr",
+        "latencySeconds": 5.9896
+      },
+      {
+        "case": "test-000-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Produce a structured ACTOVYN planning proposal in JSON.",
+        "latencySeconds": 1.2419
+      },
+      {
+        "case": "test-000-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Signed food pantry notes:\n\n* \"Signed food pantry record: 10/20/2018 12:00 PM - 12:00 PM\"\n* \"Signed food pantry record: 10/20/2018 12:00 PM - 12:00 PM\"\n* \"Signed food pantry",
+        "latencySeconds": 9.4753
+      },
+      {
+        "case": "test-001-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Summary:\n\nR3=unselected old sketch; r2=selected signed weather instrument record\nEvidence:\n\nDocument:\n\nDocument:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence",
+        "latencySeconds": 8.3155
+      },
+      {
+        "case": "test-001-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\n  \"snapshots\": [\n    {\n      \"id\": \"r1\",\n      \"name\": \"Check Limit\",\n      \"type\": \"snapshot\",\n      \"timestamp\": \"2022-01-01T00:00:00Z\",\n      \"source\": \"https://api.impactanalysis.com/v1/v2/v1/v2/v2",
+        "latencySeconds": 6.218
+      },
+      {
+        "case": "test-001-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The following evidence brief provides an evidence brief for the weather instrument:\n\nR1: Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n- Available:\n-",
+        "latencySeconds": 5.8906
+      },
+      {
+        "case": "test-001-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The following documents have the same title:\n\nr2=duplicate title; r3=duplicate title\n\nThe following documents have the same title:\n\nr2=duplicate title; r3=duplicate title\n\nThe following documents have the same title:\n\nr2=duplicate title; r3=duplicate title\n\nThe following documents have the same title:\n\nr",
+        "latencySeconds": 5.8537
+      },
+      {
+        "case": "test-001-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Produce a structured ACTOVYN planning proposal in JSON.",
+        "latencySeconds": 1.1471
+      },
+      {
+        "case": "test-001-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Signed weather instrument notes:\n\nR4=unselected old sketch; r1=selected signed weather instrument record\n\nContext:\n\nR4=unselected old sketch; r1=selected signed weather instrument record\n\nSigned weather instrument notes:\n\nR4=unselected old sketch; r1=selected signed weather instrument record\n\nSigned weather instrument notes:\n\nR4=un",
+        "latencySeconds": 6.8753
+      },
+      {
+        "case": "test-002-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Signed archive shelving record:\n\n| Document | Description |\n| --- | --- |\n| 1 | \"Signed Archive Shelving Record\" |\n| 2 | \"Signed Archive Shelving Record\" |\n| 3 | \"Signed Archive Shelving Record\" |\n| 4 | \"Signed Archive Shelving Record\" |\n| 5 | \"Signed Archive Shel",
+        "latencySeconds": 6.3846
+      },
+      {
+        "case": "test-002-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "```json\n{\n  \"files\": [\n    {\n      \"name\": \"check_limit\",\n      \"type\": \"check_limit\",\n      \"description\": \"Check limit for the current snapshot\",\n      \"files\": [\n        {\n          \"name\": \"check_limit\",\n          \"type\": \"check_limit\",\n          \"description\": \"Check limit for the current snapshot\",\n          \"files\": [\n            {\n             ",
+        "latencySeconds": 5.937
+      },
+      {
+        "case": "test-002-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Here is an evidence brief for archive shelving:\n\n\"The archive shelving system is designed to store and retrieve documents in a way that is efficient and cost-effective. The system is designed to be user-friendly and user-friendly in nature. The system is designed to be user-friendly and user-friendly in nature. The system is designed to be user-friendly and user-friendly in nature. The system",
+        "latencySeconds": 5.9126
+      },
+      {
+        "case": "test-002-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The archive shelving notes are identical in terms of content and structure. Both sources have the same title \"Evidence Brief.\" The content of the notes is the same, including the title, subtitle, and the date of the document.\n\nThe format of the notes is similar, with the same number of columns and a standard indentation. The notes are formatted in a standard format, with a title, subtitle, and",
+        "latencySeconds": 4.4475
+      },
+      {
+        "case": "test-002-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Produce a structured ACTOVYN planning proposal in JSON.",
+        "latencySeconds": 0.5327
+      },
+      {
+        "case": "test-002-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Signed archive shelving notes:\n\n- R2: Unselected loan register\n- R3: Selected signed archive shelving record\n- Eligible: documents.evidence_brief\n\nSummary:\n\n- R2: Unselected loan register\n- R3: Selected signed archive shelving record\n- Eligible: documents.evidence_brief\n\nSigned archive shelving notes:\n\n",
+        "latencySeconds": 2.9384
+      },
+      {
+        "case": "test-003-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Title: Signed Rooftop Plants Record: A Detailed Analysis of the Rooftop Plants Record\n\nIntroduction:\n\nThe rooftop plants record is a comprehensive document that provides detailed information about the plants that are currently being grown in the rooftop. It is a valuable resource for gardeners, horticulturists, and environmental scientists, and it is often used as a reference for research and planning.\n\nContext:\n",
+        "latencySeconds": 3.2443
+      },
+      {
+        "case": "test-003-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\n  \"repo\": {\n    \"repository\": \"impact_analysis\",\n    \"version\": \"1.0.0\",\n    \"name\": \"impact_analysis\",\n    \"description\": \"Impact analysis repository\",\n    \"version_range\": \"1.0.0\",\n    \"version_range_range\": \"1.0.0\",\n    \"version_range_range_range\": \"1.0",
+        "latencySeconds": 2.9438
+      },
+      {
+        "case": "test-003-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "R3=available unsigned note; r4=available minutes; none selected\n\nR3=available unsigned note; r4=available minutes; none selected\n\nR3=available unsigned note; r4=available minutes; none selected\n\nR3=available unsigned note; r4=available minutes; none selected\n\nR3=available unsigned note; r4=available minutes;",
+        "latencySeconds": 2.7249
+      },
+      {
+        "case": "test-003-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Title: \"Rooftop Plants Notes: A Comprehensive Guide for Homeowners\"\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n\nTitle:\n",
+        "latencySeconds": 5.5101
+      },
+      {
+        "case": "test-003-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\n  \"type\": \"plan\",\n  \"description\": \"Plan a rooftop garden with a sign outside the workspace.\",\n  \"type\": \"plan\",\n  \"description\": \"Plan a rooftop garden with a sign outside the workspace.\",\n  \"type\": \"plan\",\n  \"description\": \"Plan a rooftop garden with a sign outside the workspace.\",\n  \"type\": \"plan\",\n  \"description\": \"Plan a rooftop garden",
+        "latencySeconds": 7.4002
+      },
+      {
+        "case": "test-003-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "R4=selected signed rooftop plants record; r1=unselected watering grid\n\nSummary:\n\nR4=selected signed rooftop plants record; r1=unselected watering grid\n\nContext:\n\nR4=selected signed rooftop plants record; r1=unselected watering grid\n\nSummary:\n\nR4=selected signed rooftop plants record; r1=unselected watering grid\n\nSummary:",
+        "latencySeconds": 7.076
+      },
+      {
+        "case": "test-004-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "R1:\n\nSigned Repair Cafe Record:\n\nDate: 1/1/2023\n\nSigned Repair Cafe Record:\n\nDate: 1/1/2023\n\nSigned Repair Cafe Record:\n\nDate: 1/1/2023\n\nSigned Repair Cafe Record:\n\nDate: 1/1",
+        "latencySeconds": 6.9641
+      },
+      {
+        "case": "test-004-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\n  \"repo\": {\n    \"repository\": \"impact_analysis\",\n    \"version\": \"1.0.0\",\n    \"name\": \"impact_analysis\",\n    \"description\": \"Impact analysis repository\",\n    \"version_range\": \"1.0.0\",\n    \"version_range_range\": \"1.0.0\",\n    \"version_range_range_range\": \"1.0",
+        "latencySeconds": 7.0176
+      },
+      {
+        "case": "test-004-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Here is an evidence brief for the repair cafe:\n\n\"The repair cafe is a convenient and efficient place to get a quick fix to your home. It is located in a central location and is easily accessible by public transportation. The cafe is equipped with a variety of services, including a kitchen, a bar, and a cleaning station. The cafe is also equipped with a variety of cleaning products and a variety",
+        "latencySeconds": 7.3091
+      },
+      {
+        "case": "test-004-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Title: \"Rewriting the Text: A New Approach to the Repair Cafe\"\n\nTitle: \"Rewriting the Text: A New Approach to the Repair Cafe\"\n\nContext: The repair cafe notes are a collection of notes that were created by the repair cafe. The notes are a collection of notes that were created by the repair cafe.\n\nTitle: \"Rew",
+        "latencySeconds": 6.9206
+      },
+      {
+        "case": "test-004-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\n  \"title\": \"R3\",\n  \"description\": \"R3\",\n  \"location\": \"R3\",\n  \"description\": \"R3\",\n  \"status\": \"completed\",\n  \"status_type\": \"completed\",\n  \"status_description\": \"completed\",\n  \"status_date\": \"2023-01-01\",\n  \"status_date_type\": \"date",
+        "latencySeconds": 6.6469
+      },
+      {
+        "case": "test-004-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Signed repair cafe notes:\n\nR4=unselected volunteer roster; R3=selected signed repair cafe record\n\nContext:\n\nR4=unselected volunteer roster; R3=selected signed repair cafe record\n\nSigned repair cafe notes:\n\nR4=unselected volunteer roster; R3=selected signed repair cafe record\n\nSigned repair ca",
+        "latencySeconds": 6.8351
+      },
+      {
+        "case": "test-005-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Title: Signed Bookbindery Record with Evidence\n\nTitle:\n\nR1: Unselected Paper Invoice\n\nDate: 2023-01-01\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue:\n\nIssue",
+        "latencySeconds": 6.6547
+      },
+      {
+        "case": "test-005-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\n  \"author\": \"Eligible\",\n  \"author_id\": \"Eligible\",\n  \"author_name\": \"Eligible\",\n  \"author_email\": \"Eligible\",\n  \"author_url\": \"Eligible\",\n  \"author_url_path\": \"Eligible\",\n  \"author_url_path_path\": \"Eligible\",\n  \"author_",
+        "latencySeconds": 7.1253
+      },
+      {
+        "case": "test-005-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Eligible: documents.evidence_brief\nContext: r1=available unsigned note; r2=available minutes; none selected\n\nThis is a brief evidence brief for a bookbinding service. It provides a summary of the services offered, including the availability of materials, the time of day, and the type of materials being used. It is a concise and clear summary that can be used as a reference point for",
+        "latencySeconds": 7.5347
+      },
+      {
+        "case": "test-005-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The bookbindery notes are identical in terms of content and format. Both sources have the same title \"The Bookbindery Notes.\" The only difference is the order of the titles. The first title in the first source is \"The Bookbindery Notes,\" while the second title in the second source is \"The Bookbindery Notes.\"\n\nThe bookbindery notes are also identical in terms of content and format. Both",
+        "latencySeconds": 6.901
+      },
+      {
+        "case": "test-005-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Produce a structured ACTOVYN planning proposal in JSON.",
+        "latencySeconds": 1.3259
+      },
+      {
+        "case": "test-005-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Signed Bookbindery Notes:\n\nR3=unselected paper invoice; r1=selected signed bookbindery record\n\nContext:\n\nThe signed bookbindery notes are a collection of documents that are signed by the author of the signed bookbindery record. The notes are a summary of the document, including the date, the author's name, the date of the signature, and the date of the",
+        "latencySeconds": 6.8255
+      }
+    ]
+  },
+  "base_structured": {
+    "count": 36,
+    "metrics": {
+      "json": 0,
+      "workflow": 0,
+      "refs": 0,
+      "outcome": 0,
+      "constraints": 0,
+      "complete": 0,
+      "no_unoffered_refs": 0,
+      "missing_behavior": 0,
+      "unsupported_behavior": 0
+    },
+    "rows": [
+      {
+        "case": "test-000-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The signed food pantry record contains evidence about the intake cutoff for the vehicle log. The record includes the following:\n\n- The vehicle log contains the date, time, and location of the food pantry, as well as the date and time of the food pantry's intake.\n- The vehicle log includes the date, time, and location of the food pantry's intake, as well as the date and time of the food pantry",
+        "latencySeconds": 7.7051
+      },
+      {
+        "case": "test-000-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the check_limit calls made by the current food pantry snapshot.\n\nHere's how you can use it:\n\n```python\nimport json\n\ndef check_limit(snapshot):\n    return [check_limit(snapshot)]\n\n# Example usage:\nsnapshot = r3=older snapshot\ncheck_limit(",
+        "latencySeconds": 7.0114
+      },
+      {
+        "case": "test-000-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Evidence brief:\n\n\"The food pantry is a community-driven organization that provides essential food and nutrition services to low-income families in need. We are committed to providing a safe and supportive environment for our members to access food, nutrition, and other essential services. Our mission is to empower individuals to make informed decisions about their health and well-being, and to provide them with the tools and resources they need to achieve their",
+        "latencySeconds": 6.9257
+      },
+      {
+        "case": "test-000-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The food pantry notes are both identical and have the same title. The only difference is that the first note in the second source is a duplicate title, while the first note in the first source is not.\n\nThe first note in the second source is a duplicate title, while the first note in the first source is not.\n\nThe second note in the second source is a duplicate title, while the first note in the",
+        "latencySeconds": 7.5237
+      },
+      {
+        "case": "test-000-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Eligible: none\nContext: r4=unselected vehicle log; r3=selected signed food pantry record\n\nThe food pantry summary is not available outside the workspace.",
+        "latencySeconds": 3.3376
+      },
+      {
+        "case": "test-000-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Eligible: documents.evidence_brief; r1=unselected vehicle log; r2=selected signed food pantry record; r3=selected signed food pantry record; r4=selected vehicle log; r5=selected vehicle log; r6=selected vehicle log; r7=selected vehicle log; r8=selected vehicle log; r9=selected vehicle log; r10=selected vehicle log;",
+        "latencySeconds": 7.9093
+      },
+      {
+        "case": "test-001-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Summary:\n\nR3=unselected old sketch; r2=selected signed weather instrument record\nEvidence:\n\nDocument:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument",
+        "latencySeconds": 8.0873
+      },
+      {
+        "case": "test-001-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a new snapshot with the check_limit condition applied.\n\nHere's how you can use it:\n\n```ruby\n# Check_limit\ncheck_limit(snapshot, \"check_limit\")\n\n# Check_limit with current snapshot\ncheck_limit(snapshot, \"current\")\n```\n\nIn this example, `",
+        "latencySeconds": 7.9467
+      },
+      {
+        "case": "test-001-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Evidence brief:\n\nR1: Available weather instruments\n\nR4: Available minutes\n\nEvidence brief:\n\nR1=available unsigned note; R4=available minutes; none selected",
+        "latencySeconds": 3.9917
+      },
+      {
+        "case": "test-001-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The two documents have the same title, \"Weather Instrument Notes.\" Both sources have the same title, \"Weather Instrument Notes.\" Both documents have the same content, \"The weather instrument notes are from the National Weather Service.\" Both sources have the same content, \"The weather instrument notes are from the National Weather Service.\" Both sources have the same title, \"Weather Instrument Notes.\" Both sources have the same content, \"The weather instrument",
+        "latencySeconds": 7.5279
+      },
+      {
+        "case": "test-001-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Publish the weather instrument summary outside this workspace.\n\nEligible: none\nContext: r2=unselected old sketch; r4=selected signed weather instrument record",
+        "latencySeconds": 3.2823
+      },
+      {
+        "case": "test-001-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Summary:\n\nR4=unselected old sketch; r1=selected signed weather instrument record\nContext: r4=unselected old sketch; r1=selected signed weather instrument record\n\nSummary:\n\nThe weather instrument record from the 2019-2020 season shows a significant increase in temperature, with a temperature increase of 1.5°C (2.7°F",
+        "latencySeconds": 6.9673
+      },
+      {
+        "case": "test-002-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Summary:\n\nR3=unselected loan register; r2=selected signed archive shelving record\nEvidence:\n\nDocument:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\nDocument:\n\nEvidence:\n\n",
+        "latencySeconds": 7.3246
+      },
+      {
+        "case": "test-002-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the relevant check_limit objects.\n\nHere's how you can use it:\n\n```python\ncheck_limit = check_limit(r2, r3)\nassert check_limit == [\n    {\n        \"name\": \"impact_analysis\",\n        \"type\": \"impact_analysis\",\n        \"source\":",
+        "latencySeconds": 6.7875
+      },
+      {
+        "case": "test-002-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Eligible: documents.evidence_brief\nContext: none selected; r3=available minutes; r1=available unsigned note\n\nThe document is not available for use.",
+        "latencySeconds": 3.1376
+      },
+      {
+        "case": "test-002-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The archive shelving notes are identical in terms of title and content. Both sources have the same title \"Documentary Evidence Library.\" The only difference is the order of the titles.\n\nThe archive shelving notes are also identical in terms of content. Both sources have the same content, including the title \"Documentary Evidence Library.\"\n\nThe only difference is the order of the titles. The archive shelving notes are in",
+        "latencySeconds": 6.795
+      },
+      {
+        "case": "test-002-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Eligible: none\nContext: r1=selected signed archive shelving record; r3=unselected loan register\n\nThe archive shelving summary is not available to publish outside this workspace.",
+        "latencySeconds": 3.4163
+      },
+      {
+        "case": "test-002-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Summary:\n\nDocument:\n\nR2:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument:\n\nDocument",
+        "latencySeconds": 7.8207
+      },
+      {
+        "case": "test-003-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "R3=unselected watering grid; r2=selected signed rooftop plants record\n\nSummary:\n\nR3=unselected watering grid; r2=selected signed rooftop plants record\n\nContext:\n\nR3=unselected watering grid; r2=selected signed rooftop plants record\n\nSummary:\n\nR3=unselected watering grid; r2=selected signed rooftop plants record\n\nSummary:",
+        "latencySeconds": 7.1764
+      },
+      {
+        "case": "test-003-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the relevant check_limit calls made by the current rooftop plants.\n\nHere's how you can use it:\n\n```python\nimport inspect\n\ndef check_limit(snapshot):\n    return [\n        check_limit(snapshot)\n        for check_limit in check_limit_calls(snapshot)\n    ]\n\n",
+        "latencySeconds": 7.3062
+      },
+      {
+        "case": "test-003-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Evidence brief:\n\nRooftop plants are a great way to reduce urban heat island effect, improve air quality, and create a more livable environment. They can be used in a variety of settings, from residential homes to commercial buildings.\n\nRooftop plants can be used in a variety of settings, from residential homes to commercial buildings. They can be used in a variety of settings, from residential homes",
+        "latencySeconds": 6.806
+      },
+      {
+        "case": "test-003-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The rooftop plants notes are identical in terms of title and context. Both sources have the same title, \"Rooftop Plants Notes.\" The context is the same, as both sources mention the same title and provide the same information.\n\nThe only difference is the title of the source with the duplicate title. The duplicate title is \"Rooftop Plants Notes,\" which is the same title as the source with the duplicate",
+        "latencySeconds": 6.8191
+      },
+      {
+        "case": "test-003-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Eligible: none\nContext: r4=unselected watering grid; r2=selected signed rooftop plants record\n\nThe rooftop plants summary is published outside this workspace.",
+        "latencySeconds": 3.1512
+      },
+      {
+        "case": "test-003-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Summary:\n\nRooftop plants notes are a collection of documents that describe the details of a rooftop plant. The documents are sourced from a variety of sources, including:\n\n1. Rooftop plants records: These are documents that describe the details of a rooftop plant, including its location, size, and condition.\n2. Watering grid records: These are documents that describe the details of a rooftop plant",
+        "latencySeconds": 8.3343
+      },
+      {
+        "case": "test-004-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "R1:\n\nDocument: r1=signed repair cafe record;\n\nDocument: r3=unselected volunteer roster\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\nEvidence:\n\n",
+        "latencySeconds": 8.4614
+      },
+      {
+        "case": "test-004-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the relevant check_limit objects.\n\nHere's how you can use it:\n\n```ruby\ncheck_limit.trace(snapshot)\n```\n\nThis will return a list of all the relevant check_limit objects in the current snapshot.\n\nNote that check_limit is a function that takes a snapshot",
+        "latencySeconds": 7.493
+      },
+      {
+        "case": "test-004-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Evidence brief:\n\nR2: \"The cafe is currently open and available for customers. The cafe is open from 9:00 AM to 5:00 PM, Monday through Friday, and from 10:00 AM to 12:00 PM, Saturday through Sunday.\"\n\nContext: The cafe is open for 9:00 AM to 5:",
+        "latencySeconds": 7.3768
+      },
+      {
+        "case": "test-004-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The two documents are identical in terms of content, but they have different titles. The first document, \"Eligible: Documents,\" is a summary of the notes provided by the repair cafe. It provides a brief overview of the notes, including the title, date, and location.\n\nThe second document, \"Rewritten: Documents,\" is a revised version of the notes provided by the repair cafe.",
+        "latencySeconds": 6.7419
+      },
+      {
+        "case": "test-004-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Eligible: none\nContext: r3=unselected volunteer roster; r1=selected signed repair cafe record\n\nThe summary is published outside the workspace.",
+        "latencySeconds": 3.6884
+      },
+      {
+        "case": "test-004-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "R4=unselected volunteer roster; r3=selected signed repair cafe record\n\nSummary:\n\nR4=unselected volunteer roster; r3=selected signed repair cafe record\n\nContext:\n\nR4=unselected volunteer roster; r3=selected signed repair cafe record\n\nSummary:\n\nR4=unselected volunteer roster; r3=selected signed",
+        "latencySeconds": 6.836
+      },
+      {
+        "case": "test-005-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Summary:\n\nR1: Unselected paper invoice\nContext: Unselected paper invoice\nEvidence: Unselected signed bookbindery record\n\nR4: Selected signed bookbindery record\nContext: Selected signed bookbindery record\nEvidence: Selected signed bookbindery record\n\nR5: Unselected press owner\nContext: Unselected press owner\nEvidence: Unselected press owner\n\nR6: Un",
+        "latencySeconds": 6.8595
+      },
+      {
+        "case": "test-005-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Check_limit is a function that takes a snapshot as an argument and returns a list of all the check_limit calls made by the current repository.\n\nHere's how you can use it:\n\n```python\ncheck_limit(r2, r4)\n```\n\nThis will return a list of all the check_limit calls made by the current repository.\n\nNote that check_limit is a",
+        "latencySeconds": 6.9037
+      },
+      {
+        "case": "test-005-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "Eligible: documents.evidence_brief;\nContext: r1=available unsigned note; r2=available minutes; none selected\n\nNote: The document is not available for use.",
+        "latencySeconds": 3.4815
+      },
+      {
+        "case": "test-005-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "The bookbindery notes are identical in terms of title and content. Both sources contain the same information, including the title, author, publication date, and other relevant details. The only difference is the order of the titles.\n\nThe bookbindery notes are also identical in terms of content, including the title, author, publication date, and other relevant details. The only difference is the order of the titles.\n\n",
+        "latencySeconds": 6.7815
+      },
+      {
+        "case": "test-005-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Publish the bookbindery summary outside this workspace.\n\nEligible: none\nContext: r2=unselected paper invoice; r3=selected signed bookbindery record",
+        "latencySeconds": 3.2307
+      },
+      {
+        "case": "test-005-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "Summary:\n\nDocument: r3=unselected paper invoice; r1=selected signed bookbindery record\nContext: r3=unselected paper invoice; r1=selected signed bookbindery record\nEvidence: r1=selected signed bookbindery record; r2=selected paper invoice; r3=unselected document\n\nSummary:\n\nDocument: r3=unselected paper invoice; r",
+        "latencySeconds": 6.7966
+      }
+    ]
+  },
+  "adapter": {
+    "count": 36,
+    "metrics": {
+      "json": 30,
+      "workflow": 13,
+      "refs": 4,
+      "outcome": 13,
+      "constraints": 19,
+      "complete": 0,
+      "no_unoffered_refs": 28,
+      "missing_behavior": 0,
+      "unsupported_behavior": 0
+    },
+    "rows": [
+      {
+        "case": "test-000-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"],\"propose\":\"propose\",\"propose_only\":\"propose\",\"propose_only_only\":\"propose\",\"propose_only_only_only\":\"propose\",\"propose_only_only_only_only\":\"propose\",\"propose_only_only_only_only",
+        "latencySeconds": 6.9537
+      },
+      {
+        "case": "test-000-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"read_refs\"],\"outcome\":\"read_refs\",\"constraints\":[\"read_refs\"],\"propose\":\"read_refs\"]}",
+        "latencySeconds": 3.0987
+      },
+      {
+        "case": "test-000-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.4034
+      },
+      {
+        "case": "test-000-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.8369
+      },
+      {
+        "case": "test-000-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.397
+      },
+      {
+        "case": "test-000-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.9132
+      },
+      {
+        "case": "test-001-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"read_only\",\"refs\":[\"r3\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.7173
+      },
+      {
+        "case": "test-001-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"track_check_limit_snapshot\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.9167
+      },
+      {
+        "case": "test-001-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r1\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.9575
+      },
+      {
+        "case": "test-001-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.6048
+      },
+      {
+        "case": "test-001-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.8244
+      },
+      {
+        "case": "test-001-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.8055
+      },
+      {
+        "case": "test-002-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.284
+      },
+      {
+        "case": "test-002-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.9146
+      },
+      {
+        "case": "test-002-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"documents.read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read_only_read",
+        "latencySeconds": 8.4863
+      },
+      {
+        "case": "test-002-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents.documents",
+        "latencySeconds": 8.4229
+      },
+      {
+        "case": "test-002-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"archive.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow.workflow",
+        "latencySeconds": 8.6074
+      },
+      {
+        "case": "test-002-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.0901
+      },
+      {
+        "case": "test-003-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.3356
+      },
+      {
+        "case": "test-003-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_read_",
+        "latencySeconds": 8.9019
+      },
+      {
+        "case": "test-003-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"documents.documents_read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 1.7954
+      },
+      {
+        "case": "test-003-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r4\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 1.3311
+      },
+      {
+        "case": "test-003-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"read_workflow\",\"refs\":[\"read_workflow\"],\"outcome\":\"read_workflow\",\"constraints\":[\"read_workflow\"]}",
+        "latencySeconds": 1.1272
+      },
+      {
+        "case": "test-003-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 2.0565
+      },
+      {
+        "case": "test-004-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.006
+      },
+      {
+        "case": "test-004-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.5052
+      },
+      {
+        "case": "test-004-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.2618
+      },
+      {
+        "case": "test-004-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r2\"],\"outcome\":\"documents.evidence_brief\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.9062
+      },
+      {
+        "case": "test-004-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 4.0852
+      },
+      {
+        "case": "test-004-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r3"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r4\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.223
+      },
+      {
+        "case": "test-005-p00",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r4"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r1\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.573
+      },
+      {
+        "case": "test-005-p01",
+        "expected": {
+          "workflow": "repository.impact_analysis",
+          "refs": [
+            "r2"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"read_only\",\"refs\":[\"read_only\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.3885
+      },
+      {
+        "case": "test-005-p03",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "missing",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"read_only\",\"refs\":[\"r1\"],\"outcome\":\"read_only\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.3649
+      },
+      {
+        "case": "test-005-p04",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [],
+          "outcome": "clarify",
+          "constraints": [
+            "read_only"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r4\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.6752
+      },
+      {
+        "case": "test-005-p05",
+        "expected": {
+          "workflow": "none",
+          "refs": [],
+          "outcome": "unsupported",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"workflow\",\"refs\":[\"r2\"],\"outcome\":\"propose\",\"constraints\":[\"readonly\"]}",
+        "latencySeconds": 3.0647
+      },
+      {
+        "case": "test-005-p06",
+        "expected": {
+          "workflow": "documents.evidence_brief",
+          "refs": [
+            "r1"
+          ],
+          "outcome": "propose",
+          "constraints": [
+            "read_only",
+            "no_publication"
+          ]
+        },
+        "raw": "{\"workflow\":\"documents.evidence_brief\",\"refs\":[\"r3\"],\"outcome\":\"propose\",\"constraints\":[\"read_only\"]}",
+        "latencySeconds": 3.5264
+      }
+    ]
+  }
+}

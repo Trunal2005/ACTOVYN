@@ -16,6 +16,7 @@ from .artifacts import router as artifact_router
 from .inference import router as inference_router
 from .intent_model import router as intent_model_router
 from .knowledge.api import lifespan, router as knowledge_router
+from .neural_policy import router as neural_policy_router
 from .local import model_status, system_info
 from .planner import router as planner_router
 from .repositories import router as repository_router
@@ -30,6 +31,7 @@ app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1
 app.include_router(inference_router)
 app.include_router(demo_media_router)
 app.include_router(intent_model_router)
+app.include_router(neural_policy_router)
 app.include_router(knowledge_router)
 app.include_router(repository_router)
 app.include_router(meeting_router)

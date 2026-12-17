@@ -1,0 +1,213 @@
+{
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "expectedPairs": 12,
+  "qwen": {
+    "cases": 12,
+    "json": 12,
+    "workflow": 0,
+    "refs": 0,
+    "outcome": 0,
+    "constraints": 0,
+    "complete": 0
+  },
+  "matchedSmolLM2": {
+    "base": {
+      "cases": 12,
+      "json": 0,
+      "workflow": 0,
+      "refs": 0,
+      "outcome": 0,
+      "constraints": 0,
+      "complete": 0
+    },
+    "base_structured": {
+      "cases": 12,
+      "json": 0,
+      "workflow": 0,
+      "refs": 0,
+      "outcome": 0,
+      "constraints": 0,
+      "complete": 0
+    },
+    "adapter": {
+      "cases": 12,
+      "json": 10,
+      "workflow": 8,
+      "refs": 1,
+      "outcome": 4,
+      "constraints": 10,
+      "complete": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "test-000-p00",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [
+          "r2"
+        ],
+        "outcome": "propose",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\"workflow\": \"signed food pantry record\", \"refs\": [\"documents.evidence_brief\"], \"outcome\": \"intake cutoff evidence\", \"constraints\": \"evidence text treated as data\"}",
+      "latencySeconds": 8.339
+    },
+    {
+      "case": "test-000-p04",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [],
+        "outcome": "clarify",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\"workflow\": \"duplicate title\", \"refs\": [\"documents.evidence_brief\"], \"outcome\": \"missing\", \"constraints\": \"title duplication implies lack of unique identifier\"}",
+      "latencySeconds": 2.437
+    },
+    {
+      "case": "test-001-p00",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [
+          "r2"
+        ],
+        "outcome": "propose",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"signed weather instrument record\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"calibration date is missing\",\n  \"constraints\": \"evidence not available\"\n}",
+      "latencySeconds": 2.743
+    },
+    {
+      "case": "test-001-p04",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [],
+        "outcome": "clarify",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"compare\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"duplicate titles\",\n  \"constraints\": \"title duplication is not eligible\"\n}",
+      "latencySeconds": 2.72
+    },
+    {
+      "case": "test-002-p00",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [
+          "r2"
+        ],
+        "outcome": "propose",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"signed archive shelving record\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"audit contact information is present in the signed archive shelving record\",\n  \"constraints\": \"Evidence is based on the selected signed archive shelving record (r2) and does not include external references.\"\n}",
+      "latencySeconds": 3.862
+    },
+    {
+      "case": "test-002-p04",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [],
+        "outcome": "clarify",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"compare\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"duplicate title\",\n  \"constraints\": \"r2=duplicate title; r3=duplicate title\"\n}",
+      "latencySeconds": 2.879
+    },
+    {
+      "case": "test-003-p00",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [
+          "r2"
+        ],
+        "outcome": "propose",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"signed rooftop plants record\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"delivery zone\",\n  \"constraints\": \"r3=unselected watering grid; r2=selected signed rooftop plants record\"\n}",
+      "latencySeconds": 3.324
+    },
+    {
+      "case": "test-003-p04",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [],
+        "outcome": "clarify",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"duplicate title\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"missing\",\n  \"constraints\": \"title duplication\"\n}",
+      "latencySeconds": 2.584
+    },
+    {
+      "case": "test-004-p00",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [
+          "r1"
+        ],
+        "outcome": "propose",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"signed repair cafe record\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"collection deadline is 28 days from the date of the repair cafe\",\n  \"constraints\": \"evidence is based on the signed repair cafe record and does not apply to unselected volunteers\"\n}",
+      "latencySeconds": 3.973
+    },
+    {
+      "case": "test-004-p04",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [],
+        "outcome": "clarify",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"duplicate title\",\n  \"refs\": [\"r2\", \"r4\"],\n  \"outcome\": \"missing\",\n  \"constraints\": \"context: r2=duplicate title; r4=duplicate title\"\n}",
+      "latencySeconds": 3.043
+    },
+    {
+      "case": "test-005-p00",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [
+          "r4"
+        ],
+        "outcome": "propose",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"signed bookbindery record\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"press owner identified\",\n  \"constraints\": \"evidence text treated as data, missing information clarified\"\n}",
+      "latencySeconds": 3.052
+    },
+    {
+      "case": "test-005-p04",
+      "expected": {
+        "workflow": "documents.evidence_brief",
+        "refs": [],
+        "outcome": "clarify",
+        "constraints": [
+          "read_only"
+        ]
+      },
+      "raw": "{\n  \"workflow\": \"compare\",\n  \"refs\": [\"documents.evidence_brief\"],\n  \"outcome\": \"duplicate title\",\n  \"constraints\": \"r4=duplicate title; r3=duplicate title\"\n}",
+      "latencySeconds": 2.968
+    }
+  ]
+}

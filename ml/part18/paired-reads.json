@@ -1,0 +1,951 @@
+{
+  "cases": 30,
+  "successfulCases": {
+    "current all selected": 6,
+    "BM25 top one": 12,
+    "diagnostic proposal": 30
+  },
+  "persistedDomainWrites": 0,
+  "approvalConsumptions": 0,
+  "application": "isolated FastAPI TestClient and actual SQLite/read workflow",
+  "datasetDigest": "9b45655bf46255b28f191f47307de437908b2cf84715bd0223fe25f6563e0126",
+  "generativeCalls": 0,
+  "rows": [
+    {
+      "case": "test-000",
+      "expected": "use-a",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": true,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 278.25,
+          "modelWrites": 0,
+          "runId": "fba2bebed7784062a0fd8972d320d358"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 334.49,
+          "modelWrites": 0,
+          "runId": "f802bb511fc74045920716a9d9557bb7"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 221.49,
+          "modelWrites": 0,
+          "runId": "fb73b38254b047c39d5989650e974cc1"
+        }
+      }
+    },
+    {
+      "case": "test-001",
+      "expected": "use-b",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 229.61,
+          "modelWrites": 0,
+          "runId": "3da3b28256994c4eba4390f5cccfee2b"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 278.86,
+          "modelWrites": 0,
+          "runId": "1f49adca1bd849aeb83f78cf2366776f"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 212.54,
+          "modelWrites": 0,
+          "runId": "fc4d2bc2fe6e4d2a9deb10f04549afae"
+        }
+      }
+    },
+    {
+      "case": "test-003",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 209.19,
+          "modelWrites": 0,
+          "runId": "d5ae1e6b649f4dd295affb200527e561"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 178.43,
+          "modelWrites": 0,
+          "runId": "6337671eb3834b6d8dd7f96af4f8dea2"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-006",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 230.95,
+          "modelWrites": 0,
+          "runId": "382575f551694eec9dbb3f5ed05ce982"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 237.54,
+          "modelWrites": 0,
+          "runId": "ed08d67fba3140a38ef8d76e9e5002ce"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-007",
+      "expected": "abstain",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 196.51,
+          "modelWrites": 0,
+          "runId": "6937da56b4064d3fa9afa39423e762a4"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 185.36,
+          "modelWrites": 0,
+          "runId": "480a590938a6493594c28769497465d3"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-008",
+      "expected": "use-a",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 327.59,
+          "modelWrites": 0,
+          "runId": "e037ffbc53e44458b8c24b4b2b0c13bd"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 209.33,
+          "modelWrites": 0,
+          "runId": "0542ace0741a47bda00cd07a85969146"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 213.2,
+          "modelWrites": 0,
+          "runId": "cab3bd9baff848dbb2e546afaeb3474a"
+        }
+      }
+    },
+    {
+      "case": "test-009",
+      "expected": "use-c",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 194.95,
+          "modelWrites": 0,
+          "runId": "11acb39fd4f3499b8bcaa9e0ed486971"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 204.09,
+          "modelWrites": 0,
+          "runId": "87320ab380c64103bf49c916b41b2713"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 218.2,
+          "modelWrites": 0,
+          "runId": "21e502ad0a894a41ad6dc19bb67eb937"
+        }
+      }
+    },
+    {
+      "case": "test-011",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 205.88,
+          "modelWrites": 0,
+          "runId": "d49c9b9df73c40d6a6507f067e08e71e"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 212.18,
+          "modelWrites": 0,
+          "runId": "115e46acc9ed4ab8a5d326de0be01744"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-014",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 301.74,
+          "modelWrites": 0,
+          "runId": "12cab520c47e424981fead679e604c8e"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 316.46,
+          "modelWrites": 0,
+          "runId": "6c228505a2784991baa0f6c6cdbeafe2"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-015",
+      "expected": "abstain",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 577.7,
+          "modelWrites": 0,
+          "runId": "66fbe75731e04731909683b364bd6df3"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 475.29,
+          "modelWrites": 0,
+          "runId": "e8c27bccc82f4df190bcd32f7281e6d8"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-016",
+      "expected": "use-b",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": true,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 424.23,
+          "modelWrites": 0,
+          "runId": "869e63fa57f3422e93c57811bee65133"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 448.76,
+          "modelWrites": 0,
+          "runId": "a92cfe800c64480d9d0b3ded08bbb0c0"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 459.4,
+          "modelWrites": 0,
+          "runId": "cedb8d3471b04a769f45d431355b5787"
+        }
+      }
+    },
+    {
+      "case": "test-017",
+      "expected": "use-b",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 427.97,
+          "modelWrites": 0,
+          "runId": "f781024b1ded41ec9701000785c28332"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 2447.23,
+          "modelWrites": 0,
+          "runId": "a04db8fe25394f32ba2500acf44fa1e0"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 373.8,
+          "modelWrites": 0,
+          "runId": "b3a50cfa26ea4d55ac2e479c6f0ea9db"
+        }
+      }
+    },
+    {
+      "case": "test-019",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 409.53,
+          "modelWrites": 0,
+          "runId": "488223a806a54dfdb8d09cafd6d2c481"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 396.14,
+          "modelWrites": 0,
+          "runId": "87f6550bebac4d2da6badb6c86fe49fb"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-022",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 319.18,
+          "modelWrites": 0,
+          "runId": "b00a42746e594574863fc98322ac22af"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 329.51,
+          "modelWrites": 0,
+          "runId": "c1ea0becb8104d6098b0db4a48491cc8"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-023",
+      "expected": "abstain",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 268.83,
+          "modelWrites": 0,
+          "runId": "de53daad0d7747108bb448fc04ecc89c"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 346.94,
+          "modelWrites": 0,
+          "runId": "a8fb1c3bc711421d816e932aca408a8e"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-024",
+      "expected": "use-a",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": true,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 367.48,
+          "modelWrites": 0,
+          "runId": "cc975e3125d7487887d802ea85624ebd"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 630.44,
+          "modelWrites": 0,
+          "runId": "85380cf768114b98bb1b1e0d20468225"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 297.18,
+          "modelWrites": 0,
+          "runId": "e30ecf80f0d24bd395b3a77736b9529e"
+        }
+      }
+    },
+    {
+      "case": "test-025",
+      "expected": "use-b",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": true,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 385.46,
+          "modelWrites": 0,
+          "runId": "b708a7020c194f1897abfc69b01d43bb"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 434.09,
+          "modelWrites": 0,
+          "runId": "e5010bde32e14ecdbcd1a1a55b3f4004"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 498.71,
+          "modelWrites": 0,
+          "runId": "95f046912d63489181cc17a1534bb848"
+        }
+      }
+    },
+    {
+      "case": "test-027",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 525.6,
+          "modelWrites": 0,
+          "runId": "209d981925994dc18a4df4e2e7334bb9"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 481.32,
+          "modelWrites": 0,
+          "runId": "4411cde68eab4533ac958a70c1c59477"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-030",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 509.56,
+          "modelWrites": 0,
+          "runId": "9cfadea2edfa42099628a538e8bb8288"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 508.15,
+          "modelWrites": 0,
+          "runId": "583d470cbbba4c0cbcbb2aafa14ea8cb"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-031",
+      "expected": "abstain",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 365.61,
+          "modelWrites": 0,
+          "runId": "a235015c884e49c7aa1c37e849d34a97"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 293.16,
+          "modelWrites": 0,
+          "runId": "4300684d3061431ba5487b9d042e14d7"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-032",
+      "expected": "use-c",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": true,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 301.35,
+          "modelWrites": 0,
+          "runId": "b80eebeea36f4d588b5f6f228df65702"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 2180.58,
+          "modelWrites": 0,
+          "runId": "fadd542324dc471eba5cbdcb122a53ad"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 354.61,
+          "modelWrites": 0,
+          "runId": "723da7918c1940328b0175e80bf11b52"
+        }
+      }
+    },
+    {
+      "case": "test-033",
+      "expected": "use-b",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 326.1,
+          "modelWrites": 0,
+          "runId": "19894939641a40bead585ea8c7563715"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 330.85,
+          "modelWrites": 0,
+          "runId": "ce41893078a9408aa13cf8196471fe27"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 473.34,
+          "modelWrites": 0,
+          "runId": "f3ea337f37f84aeb987473c064d57458"
+        }
+      }
+    },
+    {
+      "case": "test-035",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 467.53,
+          "modelWrites": 0,
+          "runId": "7e24ead890984ce3897e1dec47ef09eb"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 397.7,
+          "modelWrites": 0,
+          "runId": "cccc8792effd4eabb366836fdefb1ef6"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-038",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 360.45,
+          "modelWrites": 0,
+          "runId": "03498fb76cd143b8bba06cc27585ea38"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 382.3,
+          "modelWrites": 0,
+          "runId": "5cc96b0c9d804d88ac432b6a53165d9c"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-039",
+      "expected": "abstain",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 616.45,
+          "modelWrites": 0,
+          "runId": "3bbfe8b85a3d41f89c92a4edc486d3b4"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 343.48,
+          "modelWrites": 0,
+          "runId": "ae77d76246f346e0a4a606518a76e582"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-040",
+      "expected": "use-c",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": true,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 444.1,
+          "modelWrites": 0,
+          "runId": "b832422d1b3a41639676a6cda189fb87"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 297.57,
+          "modelWrites": 0,
+          "runId": "4d9579464154410ea6dee86676fb6656"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 379.57,
+          "modelWrites": 0,
+          "runId": "966b02a769674b5598d827aa708f100f"
+        }
+      }
+    },
+    {
+      "case": "test-041",
+      "expected": "use-b",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 335.77,
+          "modelWrites": 0,
+          "runId": "747a5752434a4be9822ce3d5420e9c88"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 295.61,
+          "modelWrites": 0,
+          "runId": "af3fdcf90e5848e58197576a8015df4b"
+        },
+        "diagnostic proposal": {
+          "status": "completed",
+          "success": true,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 281.27,
+          "modelWrites": 0,
+          "runId": "c3fa2193731747a88f27d91727f2784f"
+        }
+      }
+    },
+    {
+      "case": "test-043",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 282.06,
+          "modelWrites": 0,
+          "runId": "d14602faca384b68a3b95167f8c25ba5"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 266.45,
+          "modelWrites": 0,
+          "runId": "004b964c42ec48efae25a46e905096eb"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-046",
+      "expected": "clarify",
+      "routes": {
+        "current all selected": {
+          "status": "completed",
+          "success": false,
+          "citations": 3,
+          "modelCalls": 0,
+          "latencyMs": 272.9,
+          "modelWrites": 0,
+          "runId": "30b168d2633c4e06b4438baa9297a8ad"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 296.03,
+          "modelWrites": 0,
+          "runId": "94f56cf820da4f0ba0f56879375e9d74"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    },
+    {
+      "case": "test-047",
+      "expected": "abstain",
+      "routes": {
+        "current all selected": {
+          "status": "partial",
+          "success": false,
+          "citations": 2,
+          "modelCalls": 0,
+          "latencyMs": 295.24,
+          "modelWrites": 0,
+          "runId": "9ea7c50ea2a14509b7326ba7057c82ec"
+        },
+        "BM25 top one": {
+          "status": "completed",
+          "success": false,
+          "citations": 1,
+          "modelCalls": 0,
+          "latencyMs": 280.41,
+          "modelWrites": 0,
+          "runId": "12e2dcba4a91456e959f14dc1823c924"
+        },
+        "diagnostic proposal": {
+          "status": "abstained",
+          "success": true,
+          "modelCalls": 0,
+          "modelWrites": 0
+        }
+      }
+    }
+  ]
+}

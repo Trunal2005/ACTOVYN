@@ -183,3 +183,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [ ] Complete permission-dependent native checks and independent AIR annotation.
 
 [Final audit](docs/development/PART_17_PROGRESS.md)
+
+## Part 18
+
+- [x] Train, serialize, verify and evaluate the neural evidence next-action model.
+- [x] Expose bounded diagnostics in the existing Model Lab and run isolated read workflows.
+- [x] Run the verified CPU LoRA preflight, a bounded pilot, frozen comparison, and local numerical artifact release.
+- [ ] Complete independent label review before evaluating any activation proposal.
+
+[Part 18 evidence](docs/development/PART_18_PROGRESS.md)

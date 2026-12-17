@@ -62,3 +62,9 @@ No new dependencies, model weights, fonts, assets, runtime services or licenses 
 ## Part 15 recording tools
 
 The workstation reused its existing Windows System.Speech voice and Chromium installation, Playwright, and FFmpeg 7.1 as already installed with imageio-ffmpeg 0.6.0. The producer renders locally from measured speech files and recorded browser clips. Only rendered narration, browser footage and captions are included in the release. No voice binary, browser, Playwright runtime, FFmpeg executable or model weights are redistributed as demonstration assets. [Windows System.Speech](https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer) · [Playwright license](https://github.com/microsoft/playwright/blob/main/LICENSE) · [FFmpeg licensing](https://ffmpeg.org/legal.html) · [imageio-ffmpeg license](https://github.com/imageio/imageio-ffmpeg/blob/main/LICENSE)
+
+## Part 18 local training
+
+The optional CPU training environment uses the separate [hash-pinned wheel lock](ml/part18/requirements-windows-cpu.lock). The [wheel audit](ml/part18/training-dependencies.json) identifies each training-only distribution, license and size. Package licenses remain in their distributed wheels. The production runtime does not import those training packages.
+
+The planning research uses Hugging Face's [SmolLM2-135M-Instruct checkpoint](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac), published under [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The original pretrained weights and tokenizer are retrieved separately by explicit local provisioning. ACTOVYN's numerical adapter format holds the resulting projection updates. Benchmark data is newly authored synthetic material. The separate model and project reuse terms continue to apply.
