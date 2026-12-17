@@ -430,3 +430,9 @@ A fresh Windows virtual environment and npm install used the locked manifests. T
 ## Part 15 demo regressions
 
 124 backend tests and 21 frontend tests passed. Strict TypeScript and the Vite production build passed. The isolated production recording exercised the local AI, approved write, evidence, and export paths. The demo API test covered missing assets, fixed media names and byte ranges. The final H.264 and AAC masters decoded successfully, with no black intervals of at least half a second. Both English sidecar formats have identical cue intervals. [Media validation](docs/development/PART_15_VIDEO_VALIDATION.json)
+
+## Part 16 final regression
+
+128 backend tests and 21 frontend tests passed. Strict TypeScript and the Vite production build passed in the canonical checkout. An independent fresh checkout on the same Windows machine installed the pinned core packages and built the production frontend. The canonical startup, repeated start, independent demo restart, occupied port protection, and missing-prerequisite errors were exercised.
+
+An isolated browser exercised the dispatch workflow from indexing and source inspection through Whisper transcription, a confirmed local issue draft, independent SQLite read-back, a verified PDF, and fresh template replay. Seven input formats were indexed and six export formats reopened with their parsers. The restored production service read back three synthetic originals. Player playback, its missing-media behavior, 320 CSS-pixel reflow on six pages, keyboard search and VYN guidance passed targeted browser checks. Native Windows permissions, toolbar zoom, Narrator, Office layout and independent labels remain open. [Part 16 checkpoints and acceptance matrix](docs/development/PART_16_PROGRESS.md)

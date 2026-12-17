@@ -51,6 +51,21 @@ The existing MP4s passed final localhost playback, fullscreen, pause and resume,
 
 The existing academic files remain available. For a viva, begin at the synthetic app, inspect a citation, confirm one local draft, open the exported artifact, and show AIR diagnostics as a supervised classifier. The installed language and speech models are externally pretrained. The evaluated cohorts and manual limits are recorded separately from the demo. [Viva walkthrough](../final/DEMO.md) · [Academic deliverables](../final/README.md)
 
+## 16F · Production regression and publication
+
+The full suite passed 128 backend tests with the existing Starlette warning, and 21 frontend tests passed. Strict TypeScript and the production build passed. The native OCR test now waits for all three subprocess-backed PDF pages to finish indexing under load. This changes the test wait only.
+
+The standalone candidate was set up from a new checkout whose path contains spaces, invoked from the parent directory. Before setup, the launcher gave the missing-environment error. Setup created a new virtual environment and built its own frontend. The second invocation reused both lock installations. The fresh checkout had no copied personal data or provisioned media. The published runtime files match the independently built candidate. This was a fresh checkout on the existing Windows machine.
+
+| Final publication gate | Status |
+| --- | --- |
+| Production build and regression | PASSED |
+| Fresh Windows checkout | PASSED |
+| GitHub code publication | PASSED at the audited implementation commit [ba10988](https://github.com/Trunal2005/ACTOVYN/commit/ba10988fa3a57f3eb441f4defa45b0ff1431433c) |
+| Optional media missing state | PASSED in the built app without external requests |
+
+The remaining acceptance work is limited to the manual user checks and independent annotation listed above. [Manual steps](../final/MANUAL_ACCEPTANCE.md) · [Detailed test report](../../TEST_REPORT.md)
+
 ## Zero-Cost Compliance Report
 
 Additional expenditure and mandatory runtime expenditure were both ₹0. No dependencies, model weights, fonts or externally sourced assets were added. Setup installs existing pinned Python and npm manifests in the selected checkout. Existing PowerShell, Python, Node, Chromium, Ollama, Whisper and Tesseract provided the local runtime and test tools. Existing public release files were reused and checked against their fingerprints. No billing, payment details, paid API, cloud inference or new hardware were used. The portable package and new model training were deferred. [ACTOVYN budget and dependency policy](../../ZERO_COST_POLICY.md)
