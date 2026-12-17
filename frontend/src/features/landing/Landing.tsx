@@ -46,11 +46,11 @@ export function Landing() {
     <main className="landing-main">
       <section className="hero agent-hero" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <div className="hero-badge"><i /> Private. Local. Intelligent.</div>
+          <div className="hero-badge"><i /> Beyond Answers. Into Action.</div>
           <h1 id="hero-title" className="entrance">Your local AI.<em>{reduced ? 'In motion.' :
               <BlurText text="In motion." trigger="load" delay={45} blur={2} distance={5} stepDuration={.18} />}</em>
           </h1>
-          <p className="hero-description entrance">Ask questions, turn notes into action items, or plan your next step. Meet VYN, your guide to a workspace that runs on your machine.</p>
+          <p className="hero-description entrance">A local-first AI workspace for documents, meetings, code and screen evidence. Find answers with sources, review proposed actions, and use VYN to find your way.</p>
           <div className="hero-actions entrance">
             <Link data-vyn-guide="launch" className="button button-primary" to="/workspace">Launch workspace <ArrowRight size={17} /></Link>
             <Link className="button button-outline" to="/demo"><Play size={15} aria-hidden="true" /> Watch demo</Link>
@@ -71,7 +71,7 @@ export function Landing() {
       <p>{content[topic]}</p>
       {topic === 'Capabilities' && <ul className="dialog-modules">{modules.map(({ id, name }) =>
         <li key={id}><Link to={`/workspace/${id}`}>{name}<ChevronRight size={15} aria-hidden /></Link></li>)}</ul>}
-      {topic === 'Documentation' ? <a className="button button-outline" href="http://127.0.0.1:8000/docs">Open local API docs <ArrowRight size={16} /></a>
+      {topic === 'Documentation' ? <a className="button button-outline" href="/docs">Open local API docs <ArrowRight size={16} /></a>
         : <Link className="button button-primary" to="/workspace">Launch workspace <ArrowRight size={16} /></Link>}
     </LocalDialog>}
   </div>

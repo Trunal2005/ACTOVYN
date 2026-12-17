@@ -174,3 +174,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [ ] Complete interactive native acceptance and independent research review.
 
 [Part 16 progress and acceptance matrix](docs/development/PART_16_PROGRESS.md) · [Manual checks](docs/final/MANUAL_ACCEPTANCE.md)
+
+## Part 17
+
+- [x] Protect the canonical checkout and verify the active public and runtime sources.
+- [x] Repair the landing documentation origin and validate the independent synthetic inventory workflow.
+- [x] Publish real product screenshots and a portfolio-focused README.
+- [ ] Complete permission-dependent native checks and independent AIR annotation.
+
+[Final audit](docs/development/PART_17_PROGRESS.md)

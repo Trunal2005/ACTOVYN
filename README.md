@@ -2,73 +2,115 @@
 
 **Beyond Answers. Into Action.**
 
-ACTOVYN is a Windows-first AI workspace for working with documents, meetings, code snapshots and screen evidence on your own machine. VYN is the local 3D workspace companion. Version **0.1.0** is an initial public release candidate with core functionality verified and [manual acceptance pending](docs/final/MANUAL_ACCEPTANCE.md).
+ACTOVYN is a Windows-first, local AI workspace for documents, meetings, code and screen evidence. It helps you trace answers back to sources, review and approve local actions, and save reusable workflows. Two supervised intent classifiers support research and diagnostics. VYN is the articulated 3D workspace companion.
 
-![ACTOVYN production workspace and local runtime status](docs/screenshots/workspace.png)
+![ACTOVYN production landing page with VYN, Launch Workspace and Watch Demo](docs/screenshots/landing-hero.webp)
 
-## Watch ACTOVYN in action
+[Windows quick start](#windows-quick-start) · [Watch the demo](#watch-the-demo) · [Custom ML](#custom-machine-learning) · [Current release candidate](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.2)
 
-[![Play the ACTOVYN product showcase](frontend/public/assets/demo/poster.webp)](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.1)
+## Watch the demo
 
-[Download the short showcase](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-product-showcase.mp4) · [Download the complete walkthrough](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-full-walkthrough.mp4) · [Recording and offline playback guide](scripts/demo_video/README.md)
+[![Watch the ACTOVYN product demo](frontend/public/assets/demo/poster.webp)](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.1)
 
-Both cuts record real browser interactions in a disposable synthetic workspace. After setup, run `python scripts/demo_video/provision.py` and open [the local demo player](http://127.0.0.1:8000/demo) for chapter navigation, English captions, and the transcript.
+[Quick showcase, 1:19](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-product-showcase.mp4) · [Narrated walkthrough, 5:51](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-full-walkthrough.mp4) · [Captions and transcript](docs/final/VIDEO_DEMONSTRATION.md)
 
-| Workflow | What you can do |
+The walkthrough records the running application with synthetic data. After installing, run the optional media provisioning command and open the [local player](http://127.0.0.1:8000/demo) for chapters, captions and offline playback. [Media setup](scripts/demo_video/README.md)
+
+## What you can do
+
+| Workspace | Example |
 | --- | --- |
-| Documents and memory | Index local files, inspect cited passages, and save scoped notes or approved findings. |
-| MeetingFlow and ScreenCoach | Transcribe with optional local Whisper, inspect timestamps, and run optional local OCR on a manually selected frame. |
-| Repositories and architecture | Inspect selected local source, Git bundles, snapshot changes and static Python or JS/TS dependencies. Public GitHub imports are explicit. |
-| Action Agent and Teach Once | Run registered workflows with bound inputs. Review the exact preview before confirming any local write. Save a completed run as a reusable template. |
-| Artifact Studio | Save revisions and export PDF, DOCX, PPTX, XLSX, Markdown or plain text. |
+| Document Intelligence and Intelligent Memory | Index local files, inspect exact passages and save scoped notes or supported findings. |
+| MeetingFlow | Import a transcript or use optional local Whisper, then correct and review the current transcript before approving extracted tasks. |
+| ScreenCoach | Select or share a frame, crop or redact it before submitting, and inspect local OCR evidence. |
+| GitHub Intelligence and Architecture Analyzer | Inspect a saved repository snapshot, local Git bundle, symbols, diffs and static Python or JS/TS relationships. |
+| Action Agent and Teach Once | Bind source records, inspect an exact write preview, approve the local change and save a reusable workflow with fresh bindings. |
+| Artifact Studio | Edit source-linked revisions and export PDF, DOCX, PPTX, XLSX, Markdown or plain text. |
+| Smart AI Engine and Model Lab | Inspect provider readiness, local run measurements, AIR classifications and bounded research results. |
 
-## Run on Windows
+## Application gallery
 
-Clone the repository with Git for Windows. Install PowerShell 7.4 or later, Python 3.13 x64 and a supported Node release. [Installation and provider options](docs/INSTALL.md)
+[Full landing page](docs/screenshots/landing-full.webp) · [Mobile landing page](docs/screenshots/landing-mobile.webp)
 
-1. Double-click **SETUP_ACTOVYN.cmd** to create the local Python environment, install the locked packages, and build the frontend.
-2. Double-click **START_ACTOVYN.cmd** to start the project and open the workspace at port 8000.
-3. Use **CHECK_ACTOVYN.cmd** for provider status or **STOP_ACTOVYN.cmd** to shut down services owned by this checkout.
+| Workspace | Approved Action Agent result |
+| --- | --- |
+| ![Synthetic ACTOVYN workspace](docs/screenshots/workspace.webp) | ![Completed Action Agent local draft](docs/screenshots/action-agent.webp) |
+| **Document citation** | **Model Lab** |
+| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![AIR v2 local Model Lab prediction](docs/screenshots/model-lab.webp) |
+| **Saved Artifact Studio revision** | |
+| ![Saved synthetic Artifact Studio revision](docs/screenshots/artifact-studio.webp) | |
 
-**START_DEMO_ACTOVYN.cmd** opens the synthetic dispatch workspace on port 8013. **STOP_DEMO_ACTOVYN.cmd** stops its server. The demo has its own data directory and keeps your personal records separate. [Synthetic scenario and recovery](docs/final/DEMO.md)
+[Capture provenance](docs/screenshots/README.md)
 
-[Workspace](http://127.0.0.1:8000/workspace) · [Local API docs](http://127.0.0.1:8000/docs) · [Local health](http://127.0.0.1:8000/api/v1/health)
-
-## Architecture and measured results
-
-The React and TypeScript frontend uses a same-origin FastAPI backend. SQLite persists scoped records and full-text evidence. Ollama supplies optional pinned local inference. The server owns workflow compilation and approval; AIR v1 and v2 are separately trained ACTOVYN intent classifiers.
+## Architecture
 
 ```mermaid
 flowchart LR
-  UI["Local browser · React + VYN"] --> API["Loopback FastAPI"]
-  API --> Store["Scoped evidence · SQLite / FTS5"]
-  API --> Local["Local providers · Ollama, Whisper, Tesseract"]
-  API --> AIR["AIR intent diagnostics"]
-  API --> Plan["Registered workflow and exact approval"]
-  Plan --> Store
-  Store --> Export["Versioned local artifacts"]
+  UI["React workspace and VYN"] --> API["FastAPI on loopback"]
+  API --> Store["SQLite records and FTS5 evidence"]
+  API --> Providers["Ollama, Whisper and Tesseract"]
+  API --> AIR["AIR diagnostics and assisted read proposals"]
+  API --> Policy["Scoped workflow registry"]
+  Policy --> Approval["Exact human approval for writes"]
+  Approval --> Store
+  Store --> Verify["Persisted result verification"]
+  Verify --> Exports["Versioned local exports"]
 ```
 
-[Smart AI Engine screenshot](docs/screenshots/engine.png) · [Document citation from the showcase](docs/screenshots/demo-citation.webp)
-
-| Evaluation | Verified outcome |
+| Layer | Implementation |
 | --- | --- |
-| Part 13 replay, 43 scenarios | Hybrid 18/21 expected reads. Assisted 21/21. |
-| Part 13 fresh provisional cohort, 28 scenarios | Hybrid 12/14 expected reads. Assisted 14/14. |
-| Retained planner operations and fresh scoped read contracts | 15/16 operation labels. 14/14 compiled read contracts. |
-| Isolated workflow effects | Four authorized approval consumptions. Zero unauthorized writes or duplicate consumptions. |
+| UI and character | React, TypeScript, Vite, Three.js and local WebGL with reduced-resource modes |
+| Backend and storage | Python, FastAPI, SQLite, FTS5 and scoped vector retrieval |
+| Local inference | Ollama with pinned Qwen3 generation and embedding models, plus optional pinned Gemma |
+| Local media | whisper.cpp and Silero VAD for speech, Tesseract for OCR |
+| Supervised training | scikit-learn for training, verified numerical JSON parameters for runtime diagnostics |
 
-Assisted reads remain experimental and opt-in. The evaluation uses synthetic, provisionally labeled cases. Independent review remains pending. [Research summaries](docs/research-results/README.md) · [AI and training](ml/README.md) · [Architecture](ARCHITECTURE.md)
+Hybrid routing is the production default. Assisted routing is an explicit read-only experiment. The server validates workflow inputs and scope before compiling a plan. A write requires explicit approval of the exact preview and a read-back of the persisted effect. [Architecture and data flow](ARCHITECTURE.md) · [Agent permissions](docs/security/AGENT_PERMISSIONS.md)
 
-## Demonstrate and verify
+## Custom machine learning
 
-[User guide](docs/final/USER_GUIDE.md) · [Synthetic demo](docs/final/DEMO.md) · [Academic deliverables](docs/final/README.md) · [Release notes](CHANGELOG.md) · [Data and security](SECURITY.md)
+AIR v1 uses character TF-IDF and logistic regression. AIR v2 uses word TF-IDF and multinomial naive Bayes. Both were trained for ACTOVYN intent classification and ship as checksum-verified numerical parameters. The generation, embedding, and speech models are externally pretrained. [Training, model cards and reproduction](ml/README.md)
+
+| Bounded evaluation | Reported result |
+| --- | --- |
+| AIR v1 original frozen set | 50/54 |
+| AIR v1 and v2 on the same newer frozen set | Both 57/63. AIR v2 macro F1 was 0.901. Single-draft recall rose from 3/7 to 7/7. |
+| Retained operation selection and fresh scoped read contracts | 15/16 operations and 14/14 contracts |
+| Assisted reads, Part 13 replay | Hybrid 18/21 and assisted 21/21 |
+| Assisted reads, Part 13 fresh provisional cohort | Hybrid 12/14 and assisted 14/14 |
+| Isolated approval regression | Four authorized consumptions and zero observed unauthorized writes or duplicate consumptions in the cited run. |
+
+The evaluations are small and substantially synthetic. End-to-end timings depend on the local model, hardware and workload. Independent annotation remains open. [Evaluation evidence](docs/research-results/README.md) · [Current regression and acceptance](docs/development/PART_17_PROGRESS.md)
+
+## Windows quick start
+
+Install Git for Windows, PowerShell 7.4 or later, Python 3.13 x64 and a Node version supported by Vite 7, such as Node 22.12 or later in the 22.x line.
 
 ```powershell
-npm --prefix frontend test
-Push-Location backend
-.venv/Scripts/python.exe -m pytest
-Pop-Location
+git clone https://github.com/Trunal2005/ACTOVYN.git
+cd ACTOVYN
 ```
 
-[Licensing status](LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [₹0 policy](ZERO_COST_POLICY.md)
+1. Double-click **[SETUP_ACTOVYN.cmd](SETUP_ACTOVYN.cmd)** to install pinned core packages and build the frontend.
+2. Double-click **[START_ACTOVYN.cmd](START_ACTOVYN.cmd)** to open the [local workspace](http://127.0.0.1:8000/workspace).
+3. Use **[CHECK_ACTOVYN.cmd](CHECK_ACTOVYN.cmd)** to inspect providers and **[STOP_ACTOVYN.cmd](STOP_ACTOVYN.cmd)** to stop launcher-owned services.
+4. Use **[START_DEMO_ACTOVYN.cmd](START_DEMO_ACTOVYN.cmd)** and **[STOP_DEMO_ACTOVYN.cmd](STOP_DEMO_ACTOVYN.cmd)** for the synthetic workspace on port 8013.
+
+Core deterministic workflows, transcript import and keyword retrieval work after setup. Ollama model weights, native speech, OCR, the demo MP4s and the machine-learning training environment are optional separate provisions. Setup can use the network for packages and explicitly chosen downloads. Provisioned everyday runtime uses loopback. [Installation and providers](docs/INSTALL.md)
+
+## Repository map
+
+| Directory | Contents |
+| --- | --- |
+| [frontend](frontend) and [backend](backend) | Workspace UI, API, local providers and workflow execution |
+| [ml](ml) and [benchmarks](benchmarks) | Training code, verified registry and evaluation material |
+| [scripts](scripts) and [demo](demo) | Windows setup, production, media and synthetic fixtures |
+| [docs](docs) | Architecture, setup, evidence and handoff |
+
+## Privacy, cost and limitations
+
+Ordinary workflows handle data locally. Imported text is treated as untrusted input, scoped records are validated, and writes require exact human approval. The public repository excludes personal data, native models and raw captures. Public GitHub import or refresh uses network access when explicitly requested. Mandatory additional runtime cost is **₹0**, assuming existing hardware, electricity and connectivity. [Security policy](SECURITY.md) · [Zero-cost policy](ZERO_COST_POLICY.md)
+
+The agent supports six registered workflows. Local LLM reasoning and natural Hindi or Hinglish transcription have documented limits. AIR evaluation remains provisional, assisted reads remain experimental, and ACTOVYN has no locally fine-tuned language-model adapter or unrestricted desktop control. Physical microphone, native Windows screen sharing, Narrator, and browser toolbar zoom require separate acceptance checks. Native Office rendering passed on a short synthetic sample. Longer and chart-heavy layouts need broader checks. [Known issues](KNOWN_ISSUES.md) · [Manual acceptance](docs/final/MANUAL_ACCEPTANCE.md)
+
+[User guide](docs/final/USER_GUIDE.md) · [Synthetic demo](docs/final/DEMO.md) · [Acceptance](docs/final/ACCEPTANCE.md) · [Academic materials](docs/final/README.md) · [Viva guide](docs/final/VIVA_GUIDE.md) · [Release notes](CHANGELOG.md) · [Licensing](LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)

@@ -114,3 +114,9 @@ Use a matched, grouped operational comparison for the proposed read-only assista
 - Serve the canonical Git checkout directly. Windows launchers use an ignored per-checkout paths file to connect to the workstation's existing private store and optional verified provider files.
 - Separate personal production and synthetic demo mode by fixed loopback port, owned process receipt and storage path. The server closes through its verified instance-specific stop signal. The one-time fixture receipt preserves sample edits across launches.
 - Project verified saved-draft results into Artifact Studio using the completed run and collection validation. The handoff creates an editable artifact draft and retains the original meeting evidence.
+
+## Part 17
+
+- Preserve the active canonical checkout in place and explicitly exclude it from outer generated-output cleanup.
+- Capture production visuals from the public procedural assets and take data-bearing screenshots only from the isolated synthetic server.
+- Retain RC2 after a narrow same-origin landing repair and documentation-focused changes. Keep independent labeling blind to frozen references and predictions.
