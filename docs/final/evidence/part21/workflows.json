@@ -1,0 +1,96 @@
+{
+  "flows": {
+    "export pdf": {
+      "id": "0d3b587fd6594ddb978198ba9c6c2260",
+      "revision": 3,
+      "format": "pdf",
+      "filename": "Document evidence brief.pdf",
+      "bytes": 12821,
+      "sha256": "482d9adc7e767e7ca8aaf73ebcab724a1c6864da813ee9a1f09d4e2a7c332d10",
+      "created_at": "2026-12-18 14:40:23",
+      "artifact_id": "312cf70c1278407ca97d4ec0330bd596"
+    },
+    "export docx": {
+      "id": "96c2786b6ba6412ca81c96c99dcab923",
+      "revision": 3,
+      "format": "docx",
+      "filename": "Document evidence brief.docx",
+      "bytes": 36949,
+      "sha256": "54577e845784b34c927401ae62103f9f60604a4d0362bcbac201671445344d7a",
+      "created_at": "2026-12-18 14:40:25",
+      "artifact_id": "312cf70c1278407ca97d4ec0330bd596"
+    },
+    "export pptx": {
+      "id": "55bdfcdb84454eefa3b45c5e4e87352d",
+      "revision": 3,
+      "format": "pptx",
+      "filename": "Document evidence brief.pptx",
+      "bytes": 31900,
+      "sha256": "5e130f9102da465438f5891cb12b9b28ab244787988783cff5fb1626f68a6354",
+      "created_at": "2026-12-18 14:40:26",
+      "artifact_id": "312cf70c1278407ca97d4ec0330bd596"
+    },
+    "export xlsx": {
+      "id": "823d1b1b2bca42559ae2383d1faae6f2",
+      "revision": 3,
+      "format": "xlsx",
+      "filename": "Document evidence brief.xlsx",
+      "bytes": 6938,
+      "sha256": "f20e48dbac24311ca0535538d24c7ae555f9e5f6529ba967fc8074db7b4a547f",
+      "created_at": "2026-12-18 14:40:27",
+      "artifact_id": "312cf70c1278407ca97d4ec0330bd596"
+    },
+    "export md": {
+      "id": "823563b02bdc470998eb1f0b4b56dc63",
+      "revision": 3,
+      "format": "md",
+      "filename": "Document evidence brief.md",
+      "bytes": 304,
+      "sha256": "3f5e7261f4f9f8bbcbe5c5ffe839fa861c968fd2650f35326ac82ebe1ff149b9",
+      "created_at": "2026-12-18 14:40:27",
+      "artifact_id": "312cf70c1278407ca97d4ec0330bd596"
+    },
+    "export txt": {
+      "id": "bc5db00a78394e2cab230b58b88c52ed",
+      "revision": 3,
+      "format": "txt",
+      "filename": "Document evidence brief.txt",
+      "bytes": 270,
+      "sha256": "4ac375b8ba42461ee1fa4693f8b7285099d1b48d70cf66c23b3a16b79897ba56",
+      "created_at": "2026-12-18 14:40:28",
+      "artifact_id": "312cf70c1278407ca97d4ec0330bd596"
+    },
+    "artifact revisions and reload": "passed",
+    "local Qwen outline": "passed",
+    "template direct replay": {
+      "run": "6c94792c832c4a9791a8f652cdcc698d",
+      "model_calls": 0
+    },
+    "local commit and patch": "passed",
+    "template write approval": {
+      "run": "9daf4db2c6324679ac852b1d612784bb",
+      "stale_hash_rejected": true,
+      "model_calls": 0
+    },
+    "200 percent CSS zoom reflow": {
+      "workspace": {
+        "scroll": 1366,
+        "width": 1366
+      },
+      "workspace/artifact-studio": {
+        "scroll": 1366,
+        "width": 1366
+      },
+      "workspace/teach-once": {
+        "scroll": 1366,
+        "width": 1366
+      },
+      "workspace/screen-coach": {
+        "scroll": 1366,
+        "width": 1366
+      }
+    }
+  },
+  "outside": [],
+  "runtime_errors": []
+}

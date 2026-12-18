@@ -133,3 +133,7 @@ Use the same deterministic evidence and stopping rules when comparing rankers. T
 ## Part 20
 
 Use licensed human-authored QA as a distinct candidate-verification cohort. Track derived labels separately from human answerability annotations. Keep AVE under read-only research controls because the learned gate regressed scoped task completion relative to the improved deterministic reader. No new language-model weights were downloaded.
+
+## Part 21
+
+Keep the same production hybrid route and the AVE diagnostic-only gate. The independent-style regression replay reproduced ten classification refusals of cross-sentence measurements. A public scoped document test demonstrated a false telephone-answer citation; require an explicit contact-number value tied to a contact field before generation or evidence selection. Keep user-dependent native checks and independent review open. No additional models were fitted.

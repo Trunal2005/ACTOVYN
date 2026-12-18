@@ -2,6 +2,8 @@
 
 [Windows installation](../INSTALL.md) · [User guide](USER_GUIDE.md) · [Synthetic demonstration](DEMO.md) · [Viva guide](VIVA_GUIDE.md) · [Acceptance](ACCEPTANCE.md) · [Manual checks](MANUAL_ACCEPTANCE.md)
 
+[Model inventory](MODEL_INVENTORY.md) · [Independent evaluation](INDEPENDENT_EVALUATION.md) · [Real-world testing](REAL_WORLD_TESTING.md) · [Performance](PERFORMANCE_REPORT.md) · [Security](SECURITY_REVIEW.md) · [Known limitations](KNOWN_LIMITATIONS.md)
+
 ## Technical deliverables
 
 - [Technical report PDF](deliverables/ACTOVYN%20final%20technical%20report.pdf)

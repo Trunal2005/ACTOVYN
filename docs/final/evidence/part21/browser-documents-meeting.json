@@ -1,0 +1,18 @@
+{
+  "documents": {
+    "actualCorrect": true,
+    "citationInspector": true,
+    "unanswerableAbstention": true,
+    "seconds": 14.542690700000094
+  },
+  "meeting": {
+    "correctedVersion": 2,
+    "reviewed": true,
+    "exactApproval": true,
+    "completed": true,
+    "persistedDraft": true,
+    "run": "06de1c1411684b98b5a1e304df131ea3",
+    "seconds": 11.345400400001381,
+    "segments": 1
+  }
+}

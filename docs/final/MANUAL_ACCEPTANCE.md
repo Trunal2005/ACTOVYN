@@ -1,5 +1,7 @@
 # Final manual acceptance
 
+**Part 21 status — USER ACTION REQUIRED.** The owner explicitly reported being unavailable for physical interaction and independent reviewer participation. No new physical microphone, native picker, toolbar zoom, Narrator or human-review pass is claimed. The automated synthetic file workflows and actual short desktop Office render are separately documented in [real-world testing](REAL_WORLD_TESTING.md).
+
 Use the isolated demo on port 8013. Record the route, browser or application version, pass or fail, and a screenshot with synthetic content or a short written note. On failure, record the first unexpected behavior. Share the result without including private recordings or desktop contents.
 
 | Check | Action and expected result | Failure and evidence |

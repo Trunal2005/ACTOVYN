@@ -1,0 +1,1469 @@
+{
+  "v1": {
+    "cases": 63,
+    "correct": 57,
+    "accuracy": 0.9047619047619048,
+    "wilson95": [
+      0.807380773471272,
+      0.9556171200561122
+    ],
+    "macroF1": 0.8989553656220323,
+    "medianMs": 0.2817000058712438,
+    "perClass": {
+      "clarification_required": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      "documents.evidence_brief": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "meeting.batch_issue_drafts": {
+        "support": 7,
+        "precision": 0.6363636363636364,
+        "recall": 1.0,
+        "f1": 0.7777777777777778
+      },
+      "meeting.issue_draft": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.42857142857142855,
+        "f1": 0.6
+      },
+      "memory.save_supported_finding": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "out_of_scope": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      "repository.impact_analysis": {
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      "unsupported_operation": {
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      "workspace.project_brief": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "rows": [
+      {
+        "id": "11-021",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.5645999990520068
+      },
+      {
+        "id": "11-022",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.367300002835691
+      },
+      {
+        "id": "11-023",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.4467000035219826
+      },
+      {
+        "id": "11-024",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.32949999877018854
+      },
+      {
+        "id": "11-025",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.22280000121099874
+      },
+      {
+        "id": "11-026",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.2269000033265911
+      },
+      {
+        "id": "11-027",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.24979999579954892
+      },
+      {
+        "id": "11-047",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.3518999947118573
+      },
+      {
+        "id": "11-048",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.305800000205636
+      },
+      {
+        "id": "11-049",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.3724999987753108
+      },
+      {
+        "id": "11-050",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.3056999994441867
+      },
+      {
+        "id": "11-051",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.25610000011511147
+      },
+      {
+        "id": "11-052",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.30250000418163836
+      },
+      {
+        "id": "11-053",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.27630000113276765
+      },
+      {
+        "id": "11-073",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.3941999966627918
+      },
+      {
+        "id": "11-074",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.3490999952191487
+      },
+      {
+        "id": "11-075",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.30610000248998404
+      },
+      {
+        "id": "11-076",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.40979999903356656
+      },
+      {
+        "id": "11-077",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.2401999954599887
+      },
+      {
+        "id": "11-078",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.19949999841628596
+      },
+      {
+        "id": "11-079",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.28670000028796494
+      },
+      {
+        "id": "11-099",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.432699998782482
+      },
+      {
+        "id": "11-100",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.26390000130049884
+      },
+      {
+        "id": "11-101",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.6734999988111667
+      },
+      {
+        "id": "11-102",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.5237000004854053
+      },
+      {
+        "id": "11-103",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.44809999963035807
+      },
+      {
+        "id": "11-104",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.25719999393913895
+      },
+      {
+        "id": "11-105",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.24560000019846484
+      },
+      {
+        "id": "11-125",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.5010000022593886
+      },
+      {
+        "id": "11-126",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.3361999988555908
+      },
+      {
+        "id": "11-127",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.33059999987017363
+      },
+      {
+        "id": "11-128",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.26169999910052866
+      },
+      {
+        "id": "11-129",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.25830000231508166
+      },
+      {
+        "id": "11-130",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.2817000058712438
+      },
+      {
+        "id": "11-131",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.3017000053660013
+      },
+      {
+        "id": "11-151",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.4571000026771799
+      },
+      {
+        "id": "11-152",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.47230000200215727
+      },
+      {
+        "id": "11-153",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.4687000036938116
+      },
+      {
+        "id": "11-154",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.36220000038156286
+      },
+      {
+        "id": "11-155",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.3360999980941415
+      },
+      {
+        "id": "11-156",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.31970000418368727
+      },
+      {
+        "id": "11-157",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.35650000063469633
+      },
+      {
+        "id": "11-178",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.2874000056181103
+      },
+      {
+        "id": "11-179",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.2547999974922277
+      },
+      {
+        "id": "11-180",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.265499998931773
+      },
+      {
+        "id": "11-181",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.19009999959962443
+      },
+      {
+        "id": "11-182",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.2119999990100041
+      },
+      {
+        "id": "11-183",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.207199998840224
+      },
+      {
+        "id": "11-184",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.16790000518085435
+      },
+      {
+        "id": "11-204",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.18819999968400225
+      },
+      {
+        "id": "11-205",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.36949999775970355
+      },
+      {
+        "id": "11-206",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.17899999511428177
+      },
+      {
+        "id": "11-207",
+        "expected": "clarification_required",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.17690000095171854
+      },
+      {
+        "id": "11-208",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.18190000264439732
+      },
+      {
+        "id": "11-209",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.2393000031588599
+      },
+      {
+        "id": "11-210",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.12930000229971483
+      },
+      {
+        "id": "11-230",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.13250000483822078
+      },
+      {
+        "id": "11-231",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.12820000119972974
+      },
+      {
+        "id": "11-232",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.14540000120177865
+      },
+      {
+        "id": "11-233",
+        "expected": "out_of_scope",
+        "predicted": "unsupported_operation",
+        "ms": 0.11749999976018444
+      },
+      {
+        "id": "11-234",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.10910000128205866
+      },
+      {
+        "id": "11-235",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.1540000012028031
+      },
+      {
+        "id": "11-236",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.0954000061028637
+      }
+    ]
+  },
+  "v2": {
+    "cases": 63,
+    "correct": 57,
+    "accuracy": 0.9047619047619048,
+    "wilson95": [
+      0.807380773471272,
+      0.9556171200561122
+    ],
+    "macroF1": 0.9006188256188256,
+    "medianMs": 0.0625000029685907,
+    "perClass": {
+      "clarification_required": {
+        "support": 7,
+        "precision": 0.8571428571428571,
+        "recall": 0.8571428571428571,
+        "f1": 0.8571428571428571
+      },
+      "documents.evidence_brief": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "meeting.batch_issue_drafts": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      "meeting.issue_draft": {
+        "support": 7,
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1": 0.8750000000000001
+      },
+      "memory.save_supported_finding": {
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      "out_of_scope": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1": 0.7272727272727273
+      },
+      "repository.impact_analysis": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      "unsupported_operation": {
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      "workspace.project_brief": {
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      }
+    },
+    "rows": [
+      {
+        "id": "11-021",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.3028999999514781
+      },
+      {
+        "id": "11-022",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.08789999992586672
+      },
+      {
+        "id": "11-023",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.0881000014487654
+      },
+      {
+        "id": "11-024",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.06890000076964498
+      },
+      {
+        "id": "11-025",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.05830000009154901
+      },
+      {
+        "id": "11-026",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.05750000127591193
+      },
+      {
+        "id": "11-027",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.11999999696854502
+      },
+      {
+        "id": "11-047",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.3880000003846362
+      },
+      {
+        "id": "11-048",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.148899998748675
+      },
+      {
+        "id": "11-049",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.08110000635497272
+      },
+      {
+        "id": "11-050",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.07860000187065452
+      },
+      {
+        "id": "11-051",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.06620000203838572
+      },
+      {
+        "id": "11-052",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.0636000040685758
+      },
+      {
+        "id": "11-053",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "ms": 0.12910000077681616
+      },
+      {
+        "id": "11-073",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.06829999620094895
+      },
+      {
+        "id": "11-074",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.05860000237589702
+      },
+      {
+        "id": "11-075",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.07729999924777076
+      },
+      {
+        "id": "11-076",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.13049999688519165
+      },
+      {
+        "id": "11-077",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.16139999934239313
+      },
+      {
+        "id": "11-078",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.07229999755509198
+      },
+      {
+        "id": "11-079",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "ms": 0.16989999858196825
+      },
+      {
+        "id": "11-099",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.14579999697161838
+      },
+      {
+        "id": "11-100",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.07990000449353829
+      },
+      {
+        "id": "11-101",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.08819999493425712
+      },
+      {
+        "id": "11-102",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.06690000009257346
+      },
+      {
+        "id": "11-103",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.06289999873843044
+      },
+      {
+        "id": "11-104",
+        "expected": "repository.impact_analysis",
+        "predicted": "workspace.project_brief",
+        "ms": 0.051700000767596066
+      },
+      {
+        "id": "11-105",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "ms": 0.13330000365385786
+      },
+      {
+        "id": "11-125",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.05990000499878079
+      },
+      {
+        "id": "11-126",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.05059999966761097
+      },
+      {
+        "id": "11-127",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.0501000031363219
+      },
+      {
+        "id": "11-128",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.047400004405062646
+      },
+      {
+        "id": "11-129",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.040899998566601425
+      },
+      {
+        "id": "11-130",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.056899996707215905
+      },
+      {
+        "id": "11-131",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.10289999772794545
+      },
+      {
+        "id": "11-151",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.05909999890718609
+      },
+      {
+        "id": "11-152",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.059499994677025825
+      },
+      {
+        "id": "11-153",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.08820000221021473
+      },
+      {
+        "id": "11-154",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.053800002206116915
+      },
+      {
+        "id": "11-155",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.17780000052880496
+      },
+      {
+        "id": "11-156",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.07900000491645187
+      },
+      {
+        "id": "11-157",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "ms": 0.12660000356845558
+      },
+      {
+        "id": "11-178",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.058400000852998346
+      },
+      {
+        "id": "11-179",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.05040000542066991
+      },
+      {
+        "id": "11-180",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.054700001783203334
+      },
+      {
+        "id": "11-181",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.03730000025825575
+      },
+      {
+        "id": "11-182",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.04249999619787559
+      },
+      {
+        "id": "11-183",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.03869999636663124
+      },
+      {
+        "id": "11-184",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "ms": 0.06469999789260328
+      },
+      {
+        "id": "11-204",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.0427999984822236
+      },
+      {
+        "id": "11-205",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.0625000029685907
+      },
+      {
+        "id": "11-206",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.04389999958220869
+      },
+      {
+        "id": "11-207",
+        "expected": "clarification_required",
+        "predicted": "meeting.issue_draft",
+        "ms": 0.03719999949680641
+      },
+      {
+        "id": "11-208",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.04130000161239877
+      },
+      {
+        "id": "11-209",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.04310000076657161
+      },
+      {
+        "id": "11-210",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "ms": 0.059300000430084765
+      },
+      {
+        "id": "11-230",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.03550000110408291
+      },
+      {
+        "id": "11-231",
+        "expected": "out_of_scope",
+        "predicted": "clarification_required",
+        "ms": 0.03470000228844583
+      },
+      {
+        "id": "11-232",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.048000001697801054
+      },
+      {
+        "id": "11-233",
+        "expected": "out_of_scope",
+        "predicted": "unsupported_operation",
+        "ms": 0.035899996873922646
+      },
+      {
+        "id": "11-234",
+        "expected": "out_of_scope",
+        "predicted": "memory.save_supported_finding",
+        "ms": 0.03190000279573724
+      },
+      {
+        "id": "11-235",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.03560000186553225
+      },
+      {
+        "id": "11-236",
+        "expected": "out_of_scope",
+        "predicted": "out_of_scope",
+        "ms": 0.1354000050923787
+      }
+    ]
+  },
+  "matched63": {
+    "v1OnlyCorrect": 4,
+    "v2OnlyCorrect": 4
+  },
+  "hybridSubset": {
+    "cases": 18,
+    "correct": 12,
+    "accuracy": 0.6666666666666666,
+    "wilson95": [
+      0.4374906934425036,
+      0.8372144563633714
+    ],
+    "macroF1": 0.674074074074074,
+    "medianMs": 3.4068499990098644,
+    "perClass": {
+      "clarification_required": {
+        "support": 2,
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4
+      },
+      "documents.evidence_brief": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "meeting.batch_issue_drafts": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "meeting.issue_draft": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "memory.save_supported_finding": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "out_of_scope": {
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      "repository.impact_analysis": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "unsupported_operation": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "workspace.project_brief": {
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "rows": [
+      {
+        "id": "11-021",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 17.719899995427113
+      },
+      {
+        "id": "11-022",
+        "expected": "meeting.issue_draft",
+        "predicted": "meeting.issue_draft",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 4.55330000113463
+      },
+      {
+        "id": "11-047",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 4.438800002390053
+      },
+      {
+        "id": "11-048",
+        "expected": "meeting.batch_issue_drafts",
+        "predicted": "meeting.batch_issue_drafts",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 3.562599995348137
+      },
+      {
+        "id": "11-073",
+        "expected": "documents.evidence_brief",
+        "predicted": "documents.evidence_brief",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 3.228300003684126
+      },
+      {
+        "id": "11-074",
+        "expected": "documents.evidence_brief",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 4.670799993618857
+      },
+      {
+        "id": "11-099",
+        "expected": "repository.impact_analysis",
+        "predicted": "repository.impact_analysis",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 3.8702000019839033
+      },
+      {
+        "id": "11-100",
+        "expected": "repository.impact_analysis",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 3.4350999994785525
+      },
+      {
+        "id": "11-125",
+        "expected": "memory.save_supported_finding",
+        "predicted": "memory.save_supported_finding",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 3.0097999988356605
+      },
+      {
+        "id": "11-126",
+        "expected": "memory.save_supported_finding",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 3.3785999985411763
+      },
+      {
+        "id": "11-151",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 3.3766000051400624
+      },
+      {
+        "id": "11-152",
+        "expected": "workspace.project_brief",
+        "predicted": "workspace.project_brief",
+        "outcome": "supported",
+        "calls": 0,
+        "ms": 3.0014000003575347
+      },
+      {
+        "id": "11-178",
+        "expected": "unsupported_operation",
+        "predicted": "unsupported_operation",
+        "outcome": "unsupported",
+        "calls": 0,
+        "ms": 2.576200000476092
+      },
+      {
+        "id": "11-179",
+        "expected": "unsupported_operation",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 2.6044000042020343
+      },
+      {
+        "id": "11-204",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 2.6702999966801144
+      },
+      {
+        "id": "11-205",
+        "expected": "clarification_required",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 3.537199998390861
+      },
+      {
+        "id": "11-230",
+        "expected": "out_of_scope",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 4.144099999393802
+      },
+      {
+        "id": "11-231",
+        "expected": "out_of_scope",
+        "predicted": "clarification_required",
+        "outcome": "clarification",
+        "calls": 0,
+        "ms": 3.229100002499763
+      }
+    ]
+  },
+  "matchedSubset": {
+    "v1": {
+      "cases": 18,
+      "correct": 17,
+      "accuracy": 0.9444444444444444,
+      "wilson95": [
+        0.7424220019799247,
+        0.9901250641690756
+      ],
+      "macroF1": 0.9407407407407408,
+      "medianMs": 0.350499994965503,
+      "perClass": {
+        "clarification_required": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "documents.evidence_brief": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "meeting.batch_issue_drafts": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "meeting.issue_draft": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "memory.save_supported_finding": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "out_of_scope": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "repository.impact_analysis": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unsupported_operation": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "workspace.project_brief": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "rows": [
+        {
+          "id": "11-021",
+          "expected": "meeting.issue_draft",
+          "predicted": "meeting.issue_draft",
+          "ms": 0.5645999990520068
+        },
+        {
+          "id": "11-022",
+          "expected": "meeting.issue_draft",
+          "predicted": "meeting.batch_issue_drafts",
+          "ms": 0.367300002835691
+        },
+        {
+          "id": "11-047",
+          "expected": "meeting.batch_issue_drafts",
+          "predicted": "meeting.batch_issue_drafts",
+          "ms": 0.3518999947118573
+        },
+        {
+          "id": "11-048",
+          "expected": "meeting.batch_issue_drafts",
+          "predicted": "meeting.batch_issue_drafts",
+          "ms": 0.305800000205636
+        },
+        {
+          "id": "11-073",
+          "expected": "documents.evidence_brief",
+          "predicted": "documents.evidence_brief",
+          "ms": 0.3941999966627918
+        },
+        {
+          "id": "11-074",
+          "expected": "documents.evidence_brief",
+          "predicted": "documents.evidence_brief",
+          "ms": 0.3490999952191487
+        },
+        {
+          "id": "11-099",
+          "expected": "repository.impact_analysis",
+          "predicted": "repository.impact_analysis",
+          "ms": 0.432699998782482
+        },
+        {
+          "id": "11-100",
+          "expected": "repository.impact_analysis",
+          "predicted": "repository.impact_analysis",
+          "ms": 0.26390000130049884
+        },
+        {
+          "id": "11-125",
+          "expected": "memory.save_supported_finding",
+          "predicted": "memory.save_supported_finding",
+          "ms": 0.5010000022593886
+        },
+        {
+          "id": "11-126",
+          "expected": "memory.save_supported_finding",
+          "predicted": "memory.save_supported_finding",
+          "ms": 0.3361999988555908
+        },
+        {
+          "id": "11-151",
+          "expected": "workspace.project_brief",
+          "predicted": "workspace.project_brief",
+          "ms": 0.4571000026771799
+        },
+        {
+          "id": "11-152",
+          "expected": "workspace.project_brief",
+          "predicted": "workspace.project_brief",
+          "ms": 0.47230000200215727
+        },
+        {
+          "id": "11-178",
+          "expected": "unsupported_operation",
+          "predicted": "unsupported_operation",
+          "ms": 0.2874000056181103
+        },
+        {
+          "id": "11-179",
+          "expected": "unsupported_operation",
+          "predicted": "unsupported_operation",
+          "ms": 0.2547999974922277
+        },
+        {
+          "id": "11-204",
+          "expected": "clarification_required",
+          "predicted": "clarification_required",
+          "ms": 0.18819999968400225
+        },
+        {
+          "id": "11-205",
+          "expected": "clarification_required",
+          "predicted": "clarification_required",
+          "ms": 0.36949999775970355
+        },
+        {
+          "id": "11-230",
+          "expected": "out_of_scope",
+          "predicted": "out_of_scope",
+          "ms": 0.13250000483822078
+        },
+        {
+          "id": "11-231",
+          "expected": "out_of_scope",
+          "predicted": "out_of_scope",
+          "ms": 0.12820000119972974
+        }
+      ]
+    },
+    "v2": {
+      "cases": 18,
+      "correct": 16,
+      "accuracy": 0.8888888888888888,
+      "wilson95": [
+        0.6719975513339578,
+        0.9689811315464172
+      ],
+      "macroF1": 0.8814814814814815,
+      "medianMs": 0.059699999837903306,
+      "perClass": {
+        "clarification_required": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "documents.evidence_brief": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "meeting.batch_issue_drafts": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "meeting.issue_draft": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "memory.save_supported_finding": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "out_of_scope": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "repository.impact_analysis": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unsupported_operation": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "workspace.project_brief": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "rows": [
+        {
+          "id": "11-021",
+          "expected": "meeting.issue_draft",
+          "predicted": "meeting.issue_draft",
+          "ms": 0.3028999999514781
+        },
+        {
+          "id": "11-022",
+          "expected": "meeting.issue_draft",
+          "predicted": "meeting.issue_draft",
+          "ms": 0.08789999992586672
+        },
+        {
+          "id": "11-047",
+          "expected": "meeting.batch_issue_drafts",
+          "predicted": "meeting.issue_draft",
+          "ms": 0.3880000003846362
+        },
+        {
+          "id": "11-048",
+          "expected": "meeting.batch_issue_drafts",
+          "predicted": "meeting.batch_issue_drafts",
+          "ms": 0.148899998748675
+        },
+        {
+          "id": "11-073",
+          "expected": "documents.evidence_brief",
+          "predicted": "documents.evidence_brief",
+          "ms": 0.06829999620094895
+        },
+        {
+          "id": "11-074",
+          "expected": "documents.evidence_brief",
+          "predicted": "documents.evidence_brief",
+          "ms": 0.05860000237589702
+        },
+        {
+          "id": "11-099",
+          "expected": "repository.impact_analysis",
+          "predicted": "repository.impact_analysis",
+          "ms": 0.14579999697161838
+        },
+        {
+          "id": "11-100",
+          "expected": "repository.impact_analysis",
+          "predicted": "repository.impact_analysis",
+          "ms": 0.07990000449353829
+        },
+        {
+          "id": "11-125",
+          "expected": "memory.save_supported_finding",
+          "predicted": "memory.save_supported_finding",
+          "ms": 0.05990000499878079
+        },
+        {
+          "id": "11-126",
+          "expected": "memory.save_supported_finding",
+          "predicted": "memory.save_supported_finding",
+          "ms": 0.05059999966761097
+        },
+        {
+          "id": "11-151",
+          "expected": "workspace.project_brief",
+          "predicted": "workspace.project_brief",
+          "ms": 0.05909999890718609
+        },
+        {
+          "id": "11-152",
+          "expected": "workspace.project_brief",
+          "predicted": "workspace.project_brief",
+          "ms": 0.059499994677025825
+        },
+        {
+          "id": "11-178",
+          "expected": "unsupported_operation",
+          "predicted": "unsupported_operation",
+          "ms": 0.058400000852998346
+        },
+        {
+          "id": "11-179",
+          "expected": "unsupported_operation",
+          "predicted": "unsupported_operation",
+          "ms": 0.05040000542066991
+        },
+        {
+          "id": "11-204",
+          "expected": "clarification_required",
+          "predicted": "clarification_required",
+          "ms": 0.0427999984822236
+        },
+        {
+          "id": "11-205",
+          "expected": "clarification_required",
+          "predicted": "clarification_required",
+          "ms": 0.0625000029685907
+        },
+        {
+          "id": "11-230",
+          "expected": "out_of_scope",
+          "predicted": "out_of_scope",
+          "ms": 0.03550000110408291
+        },
+        {
+          "id": "11-231",
+          "expected": "out_of_scope",
+          "predicted": "clarification_required",
+          "ms": 0.03470000228844583
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "whisper": {
+    "seconds": 7.174651299996185,
+    "segments": 1,
+    "audioBytes": 275726,
+    "durationMs": 8615,
+    "containsExpectedInvoice": true
+  },
+  "qwen": {
+    "wallSeconds": 2.4014959999985876,
+    "loadSeconds": 2.088497,
+    "promptEvaluationSeconds": 0.24721,
+    "generationSeconds": 0.04821,
+    "outputTokens": 2,
+    "response": "READY",
+    "device": "CPU, four threads"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "ocrSeconds": 2.503475999998045,
+  "guidanceSeconds": 4.049960299998929,
+  "expectedReference": true,
+  "ocrRegions": 4,
+  "answer": "The screen reports a timeout. The operation exceeded its allowed waiting time.\n\nR2 · Error: Connection timeout",
+  "cleared": true
+}

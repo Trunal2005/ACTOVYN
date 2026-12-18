@@ -1,0 +1,8 @@
+{
+  "logicalCpus": 16,
+  "availableRam": 1323622400,
+  "totalRam": 16831729664,
+  "serverCpuPercentOver3Seconds": 0.0,
+  "serverWorkingSetBytes": 68284416,
+  "serverPeakWorkingSetBytes": 68308992
+}

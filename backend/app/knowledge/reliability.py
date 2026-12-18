@@ -16,6 +16,9 @@ REIMBURSEMENT = re.compile(
     r"(?:\s+(?:ceiling|limit|cap|amount|maximum|is|are|capped|limited|equal|up|to|of|at))*"
     r"\s*[:=]?\s*$", re.I)
 IDENTIFIER = re.compile(r"`[^`]+`|\b[\w-]+\.(?:py|tsx?|jsx?|json|md|toml|ya?ml)\b|\b[A-Z]{2,}-\d+\b|\b\w+_\w+\b")
+PHONE_REQUEST = re.compile(r'\b(?:telephone|phone|mobile|contact)\s+(?:number|no\.?)\b', re.I)
+PHONE_CONTEXT = re.compile(r'\b(?:telephone|phone|mobile|contact|call|tel)\b\s*(?:number|no\.?)?\s*(?:is|was|[:=])?\s*$', re.I)
+PHONE_VALUE = re.compile(r'(?<!\w)\+?\d[\d ()-]{5,24}\d(?!\w)')
 
 
 @dataclass(frozen=True)
@@ -23,6 +26,7 @@ class Requirement:
     relation: str | None = None
     amount: bool = False
     entities: tuple[str, ...] = ()
+    phone: bool = False
 
     def contextual(self, text: str) -> bool:
         available = set(re.findall(r'[^\W_]+', text.casefold()))
@@ -34,11 +38,18 @@ class Requirement:
             return not ABSENT.search(passage) and bool(predicate.search(passage)) and bool(re.search(r"\b[A-Z][a-z]{1,}\b|[^\W\d_]{2,}\s+[^\W\d_]{2,}", passage))
         if self.amount:
             return any(REIMBURSEMENT.search(passage[:match.start()]) for match in AMOUNT.finditer(passage))
+        if self.phone:
+            return any(PHONE_CONTEXT.search(passage[:match.start()].rstrip('(')) and
+                       7 <= sum(character.isdigit() for character in match.group()) <= 15 and
+                       not re.fullmatch(r'\d{4}-\d{2}-\d{2}',match.group())
+                       for match in PHONE_VALUE.finditer(passage))
         return True
 
 
 def requirement(question: str) -> Requirement:
     entities = tuple(token.casefold() for token in re.findall(r'\b[A-Z][a-z]{2,}\b', question.strip().partition(' ')[2]))
+    if PHONE_REQUEST.search(question):
+        return Requirement(entities=entities, phone=True)
     if re.match(r"\s*who\b", question, re.I):
         for relation, predicate in ACTORS.items():
             if predicate.search(question):
@@ -49,7 +60,8 @@ def requirement(question: str) -> Requirement:
 
 
 def route(question: str) -> str:
-    if IDENTIFIER.search(question) or requirement(question).relation or requirement(question).amount:
+    fact = requirement(question)
+    if IDENTIFIER.search(question) or fact.relation or fact.amount or fact.phone:
         return "keyword"
     if re.search(r"\b(compare|differences?|across|contrast|conflicting)\b", question, re.I):
         return "hybrid"

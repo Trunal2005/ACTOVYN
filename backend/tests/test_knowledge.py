@@ -186,6 +186,15 @@ def test_passage_selection_conflict_and_strict_ids():
     assert selection_answer(PassageSelection(matches=["S1"]), pending, "Who is the reviewer?").status == "insufficient_evidence"
     dates = {"S1": passage("notice", "Delivery deadline: 25 August 2027.")}
     assert selection_answer(PassageSelection(matches=["S1"]), dates, "Who is the auditor?").status == "insufficient_evidence"
+    history = {"S1": passage("history", "Rollo agreed to swear fealty to King Charles III in 911.")}
+    contact = {"S1": passage("contact", "Rollo telephone number: +1 202 555 0174.")}
+    question = "What is the modern telephone number of Rollo?"
+    assert selection_answer(PassageSelection(matches=["S1"]), history, question).status == "insufficient_evidence"
+    assert selection_answer(PassageSelection(matches=["S1"]), contact, question).status == "answered"
+    unrelated_number = {"S1": passage("contact", "Rollo telephone number is unknown. Invoice 123456789 was recorded.")}
+    date_number = {"S1": passage("contact", "Rollo telephone: 2026-12-18.")}
+    assert selection_answer(PassageSelection(matches=["S1"]), unrelated_number, question).status == "insufficient_evidence"
+    assert selection_answer(PassageSelection(matches=["S1"]), date_number, question).status == "insufficient_evidence"
     with pytest.raises(ValueError, match="outside"):
         selection_answer(PassageSelection(matches=["S3"]), sent)
     with pytest.raises(ValueError, match="Extra inputs"):

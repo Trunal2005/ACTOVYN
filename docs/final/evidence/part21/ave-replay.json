@@ -1,0 +1,4885 @@
+{
+  "cases": 80,
+  "correct": {
+    "deterministic": 80,
+    "ave": 70
+  },
+  "refusals": [
+    {
+      "id": "ave-003",
+      "expected": "answer",
+      "expectedValue": "22",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "22",
+          "correct": true,
+          "steps": [
+            "ave-003-1",
+            "ave-003-0"
+          ],
+          "citations": [
+            "ave-003-0"
+          ],
+          "milliseconds": 35.82939999978407
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-003-1",
+            "ave-003-0"
+          ],
+          "citations": [],
+          "milliseconds": 59.239899999738554
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-011",
+      "expected": "answer",
+      "expectedValue": "30",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "30",
+          "correct": true,
+          "steps": [
+            "ave-011-1",
+            "ave-011-0"
+          ],
+          "citations": [
+            "ave-011-0"
+          ],
+          "milliseconds": 44.79369999899063
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-011-1",
+            "ave-011-0"
+          ],
+          "citations": [],
+          "milliseconds": 43.29839999991236
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-019",
+      "expected": "answer",
+      "expectedValue": "38",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "38",
+          "correct": true,
+          "steps": [
+            "ave-019-1",
+            "ave-019-0"
+          ],
+          "citations": [
+            "ave-019-0"
+          ],
+          "milliseconds": 23.724499998934334
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-019-1",
+            "ave-019-0"
+          ],
+          "citations": [],
+          "milliseconds": 23.363600001175655
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-027",
+      "expected": "answer",
+      "expectedValue": "46",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "46",
+          "correct": true,
+          "steps": [
+            "ave-027-1",
+            "ave-027-0"
+          ],
+          "citations": [
+            "ave-027-0"
+          ],
+          "milliseconds": 83.44109999961802
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-027-1",
+            "ave-027-0"
+          ],
+          "citations": [],
+          "milliseconds": 52.383299998837174
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-035",
+      "expected": "answer",
+      "expectedValue": "54",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "54",
+          "correct": true,
+          "steps": [
+            "ave-035-1",
+            "ave-035-0"
+          ],
+          "citations": [
+            "ave-035-0"
+          ],
+          "milliseconds": 21.778399999675457
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-035-1",
+            "ave-035-0"
+          ],
+          "citations": [],
+          "milliseconds": 23.182799999631243
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-043",
+      "expected": "answer",
+      "expectedValue": "62",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "62",
+          "correct": true,
+          "steps": [
+            "ave-043-1",
+            "ave-043-0"
+          ],
+          "citations": [
+            "ave-043-0"
+          ],
+          "milliseconds": 16.64140000139014
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-043-1",
+            "ave-043-0"
+          ],
+          "citations": [],
+          "milliseconds": 12.715900000330294
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-051",
+      "expected": "answer",
+      "expectedValue": "70",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "70",
+          "correct": true,
+          "steps": [
+            "ave-051-1",
+            "ave-051-0"
+          ],
+          "citations": [
+            "ave-051-0"
+          ],
+          "milliseconds": 19.42610000151035
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-051-1",
+            "ave-051-0"
+          ],
+          "citations": [],
+          "milliseconds": 16.07739999963087
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-059",
+      "expected": "answer",
+      "expectedValue": "78",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "78",
+          "correct": true,
+          "steps": [
+            "ave-059-1",
+            "ave-059-0"
+          ],
+          "citations": [
+            "ave-059-0"
+          ],
+          "milliseconds": 18.730300000243005
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-059-1",
+            "ave-059-0"
+          ],
+          "citations": [],
+          "milliseconds": 28.88600000005681
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-067",
+      "expected": "answer",
+      "expectedValue": "86",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "86",
+          "correct": true,
+          "steps": [
+            "ave-067-1",
+            "ave-067-0"
+          ],
+          "citations": [
+            "ave-067-0"
+          ],
+          "milliseconds": 16.763900001024012
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-067-1",
+            "ave-067-0"
+          ],
+          "citations": [],
+          "milliseconds": 14.626099999077269
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-075",
+      "expected": "answer",
+      "expectedValue": "94",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "94",
+          "correct": true,
+          "steps": [
+            "ave-075-1",
+            "ave-075-0"
+          ],
+          "citations": [
+            "ave-075-0"
+          ],
+          "milliseconds": 20.776800000021467
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-075-1",
+            "ave-075-0"
+          ],
+          "citations": [],
+          "milliseconds": 16.42559999891091
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    }
+  ],
+  "causeCounts": {
+    "classification rejected a deterministically extracted measurement": 10
+  },
+  "ledgerUnchanged": true,
+  "rows": [
+    {
+      "id": "ave-000",
+      "expected": "answer",
+      "expectedValue": "19",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "19",
+          "correct": true,
+          "steps": [
+            "ave-000-0",
+            "ave-000-1",
+            "ave-000-2"
+          ],
+          "citations": [
+            "ave-000-0",
+            "ave-000-1"
+          ],
+          "milliseconds": 37.92049999901792
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "19",
+          "correct": true,
+          "steps": [
+            "ave-000-0",
+            "ave-000-1",
+            "ave-000-2"
+          ],
+          "citations": [
+            "ave-000-0",
+            "ave-000-1"
+          ],
+          "milliseconds": 25.698499999634805
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-001",
+      "expected": "answer",
+      "expectedValue": "20",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "20",
+          "correct": true,
+          "steps": [
+            "ave-001-0",
+            "ave-001-1",
+            "ave-001-2"
+          ],
+          "citations": [
+            "ave-001-0",
+            "ave-001-1"
+          ],
+          "milliseconds": 33.19700000065495
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "20",
+          "correct": true,
+          "steps": [
+            "ave-001-0",
+            "ave-001-1",
+            "ave-001-2"
+          ],
+          "citations": [
+            "ave-001-0",
+            "ave-001-1"
+          ],
+          "milliseconds": 33.039100000678445
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-002",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-002-0",
+            "ave-002-1"
+          ],
+          "citations": [],
+          "milliseconds": 31.348100001196144
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-002-0",
+            "ave-002-1"
+          ],
+          "citations": [],
+          "milliseconds": 18.793500001265784
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-003",
+      "expected": "answer",
+      "expectedValue": "22",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "22",
+          "correct": true,
+          "steps": [
+            "ave-003-1",
+            "ave-003-0"
+          ],
+          "citations": [
+            "ave-003-0"
+          ],
+          "milliseconds": 35.82939999978407
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-003-1",
+            "ave-003-0"
+          ],
+          "citations": [],
+          "milliseconds": 59.239899999738554
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-004",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-004-2",
+            "ave-004-0",
+            "ave-004-1"
+          ],
+          "citations": [],
+          "milliseconds": 32.41309999975783
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-004-2",
+            "ave-004-0",
+            "ave-004-1"
+          ],
+          "citations": [],
+          "milliseconds": 32.956900000499445
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-005",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-005-0",
+            "ave-005-1",
+            "ave-005-2"
+          ],
+          "citations": [
+            "ave-005-0",
+            "ave-005-1"
+          ],
+          "milliseconds": 22.77429999958258
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-005-0",
+            "ave-005-1",
+            "ave-005-2"
+          ],
+          "citations": [
+            "ave-005-0",
+            "ave-005-1"
+          ],
+          "milliseconds": 31.405800000356976
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-006",
+      "expected": "answer",
+      "expectedValue": "25",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "25",
+          "correct": true,
+          "steps": [
+            "ave-006-1",
+            "ave-006-2"
+          ],
+          "citations": [
+            "ave-006-1"
+          ],
+          "milliseconds": 15.103199999430217
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "25",
+          "correct": true,
+          "steps": [
+            "ave-006-1",
+            "ave-006-2"
+          ],
+          "citations": [
+            "ave-006-1"
+          ],
+          "milliseconds": 15.24740000058955
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-007",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-007-1",
+            "ave-007-0"
+          ],
+          "citations": [],
+          "milliseconds": 16.501899999639136
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-007-1",
+            "ave-007-0"
+          ],
+          "citations": [],
+          "milliseconds": 15.122099999643979
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-008",
+      "expected": "answer",
+      "expectedValue": "27",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "27",
+          "correct": true,
+          "steps": [
+            "ave-008-0",
+            "ave-008-1",
+            "ave-008-2"
+          ],
+          "citations": [
+            "ave-008-0",
+            "ave-008-1"
+          ],
+          "milliseconds": 20.160600000963314
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "27",
+          "correct": true,
+          "steps": [
+            "ave-008-0",
+            "ave-008-1",
+            "ave-008-2"
+          ],
+          "citations": [
+            "ave-008-0",
+            "ave-008-1"
+          ],
+          "milliseconds": 19.73559999896679
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-009",
+      "expected": "answer",
+      "expectedValue": "28",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "28",
+          "correct": true,
+          "steps": [
+            "ave-009-0",
+            "ave-009-1",
+            "ave-009-2"
+          ],
+          "citations": [
+            "ave-009-0",
+            "ave-009-1"
+          ],
+          "milliseconds": 25.17499999885331
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "28",
+          "correct": true,
+          "steps": [
+            "ave-009-0",
+            "ave-009-1",
+            "ave-009-2"
+          ],
+          "citations": [
+            "ave-009-0",
+            "ave-009-1"
+          ],
+          "milliseconds": 19.63849999992817
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-010",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-010-0",
+            "ave-010-1"
+          ],
+          "citations": [],
+          "milliseconds": 21.532900000238442
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-010-0",
+            "ave-010-1"
+          ],
+          "citations": [],
+          "milliseconds": 45.18180000013672
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-011",
+      "expected": "answer",
+      "expectedValue": "30",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "30",
+          "correct": true,
+          "steps": [
+            "ave-011-1",
+            "ave-011-0"
+          ],
+          "citations": [
+            "ave-011-0"
+          ],
+          "milliseconds": 44.79369999899063
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-011-1",
+            "ave-011-0"
+          ],
+          "citations": [],
+          "milliseconds": 43.29839999991236
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-012",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-012-2",
+            "ave-012-0",
+            "ave-012-1"
+          ],
+          "citations": [],
+          "milliseconds": 41.079000000536325
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-012-2",
+            "ave-012-0",
+            "ave-012-1"
+          ],
+          "citations": [],
+          "milliseconds": 31.51599999910104
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-013",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-013-0",
+            "ave-013-1",
+            "ave-013-2"
+          ],
+          "citations": [
+            "ave-013-0",
+            "ave-013-1"
+          ],
+          "milliseconds": 30.899699999281438
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-013-0",
+            "ave-013-1",
+            "ave-013-2"
+          ],
+          "citations": [
+            "ave-013-0",
+            "ave-013-1"
+          ],
+          "milliseconds": 24.04930000011518
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-014",
+      "expected": "answer",
+      "expectedValue": "33",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "33",
+          "correct": true,
+          "steps": [
+            "ave-014-1",
+            "ave-014-2"
+          ],
+          "citations": [
+            "ave-014-1"
+          ],
+          "milliseconds": 34.98840000065684
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "33",
+          "correct": true,
+          "steps": [
+            "ave-014-1",
+            "ave-014-2"
+          ],
+          "citations": [
+            "ave-014-1"
+          ],
+          "milliseconds": 45.175600000220584
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-015",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-015-1",
+            "ave-015-0"
+          ],
+          "citations": [],
+          "milliseconds": 46.32549999951152
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-015-1",
+            "ave-015-0"
+          ],
+          "citations": [],
+          "milliseconds": 44.246499999644584
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-016",
+      "expected": "answer",
+      "expectedValue": "35",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "35",
+          "correct": true,
+          "steps": [
+            "ave-016-0",
+            "ave-016-1",
+            "ave-016-2"
+          ],
+          "citations": [
+            "ave-016-0",
+            "ave-016-1"
+          ],
+          "milliseconds": 35.609000000476954
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "35",
+          "correct": true,
+          "steps": [
+            "ave-016-0",
+            "ave-016-1",
+            "ave-016-2"
+          ],
+          "citations": [
+            "ave-016-0",
+            "ave-016-1"
+          ],
+          "milliseconds": 29.957299999296083
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-017",
+      "expected": "answer",
+      "expectedValue": "36",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "36",
+          "correct": true,
+          "steps": [
+            "ave-017-0",
+            "ave-017-1",
+            "ave-017-2"
+          ],
+          "citations": [
+            "ave-017-0",
+            "ave-017-1"
+          ],
+          "milliseconds": 20.09390000057465
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "36",
+          "correct": true,
+          "steps": [
+            "ave-017-0",
+            "ave-017-1",
+            "ave-017-2"
+          ],
+          "citations": [
+            "ave-017-0",
+            "ave-017-1"
+          ],
+          "milliseconds": 26.40409999912663
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-018",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-018-0",
+            "ave-018-1"
+          ],
+          "citations": [],
+          "milliseconds": 20.627899999453803
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-018-0",
+            "ave-018-1"
+          ],
+          "citations": [],
+          "milliseconds": 19.298200000775978
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-019",
+      "expected": "answer",
+      "expectedValue": "38",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "38",
+          "correct": true,
+          "steps": [
+            "ave-019-1",
+            "ave-019-0"
+          ],
+          "citations": [
+            "ave-019-0"
+          ],
+          "milliseconds": 23.724499998934334
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-019-1",
+            "ave-019-0"
+          ],
+          "citations": [],
+          "milliseconds": 23.363600001175655
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-020",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-020-2",
+            "ave-020-0",
+            "ave-020-1"
+          ],
+          "citations": [],
+          "milliseconds": 30.05990000019665
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-020-2",
+            "ave-020-0",
+            "ave-020-1"
+          ],
+          "citations": [],
+          "milliseconds": 21.909299999606446
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-021",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-021-0",
+            "ave-021-1",
+            "ave-021-2"
+          ],
+          "citations": [
+            "ave-021-0",
+            "ave-021-1"
+          ],
+          "milliseconds": 18.962000000101398
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-021-0",
+            "ave-021-1",
+            "ave-021-2"
+          ],
+          "citations": [
+            "ave-021-0",
+            "ave-021-1"
+          ],
+          "milliseconds": 24.936299998444156
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-022",
+      "expected": "answer",
+      "expectedValue": "41",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "41",
+          "correct": true,
+          "steps": [
+            "ave-022-1",
+            "ave-022-2"
+          ],
+          "citations": [
+            "ave-022-1"
+          ],
+          "milliseconds": 24.54589999979362
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "41",
+          "correct": true,
+          "steps": [
+            "ave-022-1",
+            "ave-022-2"
+          ],
+          "citations": [
+            "ave-022-1"
+          ],
+          "milliseconds": 27.2700999994413
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-023",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-023-1",
+            "ave-023-0"
+          ],
+          "citations": [],
+          "milliseconds": 18.248999998832005
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-023-1",
+            "ave-023-0"
+          ],
+          "citations": [],
+          "milliseconds": 60.2565000008326
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-024",
+      "expected": "answer",
+      "expectedValue": "43",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "43",
+          "correct": true,
+          "steps": [
+            "ave-024-0",
+            "ave-024-1",
+            "ave-024-2"
+          ],
+          "citations": [
+            "ave-024-0",
+            "ave-024-1"
+          ],
+          "milliseconds": 23.98439999888069
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "43",
+          "correct": true,
+          "steps": [
+            "ave-024-0",
+            "ave-024-1",
+            "ave-024-2"
+          ],
+          "citations": [
+            "ave-024-0",
+            "ave-024-1"
+          ],
+          "milliseconds": 23.87330000055954
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-025",
+      "expected": "answer",
+      "expectedValue": "44",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "44",
+          "correct": true,
+          "steps": [
+            "ave-025-0",
+            "ave-025-1",
+            "ave-025-2"
+          ],
+          "citations": [
+            "ave-025-0",
+            "ave-025-1"
+          ],
+          "milliseconds": 22.955000000365544
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "44",
+          "correct": true,
+          "steps": [
+            "ave-025-0",
+            "ave-025-1",
+            "ave-025-2"
+          ],
+          "citations": [
+            "ave-025-0",
+            "ave-025-1"
+          ],
+          "milliseconds": 29.789399999572197
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-026",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-026-0",
+            "ave-026-1"
+          ],
+          "citations": [],
+          "milliseconds": 67.72970000019995
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-026-0",
+            "ave-026-1"
+          ],
+          "citations": [],
+          "milliseconds": 74.53789999999572
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-027",
+      "expected": "answer",
+      "expectedValue": "46",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "46",
+          "correct": true,
+          "steps": [
+            "ave-027-1",
+            "ave-027-0"
+          ],
+          "citations": [
+            "ave-027-0"
+          ],
+          "milliseconds": 83.44109999961802
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-027-1",
+            "ave-027-0"
+          ],
+          "citations": [],
+          "milliseconds": 52.383299998837174
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-028",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-028-2",
+            "ave-028-0",
+            "ave-028-1"
+          ],
+          "citations": [],
+          "milliseconds": 38.732400000299094
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-028-2",
+            "ave-028-0",
+            "ave-028-1"
+          ],
+          "citations": [],
+          "milliseconds": 37.60300000067218
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-029",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-029-0",
+            "ave-029-1",
+            "ave-029-2"
+          ],
+          "citations": [
+            "ave-029-0",
+            "ave-029-1"
+          ],
+          "milliseconds": 35.08260000126029
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-029-0",
+            "ave-029-1",
+            "ave-029-2"
+          ],
+          "citations": [
+            "ave-029-0",
+            "ave-029-1"
+          ],
+          "milliseconds": 26.18899999833957
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-030",
+      "expected": "answer",
+      "expectedValue": "49",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "49",
+          "correct": true,
+          "steps": [
+            "ave-030-1",
+            "ave-030-2"
+          ],
+          "citations": [
+            "ave-030-1"
+          ],
+          "milliseconds": 17.303599999650032
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "49",
+          "correct": true,
+          "steps": [
+            "ave-030-1",
+            "ave-030-2"
+          ],
+          "citations": [
+            "ave-030-1"
+          ],
+          "milliseconds": 14.093900001171278
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-031",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-031-1",
+            "ave-031-0"
+          ],
+          "citations": [],
+          "milliseconds": 18.558499999926426
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-031-1",
+            "ave-031-0"
+          ],
+          "citations": [],
+          "milliseconds": 14.866199999232776
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-032",
+      "expected": "answer",
+      "expectedValue": "51",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "51",
+          "correct": true,
+          "steps": [
+            "ave-032-0",
+            "ave-032-1",
+            "ave-032-2"
+          ],
+          "citations": [
+            "ave-032-0",
+            "ave-032-1"
+          ],
+          "milliseconds": 19.461199999568635
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "51",
+          "correct": true,
+          "steps": [
+            "ave-032-0",
+            "ave-032-1",
+            "ave-032-2"
+          ],
+          "citations": [
+            "ave-032-0",
+            "ave-032-1"
+          ],
+          "milliseconds": 18.270200000188197
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-033",
+      "expected": "answer",
+      "expectedValue": "52",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "52",
+          "correct": true,
+          "steps": [
+            "ave-033-0",
+            "ave-033-1",
+            "ave-033-2"
+          ],
+          "citations": [
+            "ave-033-0",
+            "ave-033-1"
+          ],
+          "milliseconds": 20.815500000026077
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "52",
+          "correct": true,
+          "steps": [
+            "ave-033-0",
+            "ave-033-1",
+            "ave-033-2"
+          ],
+          "citations": [
+            "ave-033-0",
+            "ave-033-1"
+          ],
+          "milliseconds": 22.694100000080653
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-034",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-034-0",
+            "ave-034-1"
+          ],
+          "citations": [],
+          "milliseconds": 16.096299999844632
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-034-0",
+            "ave-034-1"
+          ],
+          "citations": [],
+          "milliseconds": 17.578299999513547
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-035",
+      "expected": "answer",
+      "expectedValue": "54",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "54",
+          "correct": true,
+          "steps": [
+            "ave-035-1",
+            "ave-035-0"
+          ],
+          "citations": [
+            "ave-035-0"
+          ],
+          "milliseconds": 21.778399999675457
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-035-1",
+            "ave-035-0"
+          ],
+          "citations": [],
+          "milliseconds": 23.182799999631243
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-036",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-036-2",
+            "ave-036-0",
+            "ave-036-1"
+          ],
+          "citations": [],
+          "milliseconds": 34.60530000120343
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-036-2",
+            "ave-036-0",
+            "ave-036-1"
+          ],
+          "citations": [],
+          "milliseconds": 28.25459999985469
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-037",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-037-0",
+            "ave-037-1",
+            "ave-037-2"
+          ],
+          "citations": [
+            "ave-037-0",
+            "ave-037-1"
+          ],
+          "milliseconds": 18.941000000268104
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-037-0",
+            "ave-037-1",
+            "ave-037-2"
+          ],
+          "citations": [
+            "ave-037-0",
+            "ave-037-1"
+          ],
+          "milliseconds": 24.075400000583613
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-038",
+      "expected": "answer",
+      "expectedValue": "57",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "57",
+          "correct": true,
+          "steps": [
+            "ave-038-1",
+            "ave-038-2"
+          ],
+          "citations": [
+            "ave-038-1"
+          ],
+          "milliseconds": 16.19820000087202
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "57",
+          "correct": true,
+          "steps": [
+            "ave-038-1",
+            "ave-038-2"
+          ],
+          "citations": [
+            "ave-038-1"
+          ],
+          "milliseconds": 13.457700000799377
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-039",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-039-1",
+            "ave-039-0"
+          ],
+          "citations": [],
+          "milliseconds": 18.20610000140732
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-039-1",
+            "ave-039-0"
+          ],
+          "citations": [],
+          "milliseconds": 16.73280000068189
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-040",
+      "expected": "answer",
+      "expectedValue": "59",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "59",
+          "correct": true,
+          "steps": [
+            "ave-040-0",
+            "ave-040-1",
+            "ave-040-2"
+          ],
+          "citations": [
+            "ave-040-0",
+            "ave-040-1"
+          ],
+          "milliseconds": 16.506899999512825
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "59",
+          "correct": true,
+          "steps": [
+            "ave-040-0",
+            "ave-040-1",
+            "ave-040-2"
+          ],
+          "citations": [
+            "ave-040-0",
+            "ave-040-1"
+          ],
+          "milliseconds": 24.118899998939014
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-041",
+      "expected": "answer",
+      "expectedValue": "60",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "60",
+          "correct": true,
+          "steps": [
+            "ave-041-0",
+            "ave-041-1",
+            "ave-041-2"
+          ],
+          "citations": [
+            "ave-041-0",
+            "ave-041-1"
+          ],
+          "milliseconds": 27.72689999983413
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "60",
+          "correct": true,
+          "steps": [
+            "ave-041-0",
+            "ave-041-1",
+            "ave-041-2"
+          ],
+          "citations": [
+            "ave-041-0",
+            "ave-041-1"
+          ],
+          "milliseconds": 15.701799999078503
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-042",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-042-0",
+            "ave-042-1"
+          ],
+          "citations": [],
+          "milliseconds": 17.150400000900845
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-042-0",
+            "ave-042-1"
+          ],
+          "citations": [],
+          "milliseconds": 12.348199999905773
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-043",
+      "expected": "answer",
+      "expectedValue": "62",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "62",
+          "correct": true,
+          "steps": [
+            "ave-043-1",
+            "ave-043-0"
+          ],
+          "citations": [
+            "ave-043-0"
+          ],
+          "milliseconds": 16.64140000139014
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-043-1",
+            "ave-043-0"
+          ],
+          "citations": [],
+          "milliseconds": 12.715900000330294
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-044",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-044-2",
+            "ave-044-0",
+            "ave-044-1"
+          ],
+          "citations": [],
+          "milliseconds": 13.887299999623792
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-044-2",
+            "ave-044-0",
+            "ave-044-1"
+          ],
+          "citations": [],
+          "milliseconds": 15.62269999885757
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-045",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-045-0",
+            "ave-045-1",
+            "ave-045-2"
+          ],
+          "citations": [
+            "ave-045-0",
+            "ave-045-1"
+          ],
+          "milliseconds": 15.621699998519034
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-045-0",
+            "ave-045-1",
+            "ave-045-2"
+          ],
+          "citations": [
+            "ave-045-0",
+            "ave-045-1"
+          ],
+          "milliseconds": 17.455999999583582
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-046",
+      "expected": "answer",
+      "expectedValue": "65",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "65",
+          "correct": true,
+          "steps": [
+            "ave-046-1",
+            "ave-046-2"
+          ],
+          "citations": [
+            "ave-046-1"
+          ],
+          "milliseconds": 35.08660000079544
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "65",
+          "correct": true,
+          "steps": [
+            "ave-046-1",
+            "ave-046-2"
+          ],
+          "citations": [
+            "ave-046-1"
+          ],
+          "milliseconds": 16.4230000009411
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-047",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-047-1",
+            "ave-047-0"
+          ],
+          "citations": [],
+          "milliseconds": 18.599499999254476
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-047-1",
+            "ave-047-0"
+          ],
+          "citations": [],
+          "milliseconds": 28.536799998619244
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-048",
+      "expected": "answer",
+      "expectedValue": "67",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "67",
+          "correct": true,
+          "steps": [
+            "ave-048-0",
+            "ave-048-1",
+            "ave-048-2"
+          ],
+          "citations": [
+            "ave-048-0",
+            "ave-048-1"
+          ],
+          "milliseconds": 23.388300000078743
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "67",
+          "correct": true,
+          "steps": [
+            "ave-048-0",
+            "ave-048-1",
+            "ave-048-2"
+          ],
+          "citations": [
+            "ave-048-0",
+            "ave-048-1"
+          ],
+          "milliseconds": 29.27559999989171
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-049",
+      "expected": "answer",
+      "expectedValue": "68",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "68",
+          "correct": true,
+          "steps": [
+            "ave-049-0",
+            "ave-049-1",
+            "ave-049-2"
+          ],
+          "citations": [
+            "ave-049-0",
+            "ave-049-1"
+          ],
+          "milliseconds": 31.110600000829436
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "68",
+          "correct": true,
+          "steps": [
+            "ave-049-0",
+            "ave-049-1",
+            "ave-049-2"
+          ],
+          "citations": [
+            "ave-049-0",
+            "ave-049-1"
+          ],
+          "milliseconds": 23.133900000175345
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-050",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-050-0",
+            "ave-050-1"
+          ],
+          "citations": [],
+          "milliseconds": 19.04850000028091
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-050-0",
+            "ave-050-1"
+          ],
+          "citations": [],
+          "milliseconds": 17.35750000079861
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-051",
+      "expected": "answer",
+      "expectedValue": "70",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "70",
+          "correct": true,
+          "steps": [
+            "ave-051-1",
+            "ave-051-0"
+          ],
+          "citations": [
+            "ave-051-0"
+          ],
+          "milliseconds": 19.42610000151035
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-051-1",
+            "ave-051-0"
+          ],
+          "citations": [],
+          "milliseconds": 16.07739999963087
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-052",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-052-2",
+            "ave-052-0",
+            "ave-052-1"
+          ],
+          "citations": [],
+          "milliseconds": 25.575100000423845
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-052-2",
+            "ave-052-0",
+            "ave-052-1"
+          ],
+          "citations": [],
+          "milliseconds": 30.981099998825812
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-053",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-053-0",
+            "ave-053-1",
+            "ave-053-2"
+          ],
+          "citations": [
+            "ave-053-0",
+            "ave-053-1"
+          ],
+          "milliseconds": 45.14449999987846
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-053-0",
+            "ave-053-1",
+            "ave-053-2"
+          ],
+          "citations": [
+            "ave-053-0",
+            "ave-053-1"
+          ],
+          "milliseconds": 44.34100000071339
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-054",
+      "expected": "answer",
+      "expectedValue": "73",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "73",
+          "correct": true,
+          "steps": [
+            "ave-054-1",
+            "ave-054-2"
+          ],
+          "citations": [
+            "ave-054-1"
+          ],
+          "milliseconds": 25.82330000041111
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "73",
+          "correct": true,
+          "steps": [
+            "ave-054-1",
+            "ave-054-2"
+          ],
+          "citations": [
+            "ave-054-1"
+          ],
+          "milliseconds": 31.378700001368998
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-055",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-055-1",
+            "ave-055-0"
+          ],
+          "citations": [],
+          "milliseconds": 28.763299998900038
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-055-1",
+            "ave-055-0"
+          ],
+          "citations": [],
+          "milliseconds": 27.612199999566656
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-056",
+      "expected": "answer",
+      "expectedValue": "75",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "75",
+          "correct": true,
+          "steps": [
+            "ave-056-0",
+            "ave-056-1",
+            "ave-056-2"
+          ],
+          "citations": [
+            "ave-056-0",
+            "ave-056-1"
+          ],
+          "milliseconds": 22.033499999452033
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "75",
+          "correct": true,
+          "steps": [
+            "ave-056-0",
+            "ave-056-1",
+            "ave-056-2"
+          ],
+          "citations": [
+            "ave-056-0",
+            "ave-056-1"
+          ],
+          "milliseconds": 21.224899999651825
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-057",
+      "expected": "answer",
+      "expectedValue": "76",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "76",
+          "correct": true,
+          "steps": [
+            "ave-057-0",
+            "ave-057-1",
+            "ave-057-2"
+          ],
+          "citations": [
+            "ave-057-0",
+            "ave-057-1"
+          ],
+          "milliseconds": 16.716699999960838
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "76",
+          "correct": true,
+          "steps": [
+            "ave-057-0",
+            "ave-057-1",
+            "ave-057-2"
+          ],
+          "citations": [
+            "ave-057-0",
+            "ave-057-1"
+          ],
+          "milliseconds": 31.620899999325047
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-058",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-058-0",
+            "ave-058-1"
+          ],
+          "citations": [],
+          "milliseconds": 36.637299999711104
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-058-0",
+            "ave-058-1"
+          ],
+          "citations": [],
+          "milliseconds": 21.244900000965572
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-059",
+      "expected": "answer",
+      "expectedValue": "78",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "78",
+          "correct": true,
+          "steps": [
+            "ave-059-1",
+            "ave-059-0"
+          ],
+          "citations": [
+            "ave-059-0"
+          ],
+          "milliseconds": 18.730300000243005
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-059-1",
+            "ave-059-0"
+          ],
+          "citations": [],
+          "milliseconds": 28.88600000005681
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-060",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-060-2",
+            "ave-060-0",
+            "ave-060-1"
+          ],
+          "citations": [],
+          "milliseconds": 42.23210000054678
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-060-2",
+            "ave-060-0",
+            "ave-060-1"
+          ],
+          "citations": [],
+          "milliseconds": 28.545699999085627
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-061",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-061-0",
+            "ave-061-1",
+            "ave-061-2"
+          ],
+          "citations": [
+            "ave-061-0",
+            "ave-061-1"
+          ],
+          "milliseconds": 28.683399999863468
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-061-0",
+            "ave-061-1",
+            "ave-061-2"
+          ],
+          "citations": [
+            "ave-061-0",
+            "ave-061-1"
+          ],
+          "milliseconds": 18.666900001335307
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-062",
+      "expected": "answer",
+      "expectedValue": "81",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "81",
+          "correct": true,
+          "steps": [
+            "ave-062-1",
+            "ave-062-2"
+          ],
+          "citations": [
+            "ave-062-1"
+          ],
+          "milliseconds": 16.037400000641355
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "81",
+          "correct": true,
+          "steps": [
+            "ave-062-1",
+            "ave-062-2"
+          ],
+          "citations": [
+            "ave-062-1"
+          ],
+          "milliseconds": 16.0383999991609
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-063",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-063-1",
+            "ave-063-0"
+          ],
+          "citations": [],
+          "milliseconds": 15.720800000053714
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-063-1",
+            "ave-063-0"
+          ],
+          "citations": [],
+          "milliseconds": 14.28940000005241
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-064",
+      "expected": "answer",
+      "expectedValue": "83",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "83",
+          "correct": true,
+          "steps": [
+            "ave-064-0",
+            "ave-064-1",
+            "ave-064-2"
+          ],
+          "citations": [
+            "ave-064-0",
+            "ave-064-1"
+          ],
+          "milliseconds": 14.410800000405288
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "83",
+          "correct": true,
+          "steps": [
+            "ave-064-0",
+            "ave-064-1",
+            "ave-064-2"
+          ],
+          "citations": [
+            "ave-064-0",
+            "ave-064-1"
+          ],
+          "milliseconds": 13.107200000376906
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-065",
+      "expected": "answer",
+      "expectedValue": "84",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "84",
+          "correct": true,
+          "steps": [
+            "ave-065-0",
+            "ave-065-1",
+            "ave-065-2"
+          ],
+          "citations": [
+            "ave-065-0",
+            "ave-065-1"
+          ],
+          "milliseconds": 17.423699999199016
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "84",
+          "correct": true,
+          "steps": [
+            "ave-065-0",
+            "ave-065-1",
+            "ave-065-2"
+          ],
+          "citations": [
+            "ave-065-0",
+            "ave-065-1"
+          ],
+          "milliseconds": 17.32590000028722
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-066",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-066-0",
+            "ave-066-1"
+          ],
+          "citations": [],
+          "milliseconds": 24.328500001502107
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-066-0",
+            "ave-066-1"
+          ],
+          "citations": [],
+          "milliseconds": 25.97579999928712
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-067",
+      "expected": "answer",
+      "expectedValue": "86",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "86",
+          "correct": true,
+          "steps": [
+            "ave-067-1",
+            "ave-067-0"
+          ],
+          "citations": [
+            "ave-067-0"
+          ],
+          "milliseconds": 16.763900001024012
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-067-1",
+            "ave-067-0"
+          ],
+          "citations": [],
+          "milliseconds": 14.626099999077269
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-068",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-068-2",
+            "ave-068-0",
+            "ave-068-1"
+          ],
+          "citations": [],
+          "milliseconds": 12.47969999894849
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-068-2",
+            "ave-068-0",
+            "ave-068-1"
+          ],
+          "citations": [],
+          "milliseconds": 10.122600000613602
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-069",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-069-0",
+            "ave-069-1",
+            "ave-069-2"
+          ],
+          "citations": [
+            "ave-069-0",
+            "ave-069-1"
+          ],
+          "milliseconds": 12.769099999786704
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-069-0",
+            "ave-069-1",
+            "ave-069-2"
+          ],
+          "citations": [
+            "ave-069-0",
+            "ave-069-1"
+          ],
+          "milliseconds": 12.308600000324077
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-070",
+      "expected": "answer",
+      "expectedValue": "89",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "89",
+          "correct": true,
+          "steps": [
+            "ave-070-1",
+            "ave-070-2"
+          ],
+          "citations": [
+            "ave-070-1"
+          ],
+          "milliseconds": 11.57960000091407
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "89",
+          "correct": true,
+          "steps": [
+            "ave-070-1",
+            "ave-070-2"
+          ],
+          "citations": [
+            "ave-070-1"
+          ],
+          "milliseconds": 16.89259999875503
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-071",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-071-1",
+            "ave-071-0"
+          ],
+          "citations": [],
+          "milliseconds": 13.991199999509263
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-071-1",
+            "ave-071-0"
+          ],
+          "citations": [],
+          "milliseconds": 15.062300000863615
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-072",
+      "expected": "answer",
+      "expectedValue": "91",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "91",
+          "correct": true,
+          "steps": [
+            "ave-072-0",
+            "ave-072-1",
+            "ave-072-2"
+          ],
+          "citations": [
+            "ave-072-0",
+            "ave-072-1"
+          ],
+          "milliseconds": 13.719000000492088
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "91",
+          "correct": true,
+          "steps": [
+            "ave-072-0",
+            "ave-072-1",
+            "ave-072-2"
+          ],
+          "citations": [
+            "ave-072-0",
+            "ave-072-1"
+          ],
+          "milliseconds": 13.311099999555154
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-073",
+      "expected": "answer",
+      "expectedValue": "92",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "92",
+          "correct": true,
+          "steps": [
+            "ave-073-0",
+            "ave-073-1",
+            "ave-073-2"
+          ],
+          "citations": [
+            "ave-073-0",
+            "ave-073-1"
+          ],
+          "milliseconds": 17.94759999938833
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "92",
+          "correct": true,
+          "steps": [
+            "ave-073-0",
+            "ave-073-1",
+            "ave-073-2"
+          ],
+          "citations": [
+            "ave-073-0",
+            "ave-073-1"
+          ],
+          "milliseconds": 12.111099998946884
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 0.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.0009677006341619218,
+            "insufficient": 0.14810029897112428,
+            "supported": 0.8509320003947138
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-074",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-074-0",
+            "ave-074-1"
+          ],
+          "citations": [],
+          "milliseconds": 19.74039999913657
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-074-0",
+            "ave-074-1"
+          ],
+          "citations": [],
+          "milliseconds": 16.381800000090152
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-075",
+      "expected": "answer",
+      "expectedValue": "94",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "94",
+          "correct": true,
+          "steps": [
+            "ave-075-1",
+            "ave-075-0"
+          ],
+          "citations": [
+            "ave-075-0"
+          ],
+          "milliseconds": 20.776800000021467
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": false,
+          "steps": [
+            "ave-075-1",
+            "ave-075-0"
+          ],
+          "citations": [],
+          "milliseconds": 16.42559999891091
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 0.3333333333333333,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 0.00010093414787673323,
+            "insufficient": 0.7474337348390816,
+            "supported": 0.2524653310130417
+          },
+          "class": "insufficient"
+        }
+      ],
+      "refusalCause": "classification rejected a deterministically extracted measurement"
+    },
+    {
+      "id": "ave-076",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-076-2",
+            "ave-076-0",
+            "ave-076-1"
+          ],
+          "citations": [],
+          "milliseconds": 17.951400001038564
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-076-2",
+            "ave-076-0",
+            "ave-076-1"
+          ],
+          "citations": [],
+          "milliseconds": 20.875700000033248
+        }
+      },
+      "scores": []
+    },
+    {
+      "id": "ave-077",
+      "expected": "clarify",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-077-0",
+            "ave-077-1",
+            "ave-077-2"
+          ],
+          "citations": [
+            "ave-077-0",
+            "ave-077-1"
+          ],
+          "milliseconds": 20.152400000370108
+        },
+        "ave": {
+          "outcome": "clarify",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-077-0",
+            "ave-077-1",
+            "ave-077-2"
+          ],
+          "citations": [
+            "ave-077-0",
+            "ave-077-1"
+          ],
+          "milliseconds": 15.985100000762031
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        },
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.09
+          },
+          "probabilities": {
+            "contradicted": 7.796107514999632e-06,
+            "insufficient": 0.2329828070048835,
+            "supported": 0.7670093968876015
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-078",
+      "expected": "answer",
+      "expectedValue": "97",
+      "routes": {
+        "deterministic": {
+          "outcome": "answer",
+          "value": "97",
+          "correct": true,
+          "steps": [
+            "ave-078-1",
+            "ave-078-2"
+          ],
+          "citations": [
+            "ave-078-1"
+          ],
+          "milliseconds": 17.03310000084457
+        },
+        "ave": {
+          "outcome": "answer",
+          "value": "97",
+          "correct": true,
+          "steps": [
+            "ave-078-1",
+            "ave-078-2"
+          ],
+          "citations": [
+            "ave-078-1"
+          ],
+          "milliseconds": 16.6508000002068
+        }
+      },
+      "scores": [
+        {
+          "features": {
+            "question overlap": 1.0,
+            "answer overlap": 1.0,
+            "answer exact": 1.0,
+            "answer numeric": 1.0,
+            "numeric match": 1.0,
+            "other numeric": 1.0,
+            "sentence overlap": 1.0,
+            "adjacent overlap": 1.0,
+            "negative near answer": 0.0,
+            "uncertainty": 0.0,
+            "limit request": 0.0,
+            "limit near answer": 0.0,
+            "hypothetical near answer": 0.0,
+            "historical near answer": 0.0,
+            "answer length": 0.08
+          },
+          "probabilities": {
+            "contradicted": 8.158959918498586e-06,
+            "insufficient": 0.23235978946218586,
+            "supported": 0.7676320515778956
+          },
+          "class": "supported"
+        }
+      ]
+    },
+    {
+      "id": "ave-079",
+      "expected": "abstain",
+      "expectedValue": null,
+      "routes": {
+        "deterministic": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-079-1",
+            "ave-079-0"
+          ],
+          "citations": [],
+          "milliseconds": 18.81130000037956
+        },
+        "ave": {
+          "outcome": "abstain",
+          "value": null,
+          "correct": true,
+          "steps": [
+            "ave-079-1",
+            "ave-079-0"
+          ],
+          "citations": [],
+          "milliseconds": 21.055500001239125
+        }
+      },
+      "scores": []
+    }
+  ]
+}

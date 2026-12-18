@@ -4,6 +4,8 @@
 
 ACTOVYN is a Windows-first, local AI workspace for documents, meetings, code and screen evidence. It helps you trace answers back to sources, review and approve local actions, and save reusable workflows. Two supervised intent classifiers support research and diagnostics. VYN is the articulated 3D workspace companion.
 
+![ACTOVYN landing page, captured from the running Part 21 application](docs/screenshots/part21-landing.webp)
+
 [Windows quick start](#windows-quick-start) · [Watch the demo](#watch-the-demo) · [Custom ML](#custom-machine-learning) · [Current release candidate](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.2)
 
 ## Watch the demo
@@ -30,13 +32,15 @@ The walkthrough records the running application with synthetic data. After insta
 
 [Full landing page](docs/screenshots/landing-full.webp) · [Mobile landing page](docs/screenshots/landing-mobile.webp)
 
-| Workspace | Approved Action Agent result |
+| Workspace | Action Agent |
 | --- | --- |
-| ![Synthetic ACTOVYN workspace](docs/screenshots/workspace.webp) | ![Completed Action Agent local draft](docs/screenshots/action-agent.webp) |
+| ![Synthetic ACTOVYN workspace](docs/screenshots/part21-workspace.webp) | ![Action Agent in isolated acceptance workspace](docs/screenshots/part21-action-agent.webp) |
 | **Document citation** | **Model Lab** |
-| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![AIR v2 local Model Lab prediction](docs/screenshots/model-lab.webp) |
-| **Saved Artifact Studio revision** | |
-| ![Saved synthetic Artifact Studio revision](docs/screenshots/artifact-studio.webp) | |
+| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![Live AVE Model Lab prediction](docs/screenshots/part21-model-lab.webp) |
+| **MeetingFlow** | **ScreenCoach** |
+| ![MeetingFlow in isolated acceptance workspace](docs/screenshots/part21-meeting-flow.webp) | ![ScreenCoach in isolated acceptance workspace](docs/screenshots/part21-screen-coach.webp) |
+| **Artifact Studio** | |
+| ![Artifact Studio in isolated acceptance workspace](docs/screenshots/part21-artifact-studio.webp) | |
 
 [Capture provenance](docs/screenshots/README.md)
 
@@ -89,6 +93,8 @@ Part 18 trained a separate 566-parameter neural evidence policy from random init
 Part 19 tests compact planning choices. Its tiny-fit adapter reached 11/160 exact on raw generation and 18/160 with constrained decoding, below the threshold for further training or deployment. Part 19 also follows the restricted Part 18 30/30 evidence-or-abstention comparison with a matched, bounded SQLite measurement benchmark. Neural, linear, lexical, deterministic, embedding and hybrid rankers each succeeded on 60/60 synthetic cases with the same verifier, including six clarifications and six abstentions. The new ranker is available for live synthetic scoring in Model Lab. Production uses its existing hybrid routing and approval rules. [Training code, datasets and model cards](ml/part19/README.md) · [Measured results and limitations](docs/development/PART_19_PROGRESS.md) · [Model Lab screenshot](docs/screenshots/part19-model-lab.webp)
 
 Part 20 trains the 307-parameter AVE evidence verifier with SQuAD 2.0-derived claims and authored numeric evidence cases. It reduces false support relative to the linear comparator on the external cohort while increasing incorrect refusals. The improved deterministic reader outperformed the AVE-gated route in actual scoped SQLite execution. AVE stays experimental, with live diagnostic predictions in Model Lab. [Model and dataset cards](ml/part20/README.md) · [Evaluation and costs](docs/development/PART_20_PROGRESS.md) · [AVE Model Lab](docs/screenshots/part20-model-lab.webp)
+
+Part 21 reproduced AVE's ten incorrect refusals and verified six out of seven document formats using a licensed human-authored passage. It fixed a confirmed telephone-number grounding defect. The deterministic research reader remains the stronger observed practical approach, and production hybrid routing retains its existing role. Independent human review, physical microphone and screen-picker acceptance, native toolbar zoom and Narrator remain open. [Current acceptance](docs/development/PART_21_PROGRESS.md) · [Model inventory](docs/final/MODEL_INVENTORY.md) · [Known limitations](docs/final/KNOWN_LIMITATIONS.md)
 
 ## Windows quick start
 

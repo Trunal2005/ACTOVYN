@@ -1,0 +1,13 @@
+{
+  "native_ocr": {
+    "regions": 4,
+    "expected_text_verified": true,
+    "cleared": true
+  },
+  "native_speech": {
+    "segments": 1,
+    "reported_language": "en",
+    "awaits_review": true
+  },
+  "external_requests": []
+}

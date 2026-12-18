@@ -1,0 +1,10 @@
+{
+  "foreignHost": 400,
+  "foreignOrigin": 403,
+  "crossCollectionDocument": 404,
+  "crossCollectionSearch": 404,
+  "exactDraftMatches": true,
+  "runCompleted": true,
+  "consumedApprovals": 3,
+  "duplicateConsumedRunSteps": 0
+}

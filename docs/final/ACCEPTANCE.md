@@ -1,5 +1,9 @@
 # ACTOVYN local release acceptance
 
+## Part 21 current acceptance
+
+The latest acceptance matrix and observed defects are recorded in [Part 21 results](../development/PART_21_PROGRESS.md). The [model inventory](MODEL_INVENTORY.md), [real-world checks](REAL_WORLD_TESTING.md), [performance measurements](PERFORMANCE_REPORT.md), [security review](SECURITY_REVIEW.md) and [known limitations](KNOWN_LIMITATIONS.md) supersede earlier status where relevant. Independent review, physical input and native accessibility remain user action required. The results below are the previous release snapshot.
+
 **Core release ready with explicit manual acceptance pending.** The built UI and API run on a single IPv4 loopback origin. Each verification row defines its measured scope.
 
 | Surface | Status | Observed scope |

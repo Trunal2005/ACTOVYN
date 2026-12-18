@@ -210,3 +210,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [ ] Obtain independent and physical manual acceptance. Keep AVE experimental and defer the optional larger adapter.
 
 [Part 20 evidence](docs/development/PART_20_PROGRESS.md)
+
+## Part 21
+
+- [x] Reproduce AVE refusals and current intent prediction metrics; inventory model provenance.
+- [x] Test public document formats and correct the verified unsupported telephone-number answer, check actual browser flows and export read-back.
+- [x] Reproduce installation in a separate path-with-spaces checkout and measure startup, providers and representative UI behavior.
+- [ ] Complete independent annotations, real-user usability and physical/native acceptance when reviewers and owner can participate.
+
+[Part 21 evidence](docs/development/PART_21_PROGRESS.md)

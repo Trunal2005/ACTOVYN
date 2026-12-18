@@ -1,6 +1,6 @@
 # Installation
 
-ACTOVYN primarily targets Windows x64. The publication workstation used Windows 11, PowerShell 7.4 or later, Python 3.13.5 x64, Node 26.13.1 and npm 11.20.0. Vite 7 requires a supported Node version, including Node 22.12 and later in the 22.x line. Use a current free Git for Windows installation. See the [quick start](../README.md#run-on-windows) and [Vite prerequisites](https://vite.dev/guide/#scaffolding-your-first-vite-project).
+ACTOVYN primarily targets Windows x64. The publication workstation used Windows 11, PowerShell 7.4 or later, Python 3.13.5 x64, Node 26.13.1 and npm 11.20.0. Vite 7 requires a supported Node version, including Node 22.12 and later in the 22.x line. Use a current free Git for Windows installation. See the [quick start](../README.md#windows-quick-start) and [Vite prerequisites](https://vite.dev/guide/#scaffolding-your-first-vite-project).
 
 The frontend npm lock resolves the browser packages. The Python environment uses the pinned requirements lock, including packages used by local testing. The fonts and offline API docs assets are included. Provisioning installs into the checkout's virtual environment and local npm directory.
 

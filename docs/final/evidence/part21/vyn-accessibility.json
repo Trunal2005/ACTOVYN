@@ -1,0 +1,16 @@
+{
+  "canvasCount": 1,
+  "rafSamples": 60,
+  "medianFrameIntervalMs": 16.59999999999991,
+  "p95FrameIntervalMs": 16.800000000000182,
+  "contrast": {
+    "foreground": "rgb(242, 245, 250)",
+    "background": "rgb(21, 26, 34)",
+    "ratio": 15.977518548491739
+  },
+  "focus": {
+    "active": true,
+    "focusVisible": true,
+    "outline": "solid"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "pdf": {
+    "seconds": 0.7259056000038981,
+    "bytes": 12606,
+    "digestVerified": true,
+    "invoiceText": true
+  },
+  "xlsx": {
+    "seconds": 0.6959350999968592,
+    "bytes": 6197,
+    "digestVerified": true,
+    "invoiceText": true
+  },
+  "approvedRun": "06de1c1411684b98b5a1e304df131ea3",
+  "draftContentMatched": true
+}

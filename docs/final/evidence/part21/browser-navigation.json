@@ -1,0 +1,108 @@
+{
+  "routes": {
+    "landing": {
+      "navigateMs": 1646.3590000003023,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "workspace": {
+      "navigateMs": 1034.880900000644,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "action-agent": {
+      "navigateMs": 925.236600000062,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "meeting-flow": {
+      "navigateMs": 380.96519999999146,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "screen-coach": {
+      "navigateMs": 343.35319999991043,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "artifact-studio": {
+      "navigateMs": 453.35659999909694,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "model-lab": {
+      "navigateMs": 416.7116000007809,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "documents": {
+      "navigateMs": 468.8447999997152,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "architecture": {
+      "navigateMs": 773.9928999999393,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    },
+    "demo": {
+      "navigateMs": 470.9712000003492,
+      "widths": {
+        "768": 768,
+        "390": 390,
+        "320": 320
+      },
+      "reflowPass": true
+    }
+  },
+  "focusInDialog": true,
+  "escapeDismisses": true,
+  "liveAve": {
+    "prediction": "supported",
+    "scores": {
+      "contradicted": 1.211071049020966e-06,
+      "insufficient": 0.49727240792251864,
+      "supported": 0.5027263810064324
+    },
+    "deterministic": "supported",
+    "activation": "research only"
+  },
+  "externalRequests": [],
+  "pageErrors": []
+}

@@ -1,0 +1,11 @@
+{
+  "warmStartSeconds": 9.4599214,
+  "coldStartSeconds": 17.0342235,
+  "shutdown": "passed",
+  "backupRestore": "passed",
+  "demo": {
+    "product": "ACTOVYN",
+    "frontend": "production",
+    "synthetic_demo": true
+  }
+}

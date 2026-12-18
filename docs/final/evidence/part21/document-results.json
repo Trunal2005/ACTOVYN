@@ -1,0 +1,92 @@
+{
+  "source": "SQuAD v2.0 dev, Normans",
+  "questionId": "56ddde6b9a695914005b9628",
+  "rows": [
+    {
+      "format": "article-scan.pdf",
+      "sourceSha256": "052b3f8cda25b71f2e90356c43bebf7a7050685f288599a8f44f28eadad50d37",
+      "indexSeconds": 4.213908499999889,
+      "chunks": 10,
+      "searchResponded": true,
+      "answerStatus": "insufficient_evidence",
+      "answerSeconds": 10.36762379999891,
+      "goldSpanInAnswer": false,
+      "citationCount": 0,
+      "citationIdentityVerified": false
+    },
+    {
+      "format": "article.csv",
+      "sourceSha256": "097c4b609a2b885e4f1be89fe2fc4b1efa43cf69815c1a399a52000cf830ee84",
+      "indexSeconds": 5.637182999998913,
+      "chunks": 1,
+      "searchResponded": true,
+      "answerStatus": "answered",
+      "answerSeconds": 7.931104099998265,
+      "goldSpanInAnswer": true,
+      "citationCount": 1,
+      "citationIdentityVerified": true
+    },
+    {
+      "format": "article.docx",
+      "sourceSha256": "b6cc1c2f73449bcc1176da1ea892a40006beb1322ea9381682e2b3f02cbc5e26",
+      "indexSeconds": 0.8621679000007134,
+      "chunks": 1,
+      "searchResponded": true,
+      "answerStatus": "answered",
+      "answerSeconds": 10.51358110000001,
+      "goldSpanInAnswer": true,
+      "citationCount": 1,
+      "citationIdentityVerified": true
+    },
+    {
+      "format": "article.md",
+      "sourceSha256": "b68cd45ee942d5740f0b96e4ed432a99a6b61a7f4201d801f645d770ae6ebefd",
+      "indexSeconds": 1.1018438000010065,
+      "chunks": 1,
+      "searchResponded": true,
+      "answerStatus": "answered",
+      "answerSeconds": 9.753347899999426,
+      "goldSpanInAnswer": true,
+      "citationCount": 1,
+      "citationIdentityVerified": true
+    },
+    {
+      "format": "article.pdf",
+      "sourceSha256": "60c6bfe2f90252d1bad390ca6872a34ca56ddef690a55825d0efad6c81829988",
+      "indexSeconds": 1.6417067000002135,
+      "chunks": 1,
+      "searchResponded": true,
+      "answerStatus": "answered",
+      "answerSeconds": 7.857210000000123,
+      "goldSpanInAnswer": true,
+      "citationCount": 1,
+      "citationIdentityVerified": true
+    },
+    {
+      "format": "article.txt",
+      "sourceSha256": "dd5c8526091ce0e937a062da23833808b4e54d9ce41cdc101173265b6a718bbd",
+      "indexSeconds": 1.0610379000008834,
+      "chunks": 1,
+      "searchResponded": true,
+      "answerStatus": "answered",
+      "answerSeconds": 10.286182499999995,
+      "goldSpanInAnswer": true,
+      "citationCount": 1,
+      "citationIdentityVerified": true
+    },
+    {
+      "format": "article.xlsx",
+      "sourceSha256": "e4dc40ae067cae459eba2b0229ab4db744e569f2925284972328faf1e2af4820",
+      "indexSeconds": 1.2548155000004044,
+      "chunks": 2,
+      "searchResponded": true,
+      "answerStatus": "answered",
+      "answerSeconds": 10.57492860000093,
+      "goldSpanInAnswer": true,
+      "citationCount": 1,
+      "citationIdentityVerified": true
+    }
+  ],
+  "unanswerableStatus": "answered",
+  "unanswerableCitations": 1
+}

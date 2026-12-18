@@ -1,0 +1,17 @@
+{
+  "setupSeconds": 158.9406286,
+  "telephoneBefore": {
+    "observedStatus": "answered",
+    "citations": 1,
+    "defect": "historical allegiance sentence selected despite requested contact value"
+  },
+  "telephoneAfter": {
+    "negativeStatus": "insufficient_evidence",
+    "negativeCitations": 0,
+    "positiveStatus": "answered",
+    "positiveCorrect": true
+  },
+  "reviewers": 0,
+  "physicalChecks": "USER ACTION REQUIRED",
+  "newModelCount": 0
+}

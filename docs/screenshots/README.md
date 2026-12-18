@@ -5,3 +5,5 @@ The landing images show ACTOVYN's built localhost application in clean Chromium 
 Feature screenshots use only the isolated synthetic workspace. The selected actions, sourced citations, model predictions and artifact revisions originate in the running ACTOVYN application. The browser screenshot buffers were encoded to WebP without resizing. The gallery can be reproduced with frontend/tests/capture_showcase.py and a synthetic receipt. [Playwright screenshots](https://playwright.dev/python/docs/screenshots)
 
 [Part 15 document citation](demo-citation.webp) is a frame from the narrated showcase.
+
+Part 21 captures `part21-landing.webp` and the workspace, Action Agent, MeetingFlow, ScreenCoach, Artifact Studio and Model Lab screenshots from the actual built application using a disposable local acceptance store. The Model Lab screenshot includes a fresh AVE prediction. The original product gallery remains available in the repository history. The browser capture script is `frontend/tests/part_21_acceptance.py`.

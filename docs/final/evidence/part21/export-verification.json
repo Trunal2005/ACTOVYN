@@ -1,0 +1,91 @@
+{
+  "exports": [
+    {
+      "format": "pdf",
+      "structure": {
+        "pages": 1
+      },
+      "structural_validation": "PASSED",
+      "content_validation": "PASSED",
+      "visual_validation": "First page rendered locally and captured in Chromium"
+    },
+    {
+      "format": "docx",
+      "structure": {
+        "paragraphs": 5,
+        "tables": 1
+      },
+      "structural_validation": "PASSED",
+      "content_validation": "PASSED",
+      "visual_validation": "NOT RUN"
+    },
+    {
+      "format": "pptx",
+      "structure": {
+        "slides": 4,
+        "editable_text_objects": 6
+      },
+      "structural_validation": "PASSED",
+      "content_validation": "PASSED",
+      "visual_validation": "NOT RUN"
+    },
+    {
+      "format": "xlsx",
+      "structure": {
+        "sheets": [
+          "Overview",
+          "01 release-notes.txt",
+          "Source evidence"
+        ],
+        "populated_cells": 10,
+        "formulas": 0
+      },
+      "structural_validation": "PASSED",
+      "content_validation": "PASSED",
+      "visual_validation": "NOT RUN"
+    },
+    {
+      "format": "md",
+      "structure": {
+        "encoding": "UTF-8",
+        "lines": 13
+      },
+      "structural_validation": "PASSED",
+      "content_validation": "PASSED",
+      "visual_validation": "NOT RUN"
+    },
+    {
+      "format": "txt",
+      "structure": {
+        "encoding": "UTF-8",
+        "lines": 12
+      },
+      "structural_validation": "PASSED",
+      "content_validation": "PASSED",
+      "visual_validation": "NOT RUN"
+    }
+  ],
+  "nativeOffice": [
+    {
+      "app": "excel",
+      "pdfPages": 3,
+      "titlePresent": true,
+      "expectedTextPresent": true,
+      "bytes": 181441
+    },
+    {
+      "app": "powerpoint",
+      "pdfPages": 4,
+      "titlePresent": true,
+      "expectedTextPresent": true,
+      "bytes": 176114
+    },
+    {
+      "app": "word",
+      "pdfPages": 1,
+      "titlePresent": true,
+      "expectedTextPresent": true,
+      "bytes": 219025
+    }
+  ]
+}
