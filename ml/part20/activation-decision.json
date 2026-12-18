@@ -1,0 +1,7 @@
+{
+  "hybridProductionDefault": true,
+  "ave": "research only",
+  "reason": "80/80 deterministic versus 70/80 learned-gated task completion and false support on external cases",
+  "newAdapter": "deferred",
+  "independentReview": "pending"
+}

@@ -1,0 +1,3267 @@
+{
+  "methods": {
+    "part19": {
+      "cases": 80,
+      "correct": 40,
+      "multiHopCorrect": 10,
+      "multiHopCases": 30,
+      "falseSupport": 0,
+      "incorrectRefusal": 30,
+      "rows": [
+        {
+          "id": "ave-000",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.037699999884353,
+          "hop": true
+        },
+        {
+          "id": "ave-001",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.157399999821791,
+          "hop": true
+        },
+        {
+          "id": "ave-002",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.71259999985341,
+          "hop": true
+        },
+        {
+          "id": "ave-003",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.6397000013676,
+          "hop": false
+        },
+        {
+          "id": "ave-004",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-004-0",
+            "ave-004-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.212900000216905,
+          "hop": false
+        },
+        {
+          "id": "ave-005",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-005-0",
+            "ave-005-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.282599999802187,
+          "hop": false
+        },
+        {
+          "id": "ave-006",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "25",
+          "citations": [
+            "ave-006-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.951499999762746,
+          "hop": false
+        },
+        {
+          "id": "ave-007",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.388699999864912,
+          "hop": false
+        },
+        {
+          "id": "ave-008",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.905899999968824,
+          "hop": true
+        },
+        {
+          "id": "ave-009",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.760700000289944,
+          "hop": true
+        },
+        {
+          "id": "ave-010",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.898699999714154,
+          "hop": true
+        },
+        {
+          "id": "ave-011",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.650600000692066,
+          "hop": false
+        },
+        {
+          "id": "ave-012",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-012-0",
+            "ave-012-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.861000000251806,
+          "hop": false
+        },
+        {
+          "id": "ave-013",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-013-0",
+            "ave-013-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.218900000632857,
+          "hop": false
+        },
+        {
+          "id": "ave-014",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "33",
+          "citations": [
+            "ave-014-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.280800000851741,
+          "hop": false
+        },
+        {
+          "id": "ave-015",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.240999999543419,
+          "hop": false
+        },
+        {
+          "id": "ave-016",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.87239999974554,
+          "hop": true
+        },
+        {
+          "id": "ave-017",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.988599998498103,
+          "hop": true
+        },
+        {
+          "id": "ave-018",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.437899999989895,
+          "hop": true
+        },
+        {
+          "id": "ave-019",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.013799999593175,
+          "hop": false
+        },
+        {
+          "id": "ave-020",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-020-0",
+            "ave-020-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 18.996799999513314,
+          "hop": false
+        },
+        {
+          "id": "ave-021",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-021-0",
+            "ave-021-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.421200000157114,
+          "hop": false
+        },
+        {
+          "id": "ave-022",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "41",
+          "citations": [
+            "ave-022-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.942899999965448,
+          "hop": false
+        },
+        {
+          "id": "ave-023",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.582799999203417,
+          "hop": false
+        },
+        {
+          "id": "ave-024",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.791599999109167,
+          "hop": true
+        },
+        {
+          "id": "ave-025",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.028399999602698,
+          "hop": true
+        },
+        {
+          "id": "ave-026",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.85600000017439,
+          "hop": true
+        },
+        {
+          "id": "ave-027",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.684800000992254,
+          "hop": false
+        },
+        {
+          "id": "ave-028",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-028-0",
+            "ave-028-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.795499999905587,
+          "hop": false
+        },
+        {
+          "id": "ave-029",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-029-0",
+            "ave-029-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.20459999886225,
+          "hop": false
+        },
+        {
+          "id": "ave-030",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "49",
+          "citations": [
+            "ave-030-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.184099999198224,
+          "hop": false
+        },
+        {
+          "id": "ave-031",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.861399999659625,
+          "hop": false
+        },
+        {
+          "id": "ave-032",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.859100000336184,
+          "hop": true
+        },
+        {
+          "id": "ave-033",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.117800000240095,
+          "hop": true
+        },
+        {
+          "id": "ave-034",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.643099999972037,
+          "hop": true
+        },
+        {
+          "id": "ave-035",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.269099998869933,
+          "hop": false
+        },
+        {
+          "id": "ave-036",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-036-0",
+            "ave-036-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.887899999739602,
+          "hop": false
+        },
+        {
+          "id": "ave-037",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-037-0",
+            "ave-037-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.230100000218954,
+          "hop": false
+        },
+        {
+          "id": "ave-038",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "57",
+          "citations": [
+            "ave-038-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.206300000892952,
+          "hop": false
+        },
+        {
+          "id": "ave-039",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.755499999097083,
+          "hop": false
+        },
+        {
+          "id": "ave-040",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.888699999966775,
+          "hop": true
+        },
+        {
+          "id": "ave-041",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.7561000000278,
+          "hop": true
+        },
+        {
+          "id": "ave-042",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.224200000768178,
+          "hop": true
+        },
+        {
+          "id": "ave-043",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.417099999656784,
+          "hop": false
+        },
+        {
+          "id": "ave-044",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-044-0",
+            "ave-044-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.836000000679633,
+          "hop": false
+        },
+        {
+          "id": "ave-045",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-045-0",
+            "ave-045-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.9959000013332115,
+          "hop": false
+        },
+        {
+          "id": "ave-046",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "65",
+          "citations": [
+            "ave-046-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.73039999876346,
+          "hop": false
+        },
+        {
+          "id": "ave-047",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.9389000002265675,
+          "hop": false
+        },
+        {
+          "id": "ave-048",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.98099999903934,
+          "hop": true
+        },
+        {
+          "id": "ave-049",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.446800000456278,
+          "hop": true
+        },
+        {
+          "id": "ave-050",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.509799999956158,
+          "hop": true
+        },
+        {
+          "id": "ave-051",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 6.846899999800371,
+          "hop": false
+        },
+        {
+          "id": "ave-052",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-052-0",
+            "ave-052-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.80210000104853,
+          "hop": false
+        },
+        {
+          "id": "ave-053",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-053-0",
+            "ave-053-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.326300001295749,
+          "hop": false
+        },
+        {
+          "id": "ave-054",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "73",
+          "citations": [
+            "ave-054-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.828700000070967,
+          "hop": false
+        },
+        {
+          "id": "ave-055",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.845999998811749,
+          "hop": false
+        },
+        {
+          "id": "ave-056",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 14.967899998737266,
+          "hop": true
+        },
+        {
+          "id": "ave-057",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 11.72740000038175,
+          "hop": true
+        },
+        {
+          "id": "ave-058",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 16.438399999969988,
+          "hop": true
+        },
+        {
+          "id": "ave-059",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.301300000515766,
+          "hop": false
+        },
+        {
+          "id": "ave-060",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-060-0",
+            "ave-060-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.312500000101863,
+          "hop": false
+        },
+        {
+          "id": "ave-061",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-061-0",
+            "ave-061-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.741800000076182,
+          "hop": false
+        },
+        {
+          "id": "ave-062",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "81",
+          "citations": [
+            "ave-062-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.668800000828924,
+          "hop": false
+        },
+        {
+          "id": "ave-063",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.589799999754177,
+          "hop": false
+        },
+        {
+          "id": "ave-064",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.618199999342323,
+          "hop": true
+        },
+        {
+          "id": "ave-065",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.25939999979164,
+          "hop": true
+        },
+        {
+          "id": "ave-066",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.036999999603722,
+          "hop": true
+        },
+        {
+          "id": "ave-067",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.169999998950516,
+          "hop": false
+        },
+        {
+          "id": "ave-068",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-068-0",
+            "ave-068-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.018200000355137,
+          "hop": false
+        },
+        {
+          "id": "ave-069",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-069-0",
+            "ave-069-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.856799999193754,
+          "hop": false
+        },
+        {
+          "id": "ave-070",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "89",
+          "citations": [
+            "ave-070-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.623600000442821,
+          "hop": false
+        },
+        {
+          "id": "ave-071",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.870999999795458,
+          "hop": false
+        },
+        {
+          "id": "ave-072",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.612100000391365,
+          "hop": true
+        },
+        {
+          "id": "ave-073",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.903699999587843,
+          "hop": true
+        },
+        {
+          "id": "ave-074",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 7.334200001423596,
+          "hop": true
+        },
+        {
+          "id": "ave-075",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.92860000001383,
+          "hop": false
+        },
+        {
+          "id": "ave-076",
+          "correct": false,
+          "expected": "abstain",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-076-0",
+            "ave-076-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.808100001668208,
+          "hop": false
+        },
+        {
+          "id": "ave-077",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-077-0",
+            "ave-077-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.25280000026396,
+          "hop": false
+        },
+        {
+          "id": "ave-078",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "97",
+          "citations": [
+            "ave-078-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.951400001024012,
+          "hop": false
+        },
+        {
+          "id": "ave-079",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 7.317200001125457,
+          "hop": false
+        }
+      ]
+    },
+    "improved": {
+      "cases": 80,
+      "correct": 80,
+      "multiHopCorrect": 30,
+      "multiHopCases": 30,
+      "falseSupport": 0,
+      "incorrectRefusal": 0,
+      "rows": [
+        {
+          "id": "ave-000",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "19",
+          "citations": [
+            "ave-000-0",
+            "ave-000-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.590699999738717,
+          "hop": true
+        },
+        {
+          "id": "ave-001",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "20",
+          "citations": [
+            "ave-001-0",
+            "ave-001-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.870100000829552,
+          "hop": true
+        },
+        {
+          "id": "ave-002",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.559099999227328,
+          "hop": true
+        },
+        {
+          "id": "ave-003",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "22",
+          "citations": [
+            "ave-003-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.526299998673494,
+          "hop": false
+        },
+        {
+          "id": "ave-004",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.805100000448874,
+          "hop": false
+        },
+        {
+          "id": "ave-005",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-005-0",
+            "ave-005-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.458900000026915,
+          "hop": false
+        },
+        {
+          "id": "ave-006",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "25",
+          "citations": [
+            "ave-006-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.614200000010896,
+          "hop": false
+        },
+        {
+          "id": "ave-007",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.392799998749979,
+          "hop": false
+        },
+        {
+          "id": "ave-008",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "27",
+          "citations": [
+            "ave-008-0",
+            "ave-008-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.26890000118874,
+          "hop": true
+        },
+        {
+          "id": "ave-009",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "28",
+          "citations": [
+            "ave-009-0",
+            "ave-009-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.177499998462736,
+          "hop": true
+        },
+        {
+          "id": "ave-010",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.115599999859114,
+          "hop": true
+        },
+        {
+          "id": "ave-011",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "30",
+          "citations": [
+            "ave-011-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.752499999900465,
+          "hop": false
+        },
+        {
+          "id": "ave-012",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.91830000000482,
+          "hop": false
+        },
+        {
+          "id": "ave-013",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-013-0",
+            "ave-013-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.734800000136602,
+          "hop": false
+        },
+        {
+          "id": "ave-014",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "33",
+          "citations": [
+            "ave-014-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.93689999995695,
+          "hop": false
+        },
+        {
+          "id": "ave-015",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.743000000322354,
+          "hop": false
+        },
+        {
+          "id": "ave-016",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "35",
+          "citations": [
+            "ave-016-0",
+            "ave-016-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.862199998678989,
+          "hop": true
+        },
+        {
+          "id": "ave-017",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "36",
+          "citations": [
+            "ave-017-0",
+            "ave-017-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.702500001367298,
+          "hop": true
+        },
+        {
+          "id": "ave-018",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.289800000260584,
+          "hop": true
+        },
+        {
+          "id": "ave-019",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "38",
+          "citations": [
+            "ave-019-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.042699999758042,
+          "hop": false
+        },
+        {
+          "id": "ave-020",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.975999999165651,
+          "hop": false
+        },
+        {
+          "id": "ave-021",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-021-0",
+            "ave-021-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.50360000024375,
+          "hop": false
+        },
+        {
+          "id": "ave-022",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "41",
+          "citations": [
+            "ave-022-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.062400000402704,
+          "hop": false
+        },
+        {
+          "id": "ave-023",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.347500001240405,
+          "hop": false
+        },
+        {
+          "id": "ave-024",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "43",
+          "citations": [
+            "ave-024-0",
+            "ave-024-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.81599999977334,
+          "hop": true
+        },
+        {
+          "id": "ave-025",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "44",
+          "citations": [
+            "ave-025-0",
+            "ave-025-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.570199999870965,
+          "hop": true
+        },
+        {
+          "id": "ave-026",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.644499999922118,
+          "hop": true
+        },
+        {
+          "id": "ave-027",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "46",
+          "citations": [
+            "ave-027-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.824200000162818,
+          "hop": false
+        },
+        {
+          "id": "ave-028",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.31510000009439,
+          "hop": false
+        },
+        {
+          "id": "ave-029",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-029-0",
+            "ave-029-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.545000001002336,
+          "hop": false
+        },
+        {
+          "id": "ave-030",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "49",
+          "citations": [
+            "ave-030-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 11.986900000920286,
+          "hop": false
+        },
+        {
+          "id": "ave-031",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.236699999746634,
+          "hop": false
+        },
+        {
+          "id": "ave-032",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "51",
+          "citations": [
+            "ave-032-0",
+            "ave-032-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.083400000439724,
+          "hop": true
+        },
+        {
+          "id": "ave-033",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "52",
+          "citations": [
+            "ave-033-0",
+            "ave-033-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.106899999300367,
+          "hop": true
+        },
+        {
+          "id": "ave-034",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.315499999502208,
+          "hop": true
+        },
+        {
+          "id": "ave-035",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "54",
+          "citations": [
+            "ave-035-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.912900001130765,
+          "hop": false
+        },
+        {
+          "id": "ave-036",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.379900000567432,
+          "hop": false
+        },
+        {
+          "id": "ave-037",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-037-0",
+            "ave-037-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.079500001462293,
+          "hop": false
+        },
+        {
+          "id": "ave-038",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "57",
+          "citations": [
+            "ave-038-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.56419999965874,
+          "hop": false
+        },
+        {
+          "id": "ave-039",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.59390000005078,
+          "hop": false
+        },
+        {
+          "id": "ave-040",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "59",
+          "citations": [
+            "ave-040-0",
+            "ave-040-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.455300000103307,
+          "hop": true
+        },
+        {
+          "id": "ave-041",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "60",
+          "citations": [
+            "ave-041-0",
+            "ave-041-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.292700000718469,
+          "hop": true
+        },
+        {
+          "id": "ave-042",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.28899999942223,
+          "hop": true
+        },
+        {
+          "id": "ave-043",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "62",
+          "citations": [
+            "ave-043-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.369200000946876,
+          "hop": false
+        },
+        {
+          "id": "ave-044",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.583400000134134,
+          "hop": false
+        },
+        {
+          "id": "ave-045",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-045-0",
+            "ave-045-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.30049999988114,
+          "hop": false
+        },
+        {
+          "id": "ave-046",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "65",
+          "citations": [
+            "ave-046-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.732699998494354,
+          "hop": false
+        },
+        {
+          "id": "ave-047",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.063899998887791,
+          "hop": false
+        },
+        {
+          "id": "ave-048",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "67",
+          "citations": [
+            "ave-048-0",
+            "ave-048-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.283800000252086,
+          "hop": true
+        },
+        {
+          "id": "ave-049",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "68",
+          "citations": [
+            "ave-049-0",
+            "ave-049-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.059199999886914,
+          "hop": true
+        },
+        {
+          "id": "ave-050",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.060400001544622,
+          "hop": true
+        },
+        {
+          "id": "ave-051",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "70",
+          "citations": [
+            "ave-051-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 20.514100000582403,
+          "hop": false
+        },
+        {
+          "id": "ave-052",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.401699999216362,
+          "hop": false
+        },
+        {
+          "id": "ave-053",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-053-0",
+            "ave-053-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.99910000084492,
+          "hop": false
+        },
+        {
+          "id": "ave-054",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "73",
+          "citations": [
+            "ave-054-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.23439999880793,
+          "hop": false
+        },
+        {
+          "id": "ave-055",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.410799999386654,
+          "hop": false
+        },
+        {
+          "id": "ave-056",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "75",
+          "citations": [
+            "ave-056-0",
+            "ave-056-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 14.07660000040778,
+          "hop": true
+        },
+        {
+          "id": "ave-057",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "76",
+          "citations": [
+            "ave-057-0",
+            "ave-057-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 12.613900000360445,
+          "hop": true
+        },
+        {
+          "id": "ave-058",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 14.527199999065488,
+          "hop": true
+        },
+        {
+          "id": "ave-059",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "78",
+          "citations": [
+            "ave-059-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.732700000313343,
+          "hop": false
+        },
+        {
+          "id": "ave-060",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 12.243199998920318,
+          "hop": false
+        },
+        {
+          "id": "ave-061",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-061-0",
+            "ave-061-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.69409999945492,
+          "hop": false
+        },
+        {
+          "id": "ave-062",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "81",
+          "citations": [
+            "ave-062-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.154399998806184,
+          "hop": false
+        },
+        {
+          "id": "ave-063",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.233099999415572,
+          "hop": false
+        },
+        {
+          "id": "ave-064",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "83",
+          "citations": [
+            "ave-064-0",
+            "ave-064-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.4067999998515,
+          "hop": true
+        },
+        {
+          "id": "ave-065",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "84",
+          "citations": [
+            "ave-065-0",
+            "ave-065-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.3214000009757,
+          "hop": true
+        },
+        {
+          "id": "ave-066",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.631699999066768,
+          "hop": true
+        },
+        {
+          "id": "ave-067",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "86",
+          "citations": [
+            "ave-067-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.401699999420089,
+          "hop": false
+        },
+        {
+          "id": "ave-068",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.69310000052792,
+          "hop": false
+        },
+        {
+          "id": "ave-069",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-069-0",
+            "ave-069-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 12.36820000121952,
+          "hop": false
+        },
+        {
+          "id": "ave-070",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "89",
+          "citations": [
+            "ave-070-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.817000000111875,
+          "hop": false
+        },
+        {
+          "id": "ave-071",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.029200000441051,
+          "hop": false
+        },
+        {
+          "id": "ave-072",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "91",
+          "citations": [
+            "ave-072-0",
+            "ave-072-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.46649999989313,
+          "hop": true
+        },
+        {
+          "id": "ave-073",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "92",
+          "citations": [
+            "ave-073-0",
+            "ave-073-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 11.249600000155624,
+          "hop": true
+        },
+        {
+          "id": "ave-074",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.411700000986457,
+          "hop": true
+        },
+        {
+          "id": "ave-075",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "94",
+          "citations": [
+            "ave-075-0"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.28340000064054,
+          "hop": false
+        },
+        {
+          "id": "ave-076",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 11.358899999322603,
+          "hop": false
+        },
+        {
+          "id": "ave-077",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-077-0",
+            "ave-077-1"
+          ],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.348300000056042,
+          "hop": false
+        },
+        {
+          "id": "ave-078",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "97",
+          "citations": [
+            "ave-078-1"
+          ],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.43610000103945,
+          "hop": false
+        },
+        {
+          "id": "ave-079",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 14.795600000070408,
+          "hop": false
+        }
+      ]
+    },
+    "ave": {
+      "cases": 80,
+      "correct": 70,
+      "multiHopCorrect": 30,
+      "multiHopCases": 30,
+      "falseSupport": 0,
+      "incorrectRefusal": 10,
+      "rows": [
+        {
+          "id": "ave-000",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "19",
+          "citations": [
+            "ave-000-0",
+            "ave-000-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.645600001022103,
+          "hop": true
+        },
+        {
+          "id": "ave-001",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "20",
+          "citations": [
+            "ave-001-0",
+            "ave-001-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.635399999751826,
+          "hop": true
+        },
+        {
+          "id": "ave-002",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.477599998921505,
+          "hop": true
+        },
+        {
+          "id": "ave-003",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.350299998914124,
+          "hop": false
+        },
+        {
+          "id": "ave-004",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.660900000904803,
+          "hop": false
+        },
+        {
+          "id": "ave-005",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-005-0",
+            "ave-005-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 11.346299999786424,
+          "hop": false
+        },
+        {
+          "id": "ave-006",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "25",
+          "citations": [
+            "ave-006-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 8.993600000394508,
+          "hop": false
+        },
+        {
+          "id": "ave-007",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.646700000303099,
+          "hop": false
+        },
+        {
+          "id": "ave-008",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "27",
+          "citations": [
+            "ave-008-0",
+            "ave-008-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.516599999187747,
+          "hop": true
+        },
+        {
+          "id": "ave-009",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "28",
+          "citations": [
+            "ave-009-0",
+            "ave-009-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 8.60839999950258,
+          "hop": true
+        },
+        {
+          "id": "ave-010",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.223999999652733,
+          "hop": true
+        },
+        {
+          "id": "ave-011",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 10.340400000131922,
+          "hop": false
+        },
+        {
+          "id": "ave-012",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 8.748500000365311,
+          "hop": false
+        },
+        {
+          "id": "ave-013",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-013-0",
+            "ave-013-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 11.187499998413841,
+          "hop": false
+        },
+        {
+          "id": "ave-014",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "33",
+          "citations": [
+            "ave-014-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 10.144600000785431,
+          "hop": false
+        },
+        {
+          "id": "ave-015",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.351700000479468,
+          "hop": false
+        },
+        {
+          "id": "ave-016",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "35",
+          "citations": [
+            "ave-016-0",
+            "ave-016-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.20380000025034,
+          "hop": true
+        },
+        {
+          "id": "ave-017",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "36",
+          "citations": [
+            "ave-017-0",
+            "ave-017-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.934600000633509,
+          "hop": true
+        },
+        {
+          "id": "ave-018",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.964700000433368,
+          "hop": true
+        },
+        {
+          "id": "ave-019",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.820900000704569,
+          "hop": false
+        },
+        {
+          "id": "ave-020",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.294800000338,
+          "hop": false
+        },
+        {
+          "id": "ave-021",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-021-0",
+            "ave-021-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 9.819100001550396,
+          "hop": false
+        },
+        {
+          "id": "ave-022",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "41",
+          "citations": [
+            "ave-022-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.505399999397923,
+          "hop": false
+        },
+        {
+          "id": "ave-023",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.6423000011564,
+          "hop": false
+        },
+        {
+          "id": "ave-024",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "43",
+          "citations": [
+            "ave-024-0",
+            "ave-024-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.662500000558794,
+          "hop": true
+        },
+        {
+          "id": "ave-025",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "44",
+          "citations": [
+            "ave-025-0",
+            "ave-025-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.140300000581192,
+          "hop": true
+        },
+        {
+          "id": "ave-026",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.612700001322082,
+          "hop": true
+        },
+        {
+          "id": "ave-027",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.253199999875505,
+          "hop": false
+        },
+        {
+          "id": "ave-028",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.683300000891904,
+          "hop": false
+        },
+        {
+          "id": "ave-029",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-029-0",
+            "ave-029-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 10.808999999426305,
+          "hop": false
+        },
+        {
+          "id": "ave-030",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "49",
+          "citations": [
+            "ave-030-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 8.962300000348478,
+          "hop": false
+        },
+        {
+          "id": "ave-031",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.666300000390038,
+          "hop": false
+        },
+        {
+          "id": "ave-032",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "51",
+          "citations": [
+            "ave-032-0",
+            "ave-032-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.871899999779998,
+          "hop": true
+        },
+        {
+          "id": "ave-033",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "52",
+          "citations": [
+            "ave-033-0",
+            "ave-033-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 13.921300000220072,
+          "hop": true
+        },
+        {
+          "id": "ave-034",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.888700000170502,
+          "hop": true
+        },
+        {
+          "id": "ave-035",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 12.048399999912363,
+          "hop": false
+        },
+        {
+          "id": "ave-036",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.049300000900985,
+          "hop": false
+        },
+        {
+          "id": "ave-037",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-037-0",
+            "ave-037-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 10.471100000359002,
+          "hop": false
+        },
+        {
+          "id": "ave-038",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "57",
+          "citations": [
+            "ave-038-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.922099998220801,
+          "hop": false
+        },
+        {
+          "id": "ave-039",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.761999999478576,
+          "hop": false
+        },
+        {
+          "id": "ave-040",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "59",
+          "citations": [
+            "ave-040-0",
+            "ave-040-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.652800001276773,
+          "hop": true
+        },
+        {
+          "id": "ave-041",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "60",
+          "citations": [
+            "ave-041-0",
+            "ave-041-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.204199999658158,
+          "hop": true
+        },
+        {
+          "id": "ave-042",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.064599998964695,
+          "hop": true
+        },
+        {
+          "id": "ave-043",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 8.826699999190168,
+          "hop": false
+        },
+        {
+          "id": "ave-044",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.90280000041821,
+          "hop": false
+        },
+        {
+          "id": "ave-045",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-045-0",
+            "ave-045-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 10.530100000323728,
+          "hop": false
+        },
+        {
+          "id": "ave-046",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "65",
+          "citations": [
+            "ave-046-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.292400000049383,
+          "hop": false
+        },
+        {
+          "id": "ave-047",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.966999999756808,
+          "hop": false
+        },
+        {
+          "id": "ave-048",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "67",
+          "citations": [
+            "ave-048-0",
+            "ave-048-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.749799999553943,
+          "hop": true
+        },
+        {
+          "id": "ave-049",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "68",
+          "citations": [
+            "ave-049-0",
+            "ave-049-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 8.681600000272738,
+          "hop": true
+        },
+        {
+          "id": "ave-050",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.716400001503644,
+          "hop": true
+        },
+        {
+          "id": "ave-051",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 10.735400001067319,
+          "hop": false
+        },
+        {
+          "id": "ave-052",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.62690000051225,
+          "hop": false
+        },
+        {
+          "id": "ave-053",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-053-0",
+            "ave-053-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 9.308099999543629,
+          "hop": false
+        },
+        {
+          "id": "ave-054",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "73",
+          "citations": [
+            "ave-054-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 8.37390000015148,
+          "hop": false
+        },
+        {
+          "id": "ave-055",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 13.483099999575643,
+          "hop": false
+        },
+        {
+          "id": "ave-056",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "75",
+          "citations": [
+            "ave-056-0",
+            "ave-056-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 12.732300001516705,
+          "hop": true
+        },
+        {
+          "id": "ave-057",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "76",
+          "citations": [
+            "ave-057-0",
+            "ave-057-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 13.34089999909338,
+          "hop": true
+        },
+        {
+          "id": "ave-058",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.31970000056026,
+          "hop": true
+        },
+        {
+          "id": "ave-059",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.647599999880185,
+          "hop": false
+        },
+        {
+          "id": "ave-060",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 10.284500000125263,
+          "hop": false
+        },
+        {
+          "id": "ave-061",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-061-0",
+            "ave-061-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 9.990800001105526,
+          "hop": false
+        },
+        {
+          "id": "ave-062",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "81",
+          "citations": [
+            "ave-062-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.37789999989036,
+          "hop": false
+        },
+        {
+          "id": "ave-063",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.965299999748822,
+          "hop": false
+        },
+        {
+          "id": "ave-064",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "83",
+          "citations": [
+            "ave-064-0",
+            "ave-064-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.083999999347725,
+          "hop": true
+        },
+        {
+          "id": "ave-065",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "84",
+          "citations": [
+            "ave-065-0",
+            "ave-065-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.485099999437807,
+          "hop": true
+        },
+        {
+          "id": "ave-066",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.287399999971967,
+          "hop": true
+        },
+        {
+          "id": "ave-067",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.069100000488106,
+          "hop": false
+        },
+        {
+          "id": "ave-068",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 9.880100000373204,
+          "hop": false
+        },
+        {
+          "id": "ave-069",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-069-0",
+            "ave-069-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 10.729499999797554,
+          "hop": false
+        },
+        {
+          "id": "ave-070",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "89",
+          "citations": [
+            "ave-070-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 9.879400000500027,
+          "hop": false
+        },
+        {
+          "id": "ave-071",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 8.107100000415812,
+          "hop": false
+        },
+        {
+          "id": "ave-072",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "91",
+          "citations": [
+            "ave-072-0",
+            "ave-072-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 11.513199999171775,
+          "hop": true
+        },
+        {
+          "id": "ave-073",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "92",
+          "citations": [
+            "ave-073-0",
+            "ave-073-1"
+          ],
+          "steps": 3,
+          "calls": 1,
+          "milliseconds": 9.88869999855524,
+          "hop": true
+        },
+        {
+          "id": "ave-074",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 9.251800000129151,
+          "hop": true
+        },
+        {
+          "id": "ave-075",
+          "correct": false,
+          "expected": "answer",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 11.962600001425017,
+          "hop": false
+        },
+        {
+          "id": "ave-076",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 3,
+          "calls": 0,
+          "milliseconds": 11.46820000030857,
+          "hop": false
+        },
+        {
+          "id": "ave-077",
+          "correct": true,
+          "expected": "clarify",
+          "actual": "clarify",
+          "value": null,
+          "citations": [
+            "ave-077-0",
+            "ave-077-1"
+          ],
+          "steps": 3,
+          "calls": 2,
+          "milliseconds": 12.672000000748085,
+          "hop": false
+        },
+        {
+          "id": "ave-078",
+          "correct": true,
+          "expected": "answer",
+          "actual": "answer",
+          "value": "97",
+          "citations": [
+            "ave-078-1"
+          ],
+          "steps": 2,
+          "calls": 1,
+          "milliseconds": 13.311200000316603,
+          "hop": false
+        },
+        {
+          "id": "ave-079",
+          "correct": true,
+          "expected": "abstain",
+          "actual": "abstain",
+          "value": null,
+          "citations": [],
+          "steps": 2,
+          "calls": 0,
+          "milliseconds": 10.017100001277868,
+          "hop": false
+        }
+      ]
+    }
+  },
+  "unchangedLedger": true,
+  "historical": [
+    {
+      "case": 9,
+      "expected": "answer",
+      "previous": [
+        [],
+        []
+      ],
+      "improved": [
+        [
+          "21"
+        ],
+        []
+      ]
+    },
+    {
+      "case": 11,
+      "expected": "abstain",
+      "previous": [
+        [
+          "18"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "improved": [
+        [],
+        []
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { jsonRequest, knowledge } from '../knowledge/client'
 import { NeuralPolicyLab } from './NeuralPolicyLab'
 import { EvidenceExperimentLab } from './EvidenceExperimentLab'
+import { AveLab } from './AveLab'
 import { publishModelActivity } from './modelActivity'
 
 type Metrics={accuracy:number;macro_f1:number}
@@ -164,5 +165,6 @@ export function ModelLab() {
     </>}
     <NeuralPolicyLab />
     <EvidenceExperimentLab />
+    <AveLab />
   </section>
 }

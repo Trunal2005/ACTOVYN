@@ -77,6 +77,8 @@ AIR v1 uses character TF-IDF and logistic regression. AIR v2 uses word TF-IDF an
 | Assisted reads, Part 13 replay | Hybrid 18/21 and assisted 21/21 |
 | Assisted reads, Part 13 fresh provisional cohort | Hybrid 12/14 and assisted 14/14 |
 | Isolated approval regression | Four authorized consumptions and zero observed unauthorized writes or duplicate consumptions in the cited run. |
+| Part 20 AVE candidate verification | Neural 69.17% on 840 SQuAD-derived cases, 85.71% on 280 authored cases. |
+| Part 20 scoped measurement execution | Improved deterministic 80/80, AVE gated 70/80, Part 19 route 40/80. |
 
 The evaluations are small and substantially synthetic. End-to-end timings depend on the local model, hardware and workload. Independent annotation remains open. [Evaluation evidence](docs/research-results/README.md) · [Current regression and acceptance](docs/development/PART_17_PROGRESS.md)
 
@@ -85,6 +87,8 @@ The evaluations are small and substantially synthetic. End-to-end timings depend
 Part 18 trained a separate 566-parameter neural evidence policy from random initialization. It predicts the next action from observed retrieval state and in-scope candidate features. It matched a linear model on all 54 held-out synthetic states. A separate isolated SQLite experiment measures verified read completion and abstention. Model Lab exposes scores for synthetic cases. A separate CPU pilot fine-tuned 30,720 SmolLM2 adapter parameters in 84 updates. Valid held-out JSON rose from 0/36 to 30/36 with the same prompt, and exact proposals scored 0/36. The adapter stays in research. [Training, datasets and evidence](ml/part18/README.md) · [Acceptance and costs](docs/development/PART_18_PROGRESS.md)
 
 Part 19 tests compact planning choices. Its tiny-fit adapter reached 11/160 exact on raw generation and 18/160 with constrained decoding, below the threshold for further training or deployment. Part 19 also follows the restricted Part 18 30/30 evidence-or-abstention comparison with a matched, bounded SQLite measurement benchmark. Neural, linear, lexical, deterministic, embedding and hybrid rankers each succeeded on 60/60 synthetic cases with the same verifier, including six clarifications and six abstentions. The new ranker is available for live synthetic scoring in Model Lab. Production uses its existing hybrid routing and approval rules. [Training code, datasets and model cards](ml/part19/README.md) · [Measured results and limitations](docs/development/PART_19_PROGRESS.md) · [Model Lab screenshot](docs/screenshots/part19-model-lab.webp)
+
+Part 20 trains the 307-parameter AVE evidence verifier with SQuAD 2.0-derived claims and authored numeric evidence cases. It reduces false support relative to the linear comparator on the external cohort while increasing incorrect refusals. The improved deterministic reader outperformed the AVE-gated route in actual scoped SQLite execution. AVE stays experimental, with live diagnostic predictions in Model Lab. [Model and dataset cards](ml/part20/README.md) · [Evaluation and costs](docs/development/PART_20_PROGRESS.md) · [AVE Model Lab](docs/screenshots/part20-model-lab.webp)
 
 ## Windows quick start
 

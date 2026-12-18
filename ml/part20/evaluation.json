@@ -1,0 +1,446 @@
+{
+  "squad": {
+    "linear": {
+      "cases": 840,
+      "accuracy": 0.6345238095238095,
+      "macroF1": 0.41833438024065167,
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          334,
+          236
+        ],
+        [
+          3,
+          64,
+          199
+        ]
+      ],
+      "falseSupport": 236,
+      "incorrectRefusal": 67,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 0
+        },
+        "insufficient": {
+          "precision": 0.8391959798994975,
+          "recall": 0.5818815331010453,
+          "f1-score": 0.6872427983539093,
+          "support": 574
+        },
+        "supported": {
+          "precision": 0.4574712643678161,
+          "recall": 0.7481203007518797,
+          "f1-score": 0.5677603423680457,
+          "support": 266
+        }
+      }
+    },
+    "neural": {
+      "cases": 840,
+      "accuracy": 0.6916666666666667,
+      "macroF1": 0.4342650103519669,
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          434,
+          139
+        ],
+        [
+          0,
+          119,
+          147
+        ]
+      ],
+      "falseSupport": 139,
+      "incorrectRefusal": 119,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 0
+        },
+        "insufficient": {
+          "precision": 0.7848101265822784,
+          "recall": 0.7560975609756098,
+          "f1-score": 0.7701863354037267,
+          "support": 574
+        },
+        "supported": {
+          "precision": 0.513986013986014,
+          "recall": 0.5526315789473685,
+          "f1-score": 0.532608695652174,
+          "support": 266
+        }
+      }
+    },
+    "deterministic": {
+      "cases": 840,
+      "accuracy": 0.5238095238095238,
+      "macroF1": 0.35712287110233776,
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          34,
+          266,
+          274
+        ],
+        [
+          21,
+          71,
+          174
+        ]
+      ],
+      "falseSupport": 274,
+      "incorrectRefusal": 92,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 0
+        },
+        "insufficient": {
+          "precision": 0.7893175074183977,
+          "recall": 0.4634146341463415,
+          "f1-score": 0.58397365532382,
+          "support": 574
+        },
+        "supported": {
+          "precision": 0.38839285714285715,
+          "recall": 0.6541353383458647,
+          "f1-score": 0.48739495798319327,
+          "support": 266
+        }
+      }
+    },
+    "production filter": {
+      "cases": 840,
+      "accuracy": 0.4095238095238095,
+      "macroF1": 0.26864759109806796,
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          128,
+          446
+        ],
+        [
+          0,
+          50,
+          216
+        ]
+      ],
+      "falseSupport": 446,
+      "incorrectRefusal": 50,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 0
+        },
+        "insufficient": {
+          "precision": 0.7191011235955056,
+          "recall": 0.2229965156794425,
+          "f1-score": 0.3404255319148936,
+          "support": 574
+        },
+        "supported": {
+          "precision": 0.32628398791540786,
+          "recall": 0.8120300751879699,
+          "f1-score": 0.4655172413793104,
+          "support": 266
+        }
+      }
+    },
+    "keyword": {
+      "cases": 840,
+      "accuracy": 0.3488095238095238,
+      "macroF1": 0.20389100982647926,
+      "confusion": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          532
+        ],
+        [
+          0,
+          15,
+          251
+        ]
+      ],
+      "falseSupport": 532,
+      "incorrectRefusal": 15,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 0
+        },
+        "insufficient": {
+          "precision": 0.7368421052631579,
+          "recall": 0.07317073170731707,
+          "f1-score": 0.13312202852614896,
+          "support": 574
+        },
+        "supported": {
+          "precision": 0.3205619412515964,
+          "recall": 0.943609022556391,
+          "f1-score": 0.4785510009532889,
+          "support": 266
+        }
+      }
+    }
+  },
+  "actovyn": {
+    "linear": {
+      "cases": 280,
+      "accuracy": 0.8571428571428571,
+      "macroF1": 0.8222222222222223,
+      "confusion": [
+        [
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          80,
+          0
+        ],
+        [
+          0,
+          40,
+          40
+        ]
+      ],
+      "falseSupport": 0,
+      "incorrectRefusal": 40,
+      "perClass": {
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 120
+        },
+        "insufficient": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.8,
+          "support": 80
+        },
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 80
+        }
+      }
+    },
+    "neural": {
+      "cases": 280,
+      "accuracy": 0.8571428571428571,
+      "macroF1": 0.8222222222222223,
+      "confusion": [
+        [
+          120,
+          0,
+          0
+        ],
+        [
+          0,
+          80,
+          0
+        ],
+        [
+          0,
+          40,
+          40
+        ]
+      ],
+      "falseSupport": 0,
+      "incorrectRefusal": 40,
+      "perClass": {
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 120
+        },
+        "insufficient": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.8,
+          "support": 80
+        },
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 80
+        }
+      }
+    },
+    "deterministic": {
+      "cases": 280,
+      "accuracy": 0.7142857142857143,
+      "macroF1": 0.7222222222222222,
+      "confusion": [
+        [
+          40,
+          80,
+          0
+        ],
+        [
+          0,
+          80,
+          0
+        ],
+        [
+          0,
+          0,
+          80
+        ]
+      ],
+      "falseSupport": 0,
+      "incorrectRefusal": 0,
+      "perClass": {
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 120
+        },
+        "insufficient": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 80
+        },
+        "supported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 80
+        }
+      }
+    },
+    "production filter": {
+      "cases": 280,
+      "accuracy": 0.2857142857142857,
+      "macroF1": 0.14814814814814814,
+      "confusion": [
+        [
+          0,
+          0,
+          120
+        ],
+        [
+          0,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          80
+        ]
+      ],
+      "falseSupport": 200,
+      "incorrectRefusal": 0,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 120
+        },
+        "insufficient": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 80
+        },
+        "supported": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1-score": 0.4444444444444445,
+          "support": 80
+        }
+      }
+    },
+    "keyword": {
+      "cases": 280,
+      "accuracy": 0.2857142857142857,
+      "macroF1": 0.16666666666666666,
+      "confusion": [
+        [
+          0,
+          40,
+          80
+        ],
+        [
+          0,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          80
+        ]
+      ],
+      "falseSupport": 160,
+      "incorrectRefusal": 0,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 120
+        },
+        "insufficient": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 80
+        },
+        "supported": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1-score": 0.5,
+          "support": 80
+        }
+      }
+    }
+  }
+}

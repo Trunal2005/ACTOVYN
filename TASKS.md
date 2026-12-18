@@ -201,3 +201,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [x] Expose live synthetic ranking in Model Lab. Keep production hybrid routing and approval rules in place.
 
 [Part 19 evidence](docs/development/PART_19_PROGRESS.md)
+
+## Part 20
+
+- [x] Reproduce historical evidence failures and implement the narrow revised experimental measurement and ownership reader.
+- [x] Verify and acquire SQuAD 2.0, train and evaluate AVE with numerical parity, and compare matched scoped reads.
+- [x] Add live Model Lab evidence diagnosis and blind review package.
+- [ ] Obtain independent and physical manual acceptance. Keep AVE experimental and defer the optional larger adapter.
+
+[Part 20 evidence](docs/development/PART_20_PROGRESS.md)

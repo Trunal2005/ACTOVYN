@@ -18,6 +18,7 @@ from .intent_model import router as intent_model_router
 from .knowledge.api import lifespan, router as knowledge_router
 from .neural_policy import router as neural_policy_router
 from .evidence_experiment import router as evidence_experiment_router
+from .ave import router as ave_router
 from .local import model_status, system_info
 from .planner import router as planner_router
 from .repositories import router as repository_router
@@ -34,6 +35,7 @@ app.include_router(demo_media_router)
 app.include_router(intent_model_router)
 app.include_router(neural_policy_router)
 app.include_router(evidence_experiment_router)
+app.include_router(ave_router)
 app.include_router(knowledge_router)
 app.include_router(repository_router)
 app.include_router(meeting_router)

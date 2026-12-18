@@ -129,3 +129,7 @@ Use a matched, grouped operational comparison for the proposed read-only assista
 ## Part 19
 
 Use the same deterministic evidence and stopping rules when comparing rankers. The research read loop queries only explicit current sources in one read transaction and returns scoped citations. The live Model Lab ranker accepts synthetic candidates. The experimental model has no production Action Agent route. Semantic development checks and a tiny exact-fit gate govern full adapter training.
+
+## Part 20
+
+Use licensed human-authored QA as a distinct candidate-verification cohort. Track derived labels separately from human answerability annotations. Keep AVE under read-only research controls because the learned gate regressed scoped task completion relative to the improved deterministic reader. No new language-model weights were downloaded.

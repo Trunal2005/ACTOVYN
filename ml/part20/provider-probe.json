@@ -1,0 +1,217 @@
+{
+  "embedding": {
+    "seconds": 75.45706600000085,
+    "thresholdFromDev": 0.5500000000000002,
+    "metrics": {
+      "cases": 60,
+      "accuracy": 0.4,
+      "macroF1": 0.21263289555972484,
+      "confusion": [
+        [
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          1,
+          23
+        ],
+        [
+          0,
+          1,
+          23
+        ]
+      ],
+      "falseSupport": 35,
+      "incorrectRefusal": 1,
+      "perClass": {
+        "contradicted": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0,
+          "support": 12
+        },
+        "insufficient": {
+          "precision": 0.5,
+          "recall": 0.041666666666666664,
+          "f1-score": 0.07692307692307693,
+          "support": 24
+        },
+        "supported": {
+          "precision": 0.39655172413793105,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.5609756097560975,
+          "support": 24
+        }
+      }
+    },
+    "matchedNeural": {
+      "cases": 60,
+      "accuracy": 0.7,
+      "macroF1": 0.7386569872958257,
+      "confusion": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          4
+        ],
+        [
+          0,
+          14,
+          10
+        ]
+      ],
+      "falseSupport": 4,
+      "incorrectRefusal": 14,
+      "perClass": {
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 12
+        },
+        "insufficient": {
+          "precision": 0.5882352941176471,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.6896551724137931,
+          "support": 24
+        },
+        "supported": {
+          "precision": 0.7142857142857143,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.5263157894736842,
+          "support": 24
+        }
+      }
+    }
+  },
+  "advisory": {
+    "cases": 12,
+    "correct": 5,
+    "seconds": 12.870767300000807,
+    "rows": [
+      {
+        "id": "56ddde6b9a695914005b9628-same",
+        "expected": "insufficient",
+        "raw": "insufficient",
+        "exact": true
+      },
+      {
+        "id": "56de1645cffd8e1900b4b5d2-same",
+        "expected": "insufficient",
+        "raw": "insufficient",
+        "exact": true
+      },
+      {
+        "id": "5ad402ce604f3c001a3ffd67-human",
+        "expected": "insufficient",
+        "raw": "supported",
+        "exact": false
+      },
+      {
+        "id": "56de17f9cffd8e1900b4b5e2-gold",
+        "expected": "supported",
+        "raw": "supported",
+        "exact": true
+      },
+      {
+        "id": "56e17644e3433e1400422f41-gold",
+        "expected": "supported",
+        "raw": "insufficient",
+        "exact": false
+      },
+      {
+        "id": "winch-0-3",
+        "expected": "contradicted",
+        "raw": "contradicted",
+        "exact": true
+      },
+      {
+        "id": "winch-2-1",
+        "expected": "contradicted",
+        "raw": "insufficient",
+        "exact": false
+      },
+      {
+        "id": "winch-3-5",
+        "expected": "contradicted",
+        "raw": "insufficient",
+        "exact": false
+      },
+      {
+        "id": "winch-2-2",
+        "expected": "insufficient",
+        "raw": "insufficient",
+        "exact": true
+      },
+      {
+        "id": "winch-4-6",
+        "expected": "insufficient",
+        "raw": "contradicted",
+        "exact": false
+      },
+      {
+        "id": "winch-1-0",
+        "expected": "supported",
+        "raw": "insufficient",
+        "exact": false
+      },
+      {
+        "id": "winch-3-4",
+        "expected": "supported",
+        "raw": "insufficient",
+        "exact": false
+      }
+    ],
+    "matchedNeural": {
+      "cases": 12,
+      "accuracy": 0.8333333333333334,
+      "macroF1": 0.8333333333333334,
+      "confusion": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "falseSupport": 0,
+      "incorrectRefusal": 2,
+      "perClass": {
+        "contradicted": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3
+        },
+        "insufficient": {
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1-score": 0.8333333333333333,
+          "support": 5
+        },
+        "supported": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 4
+        }
+      }
+    }
+  }
+}

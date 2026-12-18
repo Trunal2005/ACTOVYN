@@ -1,0 +1,10 @@
+{
+  "hostAvailableBytes": 2939039744,
+  "diskFreeBytes": 296663564288,
+  "gpuTotalMiB": 4096,
+  "gpuFreeMiB": 3163,
+  "trainingDevice": "CPU",
+  "scikitLearn": "1.7.2",
+  "additionalCostINR": 0,
+  "mandatoryRuntimeAdditionalCostINR": 0
+}
