@@ -4,7 +4,7 @@
 
 ACTOVYN is a Windows-first, local AI workspace for documents, meetings, code and screen evidence. It helps you trace answers back to sources, review and approve local actions, and save reusable workflows. Two supervised intent classifiers support research and diagnostics. VYN is the articulated 3D workspace companion.
 
-![ACTOVYN landing page, captured from the running Part 21 application](docs/screenshots/part21-landing.webp)
+![ACTOVYN landing page, captured from the running Part 22 application](docs/screenshots/part22-landing.webp)
 
 [Windows quick start](#windows-quick-start) · [Watch the demo](#watch-the-demo) · [Custom ML](#custom-machine-learning) · [Current release candidate](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.2)
 
@@ -14,7 +14,7 @@ ACTOVYN is a Windows-first, local AI workspace for documents, meetings, code and
 
 [Quick showcase, 1:19](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-product-showcase.mp4) · [Narrated walkthrough, 5:51](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-full-walkthrough.mp4) · [Captions and transcript](docs/final/VIDEO_DEMONSTRATION.md)
 
-The walkthrough records the running application with synthetic data. After installing, run the optional media provisioning command and open the [local player](http://127.0.0.1:8000/demo) for chapters, captions and offline playback. [Media setup](scripts/demo_video/README.md)
+The walkthrough records an earlier ACTOVYN interface with synthetic data. The live application includes the Part 22 visual refinements. After installing, run the optional media provisioning command and open the [local player](http://127.0.0.1:8000/demo) for chapters, captions and offline playback. [Media setup](scripts/demo_video/README.md)
 
 ## What you can do
 
@@ -30,19 +30,19 @@ The walkthrough records the running application with synthetic data. After insta
 
 ## Application gallery
 
-[Full landing page](docs/screenshots/landing-full.webp) · [Mobile landing page](docs/screenshots/landing-mobile.webp)
+[Full landing page](docs/screenshots/part22-landing-full.webp) · [Mobile landing page](docs/screenshots/part22-landing-mobile.webp)
 
 | Workspace | Action Agent |
 | --- | --- |
-| ![Synthetic ACTOVYN workspace](docs/screenshots/part21-workspace.webp) | ![Action Agent in isolated acceptance workspace](docs/screenshots/part21-action-agent.webp) |
+| ![Synthetic ACTOVYN workspace](docs/screenshots/part22-workspace.webp) | ![Action Agent in isolated acceptance workspace](docs/screenshots/part22-action-agent.webp) |
 | **Document citation** | **Model Lab** |
-| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![Live AVE Model Lab prediction](docs/screenshots/part21-model-lab.webp) |
+| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![Model Lab research workspace](docs/screenshots/part22-model-lab.webp) |
 | **MeetingFlow** | **ScreenCoach** |
-| ![MeetingFlow in isolated acceptance workspace](docs/screenshots/part21-meeting-flow.webp) | ![ScreenCoach in isolated acceptance workspace](docs/screenshots/part21-screen-coach.webp) |
+| ![MeetingFlow in isolated acceptance workspace](docs/screenshots/part22-meeting-flow.webp) | ![ScreenCoach in isolated acceptance workspace](docs/screenshots/part22-screen-coach.webp) |
 | **Artifact Studio** | |
-| ![Artifact Studio in isolated acceptance workspace](docs/screenshots/part21-artifact-studio.webp) | |
+| ![Artifact Studio in isolated acceptance workspace](docs/screenshots/part22-artifact-studio.webp) | |
 
-[Capture provenance](docs/screenshots/README.md)
+[Capture provenance](docs/screenshots/README.md) · [Part 22 design and acceptance](docs/development/PART_22_PROGRESS.md)
 
 ## Architecture
 
@@ -125,6 +125,6 @@ Core deterministic workflows, transcript import and keyword retrieval work after
 
 Ordinary workflows handle data locally. Imported text is treated as untrusted input, scoped records are validated, and writes require exact human approval. The public repository excludes personal data, native models and raw captures. Public GitHub import or refresh uses network access when explicitly requested. Mandatory additional runtime cost is **₹0**, assuming existing hardware, electricity and connectivity. [Security policy](SECURITY.md) · [Zero-cost policy](ZERO_COST_POLICY.md)
 
-The agent supports six registered workflows. Local LLM reasoning and natural Hindi or Hinglish transcription have documented limits. AIR evaluation remains provisional, assisted reads remain experimental, and ACTOVYN has no locally fine-tuned language-model adapter or unrestricted desktop control. Physical microphone, native Windows screen sharing, Narrator, and browser toolbar zoom require separate acceptance checks. Native Office rendering passed on a short synthetic sample. Longer and chart-heavy layouts need broader checks. [Known issues](KNOWN_ISSUES.md) · [Manual acceptance](docs/final/MANUAL_ACCEPTANCE.md)
+The agent supports six registered workflows. Local LLM reasoning and natural Hindi or Hinglish transcription have documented limits. AIR evaluation remains provisional, assisted reads remain experimental, and ACTOVYN contains experimental locally fine-tuned SmolLM2 adapters; none is deployed as the production planner. Unrestricted desktop control is unavailable. Physical microphone, native Windows screen sharing, Narrator, and browser toolbar zoom require separate acceptance checks. Native Office rendering passed on a short synthetic sample. Longer and chart-heavy layouts need broader checks. [Known issues](KNOWN_ISSUES.md) · [Manual acceptance](docs/final/MANUAL_ACCEPTANCE.md)
 
 [User guide](docs/final/USER_GUIDE.md) · [Synthetic demo](docs/final/DEMO.md) · [Acceptance](docs/final/ACCEPTANCE.md) · [Academic materials](docs/final/README.md) · [Viva guide](docs/final/VIVA_GUIDE.md) · [Release notes](CHANGELOG.md) · [Licensing](LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)

@@ -11,7 +11,8 @@ export function applyPose(rig: VynRig, act: Act, elapsed: number, timestamp: num
   const world = frozen ? 1 : timestamp
   const left = limbs()
   const right = limbs()
-  const blink = Math.abs(world % 4.7 - .19) < .095 ? .07 : 1
+  const blinkPhase = (world + .32 * Math.sin(world * .31)) % 4.7
+  const blink = 1 - .93 * Math.max(0, 1 - Math.abs(blinkPhase - .19) / .12)
   let eye = blink
   let eyesX = 0
   let headX = 0
@@ -24,6 +25,19 @@ export function applyPose(rig: VynRig, act: Act, elapsed: number, timestamp: num
   let roll = 0
 
   switch (act) {
+    case 'idle': {
+      const breath = Math.sin(world * 1.75)
+      const weight = Math.sin(world * .38)
+      torsoX = .018 * breath
+      torsoZ = .035 * weight
+      lift = .011 * breath
+      left.knee = .08 + .025 * weight
+      right.knee = .08 - .025 * weight
+      left.armRoll += .018 * breath
+      right.armRoll -= .018 * breath
+      eyesX = .012 * Math.sin(world * .62)
+      break
+    }
     case 'sleeping':
       headX = .31; headZ = -.09; torsoX = .13; eye = .06
       left.elbow = -.12; right.elbow = -.14
@@ -98,7 +112,7 @@ export function applyPose(rig: VynRig, act: Act, elapsed: number, timestamp: num
       headX = .08; headZ = -.17; right.arm = -.36; right.elbow = -1.13
       break
     case 'working':
-      headX = .19; left.arm = -.36; right.arm = -.38
+      headX = .19; left.arm = -.36 + .035 * Math.sin(time * 3); right.arm = -.38 - .035 * Math.sin(time * 3)
       left.elbow = -.37; right.elbow = -.38
       break
     case 'error':

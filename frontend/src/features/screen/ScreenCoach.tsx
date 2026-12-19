@@ -326,7 +326,7 @@ export default function ScreenCoach() {
     if (file) { event.preventDefault(); void upload(file) }
   }}>
     <header className="page-heading" data-vyn-guide="screen-coach"><h1>ScreenCoach</h1>
-      <p>Share a screen or upload a screenshot. Ask VYN to explain the text you see.</p></header>
+      <p>Share a screen or upload a screenshot. Inspect and redact the frame before asking VYN to explain its visible text.</p></header>
     <div className="screen-layout">
       <section className="workspace-surface screen-panel screen-preview" aria-label="Screen preview" data-vyn-reserved
         onDragOver={(event) => { if (event.dataTransfer.types.includes('Files')) { event.preventDefault(); setDragging(true) } }}

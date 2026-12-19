@@ -45,7 +45,7 @@ def run():
             page.set_viewport_size({"width": width, "height": height})
             response = page.goto(HOST)
             assert response.ok
-            expect(page.get_by_role("heading", level=1)).to_contain_text("Your local AI.")
+            expect(page.get_by_role("heading", level=1)).to_contain_text("Beyond answers.")
             expect(page.locator("canvas[data-triangles]")).to_have_count(1)
             assert_no_overflow(page)
             page.evaluate("document.fonts.ready")

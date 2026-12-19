@@ -7,3 +7,5 @@ Feature screenshots use only the isolated synthetic workspace. The selected acti
 [Part 15 document citation](demo-citation.webp) is a frame from the narrated showcase.
 
 Part 21 captures `part21-landing.webp` and the workspace, Action Agent, MeetingFlow, ScreenCoach, Artifact Studio and Model Lab screenshots from the actual built application using a disposable local acceptance store. The Model Lab screenshot includes a fresh AVE prediction. The original product gallery remains available in the repository history. The browser capture script is `frontend/tests/part_21_acceptance.py`.
+
+Part 22 screenshots are captured from the built isolated synthetic demo on loopback. Hero and feature images use 1440 × 900; the mobile capture uses 390 × 844. The full landing capture includes the entire desktop page. The Model Lab capture depicts its current workspace rather than the older Part 21 live AVE prediction. The original walkthrough media remains historical footage. Reproduce the current capture with frontend/tests/part_22_visual.py.

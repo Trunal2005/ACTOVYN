@@ -137,3 +137,6 @@ Use licensed human-authored QA as a distinct candidate-verification cohort. Trac
 ## Part 21
 
 Keep the same production hybrid route and the AVE diagnostic-only gate. The independent-style regression replay reproduced ten classification refusals of cross-sentence measurements. A public scoped document test demonstrated a false telephone-answer citation; require an explicit contact-number value tied to a contact field before generation or evidence selection. Keep user-dependent native checks and independent review open. No additional models were fitted.
+## Part 22
+
+Native Web Audio decoding is opt-in, bounded to recordings with a known size of at most 32 MiB, and uses a fixed count of measured amplitudes. Playback remains available otherwise. Model Lab uses native meter controls for the existing measured coverage, and the existing VYN rig and rendering controls are reused. No new package or model is introduced.

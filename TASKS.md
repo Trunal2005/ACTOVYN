@@ -219,3 +219,11 @@ Core artifact storage and all six file exports, typed template replay and approv
 - [ ] Complete independent annotations, real-user usability and physical/native acceptance when reviewers and owner can participate.
 
 [Part 21 evidence](docs/development/PART_21_PROGRESS.md)
+## Part 22
+
+- Expanded the landing narrative and links to existing modules, with local task workflow and research navigation.
+- Refined the existing motion rig without changing model, route or approval contracts.
+- Added opt-in local recording waveform and actual evaluation coverage meters.
+- Retain physical/manual acceptance and optional media refresh as separate evidence gates.
+
+[Part 22 progress](docs/development/PART_22_PROGRESS.md)

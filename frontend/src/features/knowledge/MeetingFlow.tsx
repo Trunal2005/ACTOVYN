@@ -5,6 +5,7 @@ import { jsonRequest, knowledge, type Collection, type Evidence, type Result } f
 import { prepareMeetingAudio } from './meetingAudio'
 import './knowledge.css'
 import './meeting.css'
+import { AudioWaveform } from './AudioWaveform'
 
 const speechLanguages = { auto: 'Auto-detect', en: 'English', hi: 'Hindi' } as const
 type SpeechLanguage = keyof typeof speechLanguages
@@ -192,7 +193,7 @@ export function MeetingFlow({ embedded = false }: { embedded?: boolean }) {
         <p className="knowledge-muted">{detail.status.replaceAll('_',' ')}
           {detail.speech_config && ` · ${speechLanguages[detail.speech_config.language]} selected${detail.speech_config.reported_language ? ` · Whisper reported ${detail.speech_config.reported_language}` : ''}`}</p>
         {detail.warning && <p className="knowledge-notice">{detail.warning}</p>}
-        {detail.mode === 'audio' && <audio aria-label="Meeting audio" ref={player} controls preload="metadata" src={`/api/v1/${route}/audio?${scope}`} />}
+        {detail.mode === 'audio' && <><audio aria-label="Meeting audio" ref={player} controls preload="metadata" src={`/api/v1/${route}/audio?${scope}`} /><AudioWaveform key={`${route}?${scope}`} source={`/api/v1/${route}/audio?${scope}`} /></>}
         {detail.mode === 'audio' && <>
           <p className="knowledge-notice">Automatic transcription may contain errors. Review names, deadlines and technical terms before approving tasks.</p>
           <p className="knowledge-muted">The Hindi and English–Hindi diagnostic recordings had substantial errors. Auto-detect may miss speech when languages switch.</p>

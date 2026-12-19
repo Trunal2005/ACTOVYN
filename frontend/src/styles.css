@@ -229,3 +229,12 @@ code,kbd,pre,samp{font-family:var(--mono-font);font-size:var(--control-size);lin
 .guide-mode button[aria-pressed=true]{background:#183644;border-color:var(--active);color:var(--cyan-soft)}
 .benchmark-list{margin:8px 0 0;padding:0;list-style:none;color:var(--secondary);font-size:12px;line-height:1.65}
 @media(max-width:630px){.composer-bar{align-items:end}.composer-options .context-select select{max-width:115px}}
+.coverage-meter{display:flex;align-items:center;gap:8px;min-width:115px}
+.coverage-meter meter{width:72px;height:12px;accent-color:var(--cyan)}
+.coverage-meter meter::-webkit-meter-optimum-value{background:var(--cyan)}
+.workspace-welcome h1{letter-spacing:-.035em}
+.composer{box-shadow:0 10px 32px #0003}
+.evidence-inspector{border-left:3px solid var(--cyan)}
+.agent-events li{border-left:2px solid var(--border);padding-left:12px}
+.agent-events li:last-child{border-left-color:var(--cyan)}
+.agent-events time{color:var(--secondary);font-variant-numeric:tabular-nums}

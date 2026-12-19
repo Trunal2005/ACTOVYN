@@ -158,7 +158,7 @@ export function ModelLab() {
         <div className="engine-table"><table><caption>Frozen risk and coverage</caption>
           <thead><tr><th scope="col">Threshold</th><th scope="col">Coverage</th><th scope="col">Accepted</th><th scope="col">Error among accepted</th></tr></thead>
           <tbody>{lab.calibration.risk_coverage.map((row)=><tr key={row.threshold}><th scope="row">{percent(row.threshold)}</th>
-            <td>{percent(row.coverage)}</td><td>{row.accepted}</td><td>{row.error===null ? 'No accepted examples' : percent(row.error)}</td></tr>)}</tbody>
+            <td><div className="coverage-meter"><meter min={0} max={1} value={row.coverage} aria-label={`Coverage at ${percent(row.threshold)}`} /> <span>{percent(row.coverage)}</span></div></td><td>{row.accepted}</td><td>{row.error===null ? 'No accepted examples' : percent(row.error)}</td></tr>)}</tbody>
         </table></div>
       </details>
       <Link className="button button-outline" to={`/workspace/artifact-studio?research=${release==='v2' ? 'part-11' : 'part-10'}`}>Open research report in Artifact Studio</Link>

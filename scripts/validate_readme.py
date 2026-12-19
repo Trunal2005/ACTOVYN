@@ -5,9 +5,9 @@ import re
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GALLERY = {'landing-full', 'landing-mobile', 'part21-landing', 'part21-workspace',
-           'part21-action-agent', 'document-intelligence', 'part21-model-lab',
-           'part21-meeting-flow', 'part21-screen-coach', 'part21-artifact-studio'}
+GALLERY = {'part22-landing-full', 'part22-landing-mobile', 'part22-landing', 'part22-workspace',
+           'part22-action-agent', 'document-intelligence', 'part22-model-lab',
+           'part22-meeting-flow', 'part22-screen-coach', 'part22-artifact-studio'}
 PRIVATE = {'data', 'test-output', '.actovyn-run', '.git', 'agent look', 'ui', 'backups', 'models'}
 MEDIA_ROOT = 'https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/'
 VIDEOS = {'ACTOVYN-full-walkthrough.mp4', 'ACTOVYN-product-showcase.mp4'}
