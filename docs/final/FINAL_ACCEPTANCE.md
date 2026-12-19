@@ -15,3 +15,5 @@ Use the isolated synthetic demo, and record only a pass/fail and a short non-sen
 The existing [manual acceptance](MANUAL_ACCEPTANCE.md) contains detailed steps. Automated tests cannot establish these physical or independent observations.
 
 Historical deliverables and demonstration footage remain available. See [Part 23 progress](../development/PART_23_PROGRESS.md) for current automated evidence and pending work.
+
+A separate archived source build and backup/restore round trip passed. The restored synthetic database passed SQLite integrity checking and preserved record counts. Every requested route returned HTTP 200 and the test server stopped cleanly. Clean-machine installation and the remaining physical, human and broader concurrent acceptance gates remain open.

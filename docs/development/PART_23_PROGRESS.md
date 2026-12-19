@@ -39,3 +39,5 @@ All eight requested localhost routes returned HTTP 200. The academic PDF, DOCX, 
 The current 65-second short showcase and its caption, chapter, transcript, poster and SHA-256 receipts are described in [Part 23 demonstration](../final/part23-showcase/README.md). VYN browser samples confirmed 8 FPS sleeping and 30 FPS awake, zero canvases in static mode and one after restoring balanced quality.
 
 Publication scan evaluated 684 staged files with zero findings. Frozen ML artifacts have no staged changes. The project retains its normal Git history.
+
+The independent source archive of implementation commit 331b73f built successfully with the already installed pinned dependency tree; its restored synthetic database passed integrity checking and matched 10 collections, 29 sources, 33 chunks and 19 jobs, including 18 original files in the recovery receipts. The archive server returned HTTP 200 on all eight routes and shut down with exit code 0. This verifies source-archive reproducibility using existing dependencies and local providers; a clean Windows machine installation was not performed.
