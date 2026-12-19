@@ -163,7 +163,6 @@ function Overview() {
           <h1>Workspace overview</h1>
           <p>Ask VYN a question or start a task with the sources you choose.</p>
         </header>
-        <GettingStarted />
         <div className="workspace-context" aria-label="Choose a question source">
           {([{ value:'general', label:'General', Icon:Command },{ value:'knowledge', label:'Documents & memory', Icon:FileText },
              { value:'repository', label:'Repository', Icon:GitBranch },{ value:'meeting', label:'Meeting', Icon:Mic }] as const).map(({value,label,Icon}) =>
@@ -193,7 +192,7 @@ function Overview() {
               </select><ChevronDown size={13} aria-hidden="true" />
             </label>
             <label className="context-select"><Layers3 size={15} /><span>Topic</span>
-              <select aria-label="Draft context" title="Topic label for this draft" value={draft.context} onChange={(event) => setDraft({ ...draft, context: event.target.value })}>
+              <select aria-label="Draft context" title="Topic label only. Choose Documents & memory to select evidence." value={draft.context} onChange={(event) => setDraft({ ...draft, context: event.target.value })}>
                 <option value="personal">Personal</option>
                 {modules.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
               </select>
@@ -205,10 +204,11 @@ function Overview() {
                 aria-describedby="command-readiness">{mode === 'agent' ? 'Continue to Action Agent' : 'Run command'} <ArrowUp size={15} /></button>}
           </div>
         </form>
-        <div className="composer-meta"><span id="command-readiness"><i /> {mode === 'agent' ? 'Choose scoped records before running the agent' : mode === 'count' ? 'Deterministic word count · no inference' : selected ? `Local model · ${selected}` : 'Local model unavailable'}</span><span aria-live="polite">{saved ? 'Draft saved on this device' : 'Drafts stay on this device'}</span></div>
+        <div className="composer-meta"><span id="command-readiness"><i /> {mode === 'agent' ? 'Choose scoped records and review the plan. Local changes require explicit approval.' : mode === 'count' ? 'Word count · results appear below' : selected ? `Local model · ${selected}` : 'Local model unavailable'}</span><span aria-live="polite">{saved ? 'Draft saved on this device' : 'Drafts stay on this device'}</span></div>
         <CommandResult />
         </>}
 
+        <GettingStarted />
         <section className="workspace-start" aria-labelledby="quick-work-title">
           <h2 id="quick-work-title">Start with a task</h2>
           <div>

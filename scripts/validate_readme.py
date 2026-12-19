@@ -5,12 +5,13 @@ import re
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GALLERY = {'part22-landing-full', 'part22-landing-mobile', 'part22-landing', 'part22-workspace',
-           'part22-action-agent', 'document-intelligence', 'part22-model-lab',
-           'part22-meeting-flow', 'part22-screen-coach', 'part22-artifact-studio'}
+GALLERY = {'part23-landing-full', 'part23-landing-mobile', 'part23-landing', 'part23-workspace',
+           'part23-action-agent', 'document-intelligence', 'part23-model-lab',
+           'part23-meeting-flow', 'part23-screen-coach', 'part23-artifact-studio'}
 PRIVATE = {'data', 'test-output', '.actovyn-run', '.git', 'agent look', 'ui', 'backups', 'models'}
 MEDIA_ROOT = 'https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/'
-VIDEOS = {'ACTOVYN-full-walkthrough.mp4', 'ACTOVYN-product-showcase.mp4'}
+CURRENT_MEDIA_ROOT = 'https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.3/'
+VIDEOS = {'ACTOVYN-full-walkthrough.mp4', 'ACTOVYN-product-showcase.mp4', 'ACTOVYN-Part-23-showcase.mp4'}
 LINK = re.compile(r'\]\(([^()\s]+)\)')
 DRIVE_PATH = re.compile(r'(?i)(?:\b[a-z]:[/\\]|file://)')
 
@@ -51,7 +52,7 @@ def main():
             elif parts.scheme == 'https':
                 counts['public'] += 1
                 if parts.path.endswith('.mp4'):
-                    if not target.startswith(MEDIA_ROOT):
+                    if not target.startswith((MEDIA_ROOT, CURRENT_MEDIA_ROOT)):
                         errors.append(f'Unrecognized video URL {target}')
                     videos.add(PurePosixPath(parts.path).name)
             else:

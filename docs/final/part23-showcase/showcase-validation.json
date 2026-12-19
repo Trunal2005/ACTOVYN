@@ -1,0 +1,31 @@
+{
+  "full_decode": true,
+  "seek_offsets": [
+    1,
+    30,
+    60
+  ],
+  "duration_seconds": 65,
+  "assets": {
+    "ACTOVYN-Part-23-showcase.mp4": {
+      "sha256": "4d8445bb3c935422547633b46d32a6752a72572f1961654ffb7bebf1f561aad9",
+      "bytes": 2090671
+    },
+    "captions.vtt": {
+      "sha256": "b1cd4703fe83e13360ac98f5e8a3e1740ebd527cb5a0cd1b2c1c183791faa570",
+      "bytes": 1076
+    },
+    "chapters.json": {
+      "sha256": "5e490166f4911d4bf962632c2a87fa674d1d0dfb3c3238cff69bb1560e263f1a",
+      "bytes": 1225
+    },
+    "transcript.md": {
+      "sha256": "4e7ab58ee66d24a1562caaeab306c61de2eea5e1c744d9126be9e9e8c691e402",
+      "bytes": 867
+    },
+    "poster.webp": {
+      "sha256": "1e5ab819cf95f874eece613a6fb9c8fdb5f85287a8d91738a0a5dce856485c9b",
+      "bytes": 30118
+    }
+  }
+}

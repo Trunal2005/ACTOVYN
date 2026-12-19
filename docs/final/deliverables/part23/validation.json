@@ -1,0 +1,17 @@
+{
+  "pdf_pages": 6,
+  "docx_paragraphs": 79,
+  "slides": 21,
+  "sheets": [
+    "Overview",
+    "01 Model comparisons",
+    "02 OCR probe"
+  ],
+  "sha256": {
+    "ACTOVYN dissertation.docx": "2f147bebc38ae33fc475a610f148edb27a80b7f62d30b3a171eb9db0ffa37f96",
+    "ACTOVYN dissertation.md": "cdcf10072baa1ed8e605b554327033acfcdfa62d8c9d40ca90750a0e1e0cb5da",
+    "ACTOVYN dissertation.pdf": "6262dbc27e8ac63847d00c88c13ed6c774e47e21d4887819fe8f17bce83c4e6e",
+    "ACTOVYN presentation.pptx": "018c777785afb073cefa2a36b98069421efbeb9bfe482ab426d54908f20d9f38",
+    "ACTOVYN research results.xlsx": "73f8bc7e0d87b6a1291519dcb80ef1f8abee9a2e4dd4ff500c2d2d490ef78e62"
+  }
+}

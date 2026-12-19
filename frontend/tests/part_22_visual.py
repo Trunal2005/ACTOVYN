@@ -19,7 +19,7 @@ ROUTES = {
     'workspace-smart-engine-model-lab': '/workspace/smart-engine?view=model-lab',
     'demo': '/demo',
 }
-SIZES = ((1440, 900), (1920, 1080), (1280, 800), (768, 1024), (390, 844), (320, 720))
+SIZES = ((1440, 900), (1920, 1080), (1280, 800), (1024, 768), (768, 1024), (390, 844), (320, 720))
 
 
 def capture(base, out, executable):

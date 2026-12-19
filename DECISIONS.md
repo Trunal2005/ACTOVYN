@@ -140,3 +140,7 @@ Keep the same production hybrid route and the AVE diagnostic-only gate. The inde
 ## Part 22
 
 Native Web Audio decoding is opt-in, bounded to recordings with a known size of at most 32 MiB, and uses a fixed count of measured amplitudes. Playback remains available otherwise. Model Lab uses native meter controls for the existing measured coverage, and the existing VYN rig and rendering controls are reused. No new package or model is introduced.
+
+## Part 23
+
+OCR lock acquisition remains cross-process and bounded. PDF may wait within the existing per-call budget, and page-level failures retain their categories. Geometrically aligned high-confidence OCR lines can share a chunk with preserved box provenance. Human approval and exact evidence validation remain unchanged.

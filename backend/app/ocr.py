@@ -6,7 +6,7 @@ import os
 import subprocess
 from contextlib import contextmanager
 from pathlib import Path
-from time import monotonic
+from time import monotonic, sleep
 from typing import Literal
 from uuid import uuid4
 
@@ -20,7 +20,9 @@ ROOT = Path(__file__).resolve().parents[2] / 'data' / 'ocr'
 
 
 class OcrError(ValueError):
-    pass
+    def __init__(self, message, *, category="failed"):
+        super().__init__(message)
+        self.category = category
 
 
 class Region(BaseModel):
@@ -59,21 +61,29 @@ def configuration():
 
 
 @contextmanager
-def resource():
-    """Serialize OCR across the API and disposable PDF extractors."""
+def resource(*, wait=0, stopped=None):
+    """Serialize OCR across processes, optionally waiting within a bounded budget."""
     binary, _, _ = configuration()
     path = binary.parent.parent / 'ocr.lock'
+    deadline = monotonic() + wait
     with path.open('a+b') as handle:
-        handle.seek(0)
-        try:
-            if os.name == 'nt':
-                import msvcrt
-                msvcrt.locking(handle.fileno(),msvcrt.LK_NBLCK,1)
-            else:
-                import fcntl
-                fcntl.flock(handle.fileno(),fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except OSError as exc:
-            raise OcrError('The local OCR engine is busy.') from exc
+        while True:
+            if stopped and stopped.is_set():
+                raise OcrError('OCR was cancelled.', category='cancelled')
+            handle.seek(0)
+            try:
+                if os.name == 'nt':
+                    import msvcrt
+                    msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+                else:
+                    import fcntl
+                    fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except OSError as exc:
+                remaining = deadline - monotonic()
+                if remaining <= 0:
+                    raise OcrError('The local OCR engine is busy. Retry when it is available.', category='busy') from exc
+                sleep(min(.1, remaining))
         yield
 
 
@@ -190,8 +200,8 @@ def recognize(data, language: Language, stopped=None, *, page=False, maximum=12,
     started = monotonic()
     binary,tessdata,languages = configuration()
     if not binary.is_file() or language not in ('eng','hin','eng+hin') or not set(language.split('+')) <= set(languages):
-        raise OcrError('The selected local OCR language is unavailable.')
-    with resource():
+        raise OcrError('The selected local OCR language is unavailable.', category='unavailable')
+    with resource(wait=min(2, max(0, maximum / 2)) if page else 0, stopped=stopped):
         pixels,width,height = image_pixels(data,profile,rotation)
         raster_width,raster_height = (height,width) if rotation else (width,height)
         scale = 2 if profile=='upscale' and raster_width*raster_height*4<=MAX_PIXELS and max(raster_width,raster_height)*2<=4800 else 1
@@ -204,9 +214,9 @@ def recognize(data, language: Language, stopped=None, *, page=False, maximum=12,
             try:
                 while True:
                     if stopped and stopped.is_set():
-                        raise OcrError('OCR was cancelled.')
+                        raise OcrError('OCR was cancelled.', category='cancelled')
                     if monotonic()-started >= maximum:
-                        raise OcrError('The local OCR time budget expired.')
+                        raise OcrError('The local OCR time budget expired.', category='timeout')
                     try:
                         result,_ = worker.communicate(pending,timeout=.2)
                         break

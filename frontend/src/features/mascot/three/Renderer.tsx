@@ -96,7 +96,8 @@ export default function Renderer(props: StageProps) {
       animation = undefined
       if (disposed || contextLost || document.hidden || !inView) return
       const profile = settings.current
-      const period = 1000 / profiles[profile.quality].rate
+      const rate = profile.act === 'sleeping' ? Math.min(8, profiles[profile.quality].rate) : profiles[profile.quality].rate
+      const period = 1000 / rate
       if (!profile.reduced && prior && now - prior < period - 1) {
         animation = requestAnimationFrame(draw)
         return

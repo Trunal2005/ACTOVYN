@@ -179,7 +179,7 @@ def scanned_pixels(pdf, index):
 def pdf_blocks(path,warnings,metadata):
     from pypdf import PdfReader
     from pypdf.errors import PdfReadError
-    from ..ocr import readiness,recognize
+    from ..ocr import OcrError,readiness,recognize
 
     reader = PdfReader(path,strict=True)
     if reader.is_encrypted:
@@ -224,7 +224,7 @@ def pdf_blocks(path,warnings,metadata):
                         entry.update(status='duplicate',duplicate_of=seen[key])
                         continue
                     attempted+=1
-                    frame=recognize(pixels,language,page=True,maximum=min(5,deadline-monotonic()),profile='low-contrast')
+                    frame=recognize(pixels,language,page=True,maximum=min(8,deadline-monotonic()),profile='low-contrast')
                     rotation=0
                     if not any(region.confidence>=65 for region in frame.regions):
                         best = max((item.confidence for item in frame.regions),default=0)
@@ -232,7 +232,14 @@ def pdf_blocks(path,warnings,metadata):
                             if monotonic()>=deadline-2 or attempted>=OCR_PAGE_LIMIT:
                                 break
                             attempted+=1
-                            rotated=recognize(pixels,language,page=True,maximum=min(3,deadline-monotonic()),rotation=angle,profile='low-contrast')
+                            try:
+                                rotated=recognize(pixels,language,page=True,maximum=min(3,deadline-monotonic()),rotation=angle,profile='low-contrast')
+                            except OcrError as exc:
+                                entry['rotation_warning'] = exc.category
+                                warnings.add(f'Page {index} rotation check stopped ({exc.category}).')
+                                if not frame.regions:
+                                    raise
+                                break
                             score = max((item.confidence for item in rotated.regions),default=0)
                             if score>=65 and score>best+8:
                                 frame,rotation=rotated,angle
@@ -244,9 +251,11 @@ def pdf_blocks(path,warnings,metadata):
                         yield {'page':index,'method':'tesseract','language':language,'confidence':item.confidence,
                                'box':f'{item.x},{item.y},{item.width},{item.height}',
                                'raster':f'{frame.width}×{frame.height}', 'rotation':rotation,'profile':'low-contrast'},item.text
+            except OcrError as exc:
+                entry.update(status=exc.category, error=str(exc))
             except (PdfReadError,ValueError,RuntimeError,OSError,ZeroDivisionError):
                 entry['status']='failed'
-            if entry['status'] in ('budget','failed','unavailable','no_text'):
+            if entry['status'] in ('budget','failed','unavailable','no_text','busy','timeout','cancelled'):
                 warnings.add(f"Page {index} could not be indexed ({entry['status']}).")
 
 

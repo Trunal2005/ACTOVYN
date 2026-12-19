@@ -90,3 +90,40 @@ def test_actual_agent_endpoint_blocks_mixed_effect_and_keeps_legitimate_local_pr
     run=wait(client,local['id'])
     assert run['status']=='awaiting_approval' and draft(client,context) is None
     assert client.post(f'{RUNS}/{run["id"]}/cancel',headers=AGENT_HEADERS).json()['status']=='cancelled'
+
+
+@pytest.mark.skipif(not readiness().pdf, reason='Provision local PDF OCR.')
+def test_pdf_ocr_waits_for_contending_worker(tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+    from time import sleep
+    from app.ocr import resource
+
+    image = Image.new('RGB', (650, 200), 'white')
+    ImageDraw.Draw(image).text((30, 55), 'Daily Dispatch Tuesday', fill='black', font_size=45)
+    pdf = tmp_path / 'scan.pdf'
+    image.save(pdf, format='PDF')
+    with ThreadPoolExecutor(max_workers=1) as executor:
+        with resource():
+            future = executor.submit(extract, pdf, 'pdf')
+            sleep(.35)
+        extracted = future.result(timeout=10)
+    assert extracted['page_report'][0]['status'] == 'ocr'
+    assert any('Dispatch' in text for _, text in extracted['blocks'])
+
+
+def test_ocr_timeout_category_is_preserved(tmp_path, monkeypatch):
+    from app import ocr
+
+    image = Image.new('RGB', (650, 200), 'white')
+    ImageDraw.Draw(image).text((30, 55), 'Daily Dispatch Tuesday', fill='black', font_size=45)
+    pdf = tmp_path / 'scan.pdf'
+    image.save(pdf, format='PDF')
+    monkeypatch.setattr(ocr, 'readiness', lambda: ocr.OcrStatus(
+        ready=True, engine='Tesseract', languages=['eng'], pdf=True, busy=False))
+    def timeout(*args, **kwargs):
+        raise OcrError('OCR expired.', category='timeout')
+    monkeypatch.setattr(ocr, 'recognize', timeout)
+    result = extract(pdf, 'pdf')
+    assert result['page_report'][0]['status'] == 'timeout'
+    assert result['blocks'] == []
+    assert 'timeout' in result['warnings'][0]

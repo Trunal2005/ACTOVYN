@@ -158,7 +158,7 @@ class Worker:
             warnings.append("Chunk limit reached; the index covers only the accepted prefix.")
             chunks = chunks[:MAX_CHUNKS]
         if not chunks:
-            raise JobFailure("No usable evidence was found.")
+            raise JobFailure(" ".join(warnings) if warnings else "No usable evidence was found.")
         entries = []
         for number, (location, content) in enumerate(chunks):
             encoded = json.dumps(location, ensure_ascii=False, sort_keys=True)

@@ -227,3 +227,12 @@ Core artifact storage and all six file exports, typed template replay and approv
 - Retain physical/manual acceptance and optional media refresh as separate evidence gates.
 
 [Part 22 progress](docs/development/PART_22_PROGRESS.md)
+
+## Part 23
+
+- Address reproduced OCR contention and preserve error categories.
+- Repair high-confidence wrapped OCR line indexing while preserving geometry.
+- Clarify central workspace interactions and reduce sleeping VYN rendering cost.
+- Preserve independent acceptance and release-candidate gates.
+
+[Part 23 evidence](docs/development/PART_23_PROGRESS.md)

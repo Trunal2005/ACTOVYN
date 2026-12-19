@@ -301,3 +301,20 @@ def test_zip_expansion_bound(tmp_path):
         archive.writestr("word/document.xml", "A" * (2 * 1024**2))
     with pytest.raises(DocumentError, match="decompression limits"):
         extract(path, "docx")
+
+
+def test_ocr_wrapped_lines_keep_geometry_without_joining_unrelated_columns():
+    base = {'page': 1, 'method': 'tesseract', 'raster': '800x1000',
+            'rotation': 0, 'language': 'eng', 'profile': 'low-contrast', 'confidence': 95}
+    lines = [
+        (dict(base, box='20,20,500,30'), 'Normandy is a region in'),
+        (dict(base, box='21,60,120,30'), 'France.'),
+        (dict(base, box='500,100,100,30'), 'Unrelated value 123'),
+        (dict(base, box='500,140,100,30', confidence=40), '456'),
+        (dict(base, box='20,180,100,30', page=2), 'Another page'),
+    ]
+    chunks = list(chunk_blocks(lines))
+    assert chunks[0][1] == 'Normandy is a region in France.'
+    assert chunks[0][0]['box'] == '20,20,500,70'
+    assert chunks[0][0]['line_boxes'] == '20,20,500,30;21,60,120,30'
+    assert len(chunks) == 4

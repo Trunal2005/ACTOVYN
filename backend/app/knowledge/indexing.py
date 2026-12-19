@@ -27,17 +27,52 @@ def signature(location):
     return (location.get("page"), location.get("heading"))
 
 
+
+def adjacent_ocr_lines(previous, current):
+    """Only join high-confidence, aligned lines in the same rendered page."""
+    if any(previous.get(key) != current.get(key) for key in ('page', 'method', 'raster', 'rotation', 'language', 'profile')):
+        return False
+    if previous.get('method') != 'tesseract':
+        return False
+    if min(previous.get('confidence', 0), current.get('confidence', 0)) < 80:
+        return False
+    try:
+        x, y, w, h = map(int, previous['box'].split(','))
+        nx, ny, nw, nh = map(int, current['box'].split(','))
+    except (KeyError, ValueError, AttributeError):
+        return False
+    gap = ny - (y + h)
+    return 0 <= gap <= max(h, nh) * .75 and abs(nx - x) <= min(h, nh)
+
+
+def merge_ocr_location(location, next_line):
+    x, y, w, h = map(int, location['box'].split(','))
+    nx, ny, nw, nh = map(int, next_line['box'].split(','))
+    left, top = min(x, nx), min(y, ny)
+    right, bottom = max(x+w, nx+nw), max(y+h, ny+nh)
+    location['line_boxes'] = location.get('line_boxes', location['box']) + ';' + next_line['box']
+    location['box'] = f'{left},{top},{right-left},{bottom-top}'
+    location['confidence'] = min(location['confidence'], next_line['confidence'])
+
 def chunk_blocks(blocks):
     """Keep page and heading boundaries, plus one chunk per tabular row."""
     def grouped():
         previous_location = None
         previous_text = ""
+        last_line = None
         for loc, text in blocks:
             is_row = "row" in loc
             can_join = (previous_location is not None and not is_row and "row" not in previous_location
                         and not loc.get("box") and not previous_location.get("box")
                         and signature(previous_location) == signature(loc)
                         and len(previous_text) + len(text) + 2 <= CHUNK_SIZE)
+            if (last_line is not None and len(previous_text) + len(text) + 1 <= CHUNK_SIZE
+                    and not previous_text.endswith(('.', '?', '!', ':'))
+                    and adjacent_ocr_lines(last_line, loc)):
+                previous_text += " " + text
+                merge_ocr_location(previous_location, loc)
+                last_line = loc
+                continue
             if can_join:
                 previous_text += "\n\n" + text
                 if "line" in loc:
@@ -48,6 +83,7 @@ def chunk_blocks(blocks):
             if previous_location is not None:
                 yield previous_location, previous_text
             previous_location, previous_text = dict(loc), text
+            last_line = loc
         if previous_location is not None:
             yield previous_location, previous_text
 

@@ -109,7 +109,7 @@ class Submitted(BaseModel):
 
 class DocumentPage(BaseModel):
     page: int
-    status: Literal['embedded','ocr','blank','failed','unavailable','budget','duplicate','no_text']
+    status: Literal['embedded','ocr','blank','failed','unavailable','budget','duplicate','no_text','busy','timeout','cancelled']
     render_ms: int | None = None
     ocr_ms: int | None = None
     rotation: int | None = None

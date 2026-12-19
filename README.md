@@ -4,17 +4,19 @@
 
 ACTOVYN is a Windows-first, local AI workspace for documents, meetings, code and screen evidence. It helps you trace answers back to sources, review and approve local actions, and save reusable workflows. Two supervised intent classifiers support research and diagnostics. VYN is the articulated 3D workspace companion.
 
-![ACTOVYN landing page, captured from the running Part 22 application](docs/screenshots/part22-landing.webp)
+![ACTOVYN landing page, captured from the running Part 23 application](docs/screenshots/part23-landing.webp)
 
-[Windows quick start](#windows-quick-start) · [Watch the demo](#watch-the-demo) · [Custom ML](#custom-machine-learning) · [Current release candidate](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.2)
+[Windows quick start](#windows-quick-start) · [Watch the demo](#watch-the-demo) · [Custom ML](#custom-machine-learning) · [Current release candidate](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.3)
 
 ## Watch the demo
 
 [![Watch the ACTOVYN product demo](frontend/public/assets/demo/poster.webp)](https://github.com/Trunal2005/ACTOVYN/releases/tag/v0.1.0-rc.1)
 
-[Quick showcase, 1:19](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-product-showcase.mp4) · [Narrated walkthrough, 5:51](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-full-walkthrough.mp4) · [Captions and transcript](docs/final/VIDEO_DEMONSTRATION.md)
+[Current narrated Part 23 showcase, 1:05](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.3/ACTOVYN-Part-23-showcase.mp4) · [Current captions](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.3/captions.vtt)
 
-The walkthrough records an earlier ACTOVYN interface with synthetic data. The live application includes the Part 22 visual refinements. After installing, run the optional media provisioning command and open the [local player](http://127.0.0.1:8000/demo) for chapters, captions and offline playback. [Media setup](scripts/demo_video/README.md)
+[Historical quick showcase, 1:19](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-product-showcase.mp4) · [Historical narrated walkthrough, 5:51](https://github.com/Trunal2005/ACTOVYN/releases/download/v0.1.0-rc.1/ACTOVYN-full-walkthrough.mp4) · [Captions and transcript](docs/final/VIDEO_DEMONSTRATION.md)
+
+The walkthrough records an earlier ACTOVYN interface with synthetic data. The live application includes the Part 22 visual refinements and Part 23 reliability updates. After installing, run the optional media provisioning command and open the [local player](http://127.0.0.1:8000/demo) for chapters, captions and offline playback. [Media setup](scripts/demo_video/README.md)
 
 ## What you can do
 
@@ -30,19 +32,19 @@ The walkthrough records an earlier ACTOVYN interface with synthetic data. The li
 
 ## Application gallery
 
-[Full landing page](docs/screenshots/part22-landing-full.webp) · [Mobile landing page](docs/screenshots/part22-landing-mobile.webp)
+[Full landing page](docs/screenshots/part23-landing-full.webp) · [Mobile landing page](docs/screenshots/part23-landing-mobile.webp)
 
 | Workspace | Action Agent |
 | --- | --- |
-| ![Synthetic ACTOVYN workspace](docs/screenshots/part22-workspace.webp) | ![Action Agent in isolated acceptance workspace](docs/screenshots/part22-action-agent.webp) |
+| ![Synthetic ACTOVYN workspace](docs/screenshots/part23-workspace.webp) | ![Action Agent in isolated acceptance workspace](docs/screenshots/part23-action-agent.webp) |
 | **Document citation** | **Model Lab** |
-| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![Model Lab research workspace](docs/screenshots/part22-model-lab.webp) |
+| ![Document Intelligence with inspected citation](docs/screenshots/document-intelligence.webp) | ![Model Lab research workspace](docs/screenshots/part23-model-lab.webp) |
 | **MeetingFlow** | **ScreenCoach** |
-| ![MeetingFlow in isolated acceptance workspace](docs/screenshots/part22-meeting-flow.webp) | ![ScreenCoach in isolated acceptance workspace](docs/screenshots/part22-screen-coach.webp) |
+| ![MeetingFlow in isolated acceptance workspace](docs/screenshots/part23-meeting-flow.webp) | ![ScreenCoach in isolated acceptance workspace](docs/screenshots/part23-screen-coach.webp) |
 | **Artifact Studio** | |
-| ![Artifact Studio in isolated acceptance workspace](docs/screenshots/part22-artifact-studio.webp) | |
+| ![Artifact Studio in isolated acceptance workspace](docs/screenshots/part23-artifact-studio.webp) | |
 
-[Capture provenance](docs/screenshots/README.md) · [Part 22 design and acceptance](docs/development/PART_22_PROGRESS.md)
+[Capture provenance](docs/screenshots/README.md) · [Part 23 reliability and acceptance](docs/development/PART_23_PROGRESS.md) · [Academic package](docs/final/deliverables/part23/README.md)
 
 ## Architecture
 

@@ -5,12 +5,13 @@ import { jsonRequest, knowledge, runningStates, scoped, type Collection, type Jo
 import './knowledge.css'
 
 type View = 'documents' | 'memory' | 'workspace'
-type PageOutcome = { page:number; status:'embedded'|'ocr'|'blank'|'failed'|'unavailable'|'budget'|'duplicate'|'no_text';
+type PageOutcome = { page:number; status:'embedded'|'ocr'|'blank'|'failed'|'unavailable'|'budget'|'duplicate'|'no_text'|'busy'|'timeout'|'cancelled';
   render_ms:number|null; ocr_ms:number|null; rotation:number|null; duplicate_of:number|null }
 
 const pageLabels:Record<PageOutcome['status'],string> = {
   embedded:'Embedded text',ocr:'Recognized locally',blank:'Blank page',failed:'Extraction failed',
   unavailable:'OCR unavailable',budget:'OCR limit reached',duplicate:'Duplicate page',no_text:'No usable text',
+  busy:'OCR busy - retry indexing',timeout:'OCR timed out - retry indexing',cancelled:'OCR cancelled',
 }
 
 function PdfPages({ source, collection }: { source:Source; collection:string }) {

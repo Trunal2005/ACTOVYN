@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0.0,
+    "caption": "ACTOVYN is a private local workspace with the original articulated VYN."
+  },
+  {
+    "start": 6.38,
+    "caption": "Start a task and choose the relevant source context."
+  },
+  {
+    "start": 11.1,
+    "caption": "Document Intelligence uses the real scanned source and verified citations."
+  },
+  {
+    "start": 20.21,
+    "caption": "MeetingFlow provides transcript review and measured audio waveform."
+  },
+  {
+    "start": 25.15,
+    "caption": "Action Agent separates workflow planning from exact human approval."
+  },
+  {
+    "start": 30.45,
+    "caption": "ScreenCoach analyzes user-selected images locally."
+  },
+  {
+    "start": 36.72,
+    "caption": "Artifact Studio preserves revisions and supports local exports."
+  },
+  {
+    "start": 40.88,
+    "caption": "Model laboratory exposes recorded metrics and real research verification."
+  },
+  {
+    "start": 50.0,
+    "caption": "The live AVE result remains a research diagnostic. Persistent actions still require explicit human approval."
+  },
+  {
+    "start": 57.0,
+    "caption": "All required processing runs locally, with existing hardware and zero additional expenditure."
+  }
+]

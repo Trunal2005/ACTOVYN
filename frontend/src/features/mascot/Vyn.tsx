@@ -37,7 +37,7 @@ export function Vyn() {
   const activity: Partial<Record<typeof phase, Act>> = { accepted: 'thinking', working: 'working', complete: 'greeting', verified: 'success', error: 'error' }
   const screenAct:Partial<Record<ScreenPhase,Act>> = {capturing:'thinking',recognizing:'working',analyzing:'working',
     completed:'success',failed:'error'}
-  const saving = busy || phase !== 'idle' || lowResource || knowledge.working || agent.working ||
+  const saving = busy || phase === 'accepted' || phase === 'working' || lowResource || knowledge.working || agent.working ||
     agent.phase === 'awaiting_approval' || (screen!==null && ['capturing','recognizing','analyzing'].includes(screen)) ||
     artifact==='drafting' || artifact==='exporting' || model==='predicting'
   const artifactAct:Act|undefined = artifact==='completed' ? 'success' : artifact==='failed' ? 'error' : artifact ? 'working' : undefined

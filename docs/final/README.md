@@ -14,3 +14,6 @@
 - [Published file checksums](deliverables/sha256.json)
 
 [Architecture](../../ARCHITECTURE.md) · [Public research results](../research-results/README.md) · [Model training and registry](../../ml/README.md) · [₹0 policy](../../ZERO_COST_POLICY.md)
+The existing academic package is historical. Part 23 adds a compact editable dissertation draft, editable presentation and measured research workbook using the existing local exporters. Student, institution, faculty and year are editable placeholders. The shorter report should be extended only from actual research and institutional requirements.
+- [Current Part 23 academic package](deliverables/part23/README.md)
+- [Current acceptance checklist](FINAL_ACCEPTANCE.md)
